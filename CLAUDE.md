@@ -6,6 +6,27 @@ las skills, el contexto y las piezas en curso. **El repo de negocio es
 (redacción, divulgación, figuras y vídeo, storytelling). Si una regla de aquí
 choca con aquella, gana la de `mag-industries`.
 
+## Situación de Alex (dic-2026) — leer antes que nada
+
+- **Trabajo principal:** contratado por **Leadec** (servicios industriales, trabajan
+  con SolidWorks). MAG INDUSTRIES pasa a ser proyecto de tiempo libre.
+- **Lo que vende MAG:** diseño y programación CAM con software especializado
+  (mecanizado de madera, metal y plástico, láser, impresión 3D, documentación,
+  automatización). **No fabrica ni tiene máquinas.** El contenido no debe dar a
+  entender lo contrario.
+- **Tres frentes, por orden de tiempo disponible:** 1) Leadec (horario laboral),
+  2) contenido de ingeniería para monetizar (stock de 6 vídeos antes de publicar:
+  1 rodete hecho; 2 electrodo, 3 cigüeñal, 4 molde, 5 implante, 6 blisk),
+  3) MAG como consultora (propuesta comercial cerrada, sin clientes activos).
+- **App de documentación:** repo `AntiSysteMa/Mag-DocumentsAPP` (Streamlit + Node
+  `docx`, Supabase). Idea en estudio: espacios de trabajo conmutables
+  (MAG / Leadec / Contenido). **Datos de Leadec fuera de servicios personales**
+  (Supabase, GitHub, IA en la nube) hasta que Leadec lo autorice por escrito.
+- **Bandeja única de ideas y notas:** Notion, base Asistente MAG.
+- **Collage `contenido/collage-ia-cadcam`:** prueba técnica del flujo de collage.
+  Su metáfora (lote inspeccionado) es de fabricación, no del servicio de MAG: no
+  publicar en `mag.industries` sin replantearlo.
+
 ## Al empezar una sesión
 
 1. Comprueba qué hay en la máquina: las sesiones en la nube cambian de contenedor
