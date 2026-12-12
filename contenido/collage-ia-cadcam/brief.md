@@ -44,4 +44,7 @@ amplio). Solo fuentes de dominio público, CC0 o CC BY. Nada de CC BY-SA, NC ni 
 
 ## Injerto elegido
 
-_Pendiente de que Alex elija entre las tres propuestas._
+**Cuadrícula tipológica como hoja de inspección** (elegida por Alex el 12-dic-2026):
+muchas piezas iguales de archivo en una cuadrícula rigurosa, como un dataset, con las
+marcas de una hoja de inspección; una pieza señalada en dorado y rayado rojo de corte
+para lo que falta.

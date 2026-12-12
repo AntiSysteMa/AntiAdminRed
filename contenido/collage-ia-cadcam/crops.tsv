@@ -1,0 +1,20 @@
+# id	fuente	cx	cy	d   (cx, d: fracción del ancho; cy: fracción del alto)
+c01	24_blade_compressor_impeller_nara_17451139.jpg	0.52	0.52	0.58
+c02	24_blade_compressor_impeller_nara_17451140.jpg	0.500	0.500	0.550
+c03	catalytic_combustor_24_blade_compressor_wheel_nara_17450829.jpg	0.52	0.42	0.66
+c04	ceramic_stator_and_forged_turbine_wheel_nara_17424869.jpg	0.290	0.470	0.360
+c05	ceramic_stator_and_forged_turbine_wheel_nara_17424869.jpg	0.710	0.470	0.360
+c06	chrysler_turbine_engine_regenerator_wheel_nara_17443496.jpg	0.500	0.470	0.600
+c07	compressor_impeller_chrysler_gas_turbine_engine_nara_17449723.jpg	0.470	0.400	0.660
+c08	compressor_impeller_chrysler_gas_turbine_engine_nara_17449724.jpg	0.530	0.380	0.660
+c09	compressor_impeller_nara_17443204.jpg	0.520	0.500	0.600
+c10	first_mode_in_5_diameters_centrifugal_impeller_nara_17500297.jpg	0.50	0.45	0.38
+c11	hpf_high_pressure_facility_turbine_wheel_blade_i_nara_17472132.jpg	0.450	0.430	0.630
+c12	j_75_td_engine_turbine_wheel_with_coated_blades_nara_17441654.jpg	0.580	0.470	0.660
+c13	j_75_td_engine_turbine_wheel_with_coated_blades_nara_17441655.jpg	0.52	0.48	0.62
+c14	j_75_turbine_wheel_and_blades_nara_17427676.jpg	0.52	0.47	0.60
+c15	j_75_turbine_wheel_buildup_coated_blades_nara_17441841.jpg	0.500	0.500	0.620
+c16	j_75_turbine_wheel_buildup_coated_blades_nara_17441843.jpg	0.455	0.570	0.600
+c17	j_75_turbine_wheel_with_coated_blades_nara_17427571.jpg	0.50	0.47	0.60
+c18	j_75_turbine_wheel_with_coated_blades_nara_17427572.jpg	0.50	0.50	0.60
+c19	low_cost_engine_turbine_wheel_mounted_to_shaker__nara_17442630.jpg	0.360	0.480	0.340
