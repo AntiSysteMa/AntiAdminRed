@@ -1,0 +1,58 @@
+# AntiAdminRed — centro de mando de contenido de Alex
+
+Este repo es desde donde Alex gestiona su contenido de redes con Claude. Aquí viven
+las skills, el contexto y las piezas en curso. **El repo de negocio es
+`AntiSysteMa/mag-industries`**: su `CLAUDE.md` manda sobre todo lo que se publique
+(redacción, divulgación, figuras y vídeo, storytelling). Si una regla de aquí
+choca con aquella, gana la de `mag-industries`.
+
+## Al empezar una sesión
+
+1. Comprueba qué hay en la máquina: las sesiones en la nube cambian de contenedor
+   y solo sobrevive lo que está subido a GitHub. Lo instalado a mano (Inkscape,
+   librsvg) se pierde.
+2. Si la tarea toca marca, vídeo o reglas de contenido, añade `mag-industries` a
+   la sesión y clónalo. Lee su `CLAUDE.md` y `PROJECT_STATE.md`.
+3. Lee `.claude/instagram/contexto.md` (cuentas, pilares, voz pendiente).
+4. Consulta la base de Notion **Asistente MAG** para ver notas e ideas recientes.
+
+## Dónde está cada cosa
+
+| Qué | Dónde |
+|---|---|
+| Contexto de cuentas, pilares y voz | `.claude/instagram/contexto.md` |
+| Plantilla del perfil de voz (pendiente) | `.claude/instagram/voice.template.md` |
+| Skills de Instagram (`/ig-reel`, `/ig-caption`…) | `.claude/skills/ig-*` |
+| Vídeo desde HTML (Hyperframes) | `.claude/skills/hyperframes*`, `media-use`, etc. |
+| Collage con material de archivo abierto | `.claude/skills/collage-design` |
+| Piezas en curso | `contenido/<pieza>/` (brief, fuentes, script, salida) |
+| Bandeja de ideas y notas de voz | Notion, base **Asistente MAG** |
+| Vídeos, figuras y plantilla 3D de MAG | repo `mag-industries`: `video/`, `figuras/`, `sim/` |
+
+## Conexiones
+
+| Conexión | Estado | Para qué |
+|---|---|---|
+| GitHub `AntiAdminRed` | Activa, con escritura | Este repo |
+| GitHub `mag-industries` | Se añade por sesión | Marca, reglas, vídeos, simulaciones |
+| Notion | Activa (crear, buscar, leer) | Asistente MAG, notas, memoria |
+| Google Drive, Gmail | Activas | Leer archivos y correo |
+| Canva | Activa | Diseños y plantillas |
+| Supabase, Vercel | Activas | Web y leads de MAG |
+| vidIQ | Requiere autorizar el plugin | Analítica de Instagram/YouTube, publicar reels |
+| Instagram directo | No conectado | Se haría con vidIQ, Buzzfy o Windsor.ai |
+| Google Calendar, Slack | Conectadas en claude.ai, no cargadas aquí | Activarlas en los permisos del conector |
+| WhatsApp | Descartado por ahora (coste de API) | Sustituido por app de Claude + Notion |
+
+## Reglas de trabajo
+
+- **Nada se publica solo.** Claude prepara; Alex revisa y publica.
+- **Nada inventado.** Cifras, casos y fechas, verificables y con fuente.
+- **Ningún software CAD/CAM nombrado ni reconocible.** Los controles de máquina sí.
+- **Voz:** hasta que Alex valide un texto propio, todo lo redactado en su voz es
+  una reconstrucción y se dice al entregarlo.
+- **Imágenes:** material real con licencia abierta o aportado por Alex. Si una
+  pieza usa IA generativa, se dice.
+- **Cada pieza en su carpeta** de `contenido/`, con su brief y sus fuentes, subida
+  al terminar para que no se pierda al cambiar de máquina.
+- **Credenciales:** nunca en el chat ni en el repo.
