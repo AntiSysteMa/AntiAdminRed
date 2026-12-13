@@ -22,9 +22,16 @@ choca con aquella, gana la de `mag-industries`.
   `docx`, Supabase). Idea en estudio: espacios de trabajo conmutables
   (MAG / Leadec / Contenido). **Datos de Leadec fuera de servicios personales**
   (Supabase, GitHub, IA en la nube) hasta que Leadec lo autorice por escrito.
-- **Notion (tres bases):** Asistente MAG (bandeja de ideas, con campo Frente),
-  Registro de tiempo (bloques dictados por voz; alimenta el espacio Mi tiempo) y
-  Guiones (un vídeo por fila con su peldaño de la escalera de aprobación).
+- **Panel «Centro de mando» (sustituye a Notion desde el 13-dic-2026):**
+  https://claude.ai/artifact/DwdWnBRwBDwiZFUbAzyEh3 · código en `panel/centro-de-mando.html`.
+  Base de datos del artifact: `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
+  {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
+  minutos, cat, act, momento, tipo), `ideas/*`, `config/general`. Cuando Alex dicte
+  tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
+  (sus bases siguen existiendo pero no se actualizan).
+- **Evaluación de ideas y guiones:** Alex quiere pasarlas por NexLev (conector MCP de
+  pago, pendiente de que lo conecte en claude.ai). Notas de evaluación solo con datos
+  de la herramienta, nunca estimadas a ojo.
 - **Guiones del stock:** vídeos 2-6 redactados (peldaños 0 y 1) en
   `mag-industries`, rama `claude/guiones-stock-2-6`, carpeta `docs/guiones/stock/`.
   Pendientes de los huecos de Alex y de elegir gancho.

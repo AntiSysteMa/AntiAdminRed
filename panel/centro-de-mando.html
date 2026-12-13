@@ -1,0 +1,295 @@
+<title>Centro de mando</title>
+<meta name="claude:search" content="Panel personal de un creador de contenido de ingeniería: la escalera de producción de seis vídeos con su evaluación, el registro de tiempo del mes con gráficos frente a la jornada laboral, y una bandeja de ideas. Se apunta tecleando o dictando y se ve igual en el móvil y en el ordenador. Parecido a un tablero de producción o una hoja de proceso de taller.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: un panel propio, denso y ordenado
+   IDEA la hoja de proceso de taller: cada vídeo es una pieza que avanza por operaciones
+   PICTURE la escalera: seis filas de vídeo por siete peldaños, la operación actual en dorado
+   COLOUR navy #041A25 de noche / blanco de día, titanio, dorado #D4AF37, verde #2EE6A8 para lo hecho
+   TYPE Saira Stencil One para cifras y títulos + Barlow
+   LAYOUT pestañas arriba; Resumen = cifra clave + escalera completa; en móvil todo en una columna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#041A25);--panel:light-dark(#f2f5f7,#0A2A3A);--line:light-dark(#d2dce4,#1F4257);--ink:light-dark(#0D1B24,#E6EBEE);--ink2:light-dark(#3d5566,#B0C2CD);--ink3:light-dark(#6b8394,#7D94A3);--gold:light-dark(#9a7414,#D4AF37);--goldbg:light-dark(#f6ecc9,#3a3115);--ok:light-dark(#0f8a63,#2EE6A8);--warn:light-dark(#c2401f,#FF5A3C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:20px 40px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1,h2,.num{font-family:"Saira Stencil One",Barlow,sans-serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}
+h2{font-size:26px;margin:28px 0 12px}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.status{font-size:14px;color:var(--ink3)}
+nav{display:flex;gap:4px;flex-wrap:wrap;border-bottom:2px solid var(--line);margin-bottom:22px}
+nav a{padding:10px 14px;color:var(--ink2);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;margin-bottom:-2px}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--gold)}
+.finding{font-size:clamp(20px,2.6vw,26px);font-weight:600;max-width:900px;margin:0 0 18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin-bottom:24px}
+.kpi{background:var(--panel);border:1px solid var(--line);padding:14px 16px}
+.kpi .num{font-size:clamp(30px,4vw,42px)}
+.kpi small{display:block;color:var(--ink3);font-size:14px}
+.ladder{border:1px solid var(--line);background:var(--panel);overflow-x:auto}
+.lrow{display:grid;grid-template-columns:minmax(150px,1.3fr) minmax(0,4fr) minmax(110px,1fr);gap:12px;align-items:center;padding:12px 14px;border-top:1px solid var(--line);cursor:pointer}
+.lrow:first-child{border-top:0}
+.lrow:hover{background:color-mix(in srgb,var(--gold) 8%,transparent)}
+.lhead{cursor:default;font-size:13px;color:var(--ink3);padding-block:8px}
+.lhead:hover{background:none}
+.vt{font-weight:700}.vt span{display:block;font-weight:500;font-size:14px;color:var(--ink3)}
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.st{height:28px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;border:1px solid var(--line);color:var(--ink3)}
+.st.done{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.st.now{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.evalcell{font-size:14px;color:var(--ink3)}
+.evalcell b{font-family:"Saira Stencil One";font-weight:400;font-size:22px;color:var(--ink)}
+.stepnames{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;font-size:12px;color:var(--ink3);text-align:center}
+.detail{padding:4px 14px 16px;border-top:1px dashed var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.detail h3{font-size:15px;margin:10px 0 6px}
+.detail ol{margin:0;padding-left:20px}
+.bars .br{display:grid;grid-template-columns:8em minmax(0,1fr) 3.5em;gap:8px;align-items:center;margin:6px 0;font-size:14px}
+.track{height:12px;background:var(--line);position:relative}
+.fill{position:absolute;inset:0 auto 0 0;background:var(--gold)}
+.goal{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px}
+.card{background:var(--panel);border:1px solid var(--line);padding:16px}
+form.add{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;align-items:end}
+label{display:grid;gap:4px;font-size:14px;color:var(--ink2);font-weight:600}
+input,select,textarea{font:16px Barlow,sans-serif;padding:9px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:76px;resize:vertical}
+button{font:600 15px Barlow,sans-serif;padding:10px 16px;border:1px solid var(--gold);background:var(--gold);color:var(--bg);cursor:pointer;min-height:44px}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.mic[hidden]{display:none}
+.days{display:flex;align-items:end;gap:3px;height:220px;border-bottom:1px solid var(--line);padding-top:8px}
+.day{flex:1;display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.day i{display:block;width:100%}
+.day b{position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:500;color:var(--ink3)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink2);margin-top:30px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--c)}
+.list{display:grid;gap:8px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:10px 12px;border:1px solid var(--line);background:var(--panel)}
+.item small{color:var(--ink3);display:block}
+.empty{padding:20px;border:1px dashed var(--line);color:var(--ink3)}
+.note{font-size:14px;color:var(--ink3)}
+.scroll{overflow-x:auto}
+@media(max-width:760px){.grid2,.detail{grid-template-columns:minmax(0,1fr)}.lrow{grid-template-columns:minmax(0,1fr);gap:8px}.lhead{display:none}}
+</style>
+
+<div class="band">
+  <div class="top">
+    <h1>Centro de mando</h1>
+    <div class="status" id="status">Conectando…</div>
+  </div>
+  <nav id="tabs">
+    <a href="#resumen">Resumen</a><a href="#guiones">Guiones</a><a href="#tiempo">Tiempo</a><a href="#ideas">Ideas</a>
+  </nav>
+
+  <section id="v-resumen">
+    <p class="finding" id="finding">Cargando el estado del stock…</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="ladder" id="ladder-mini"></div>
+  </section>
+
+  <section id="v-guiones" hidden>
+    <p class="finding">Los guiones mandan: cada vídeo sube un peldaño solo con tu visto bueno.</p>
+    <div class="ladder" id="ladder"></div>
+    <p class="note">Toca un vídeo para ver el gancho, los huecos y su evaluación. Las notas de evaluación (nicho, gancho, retención) se rellenan al pasar la idea por la herramienta de análisis; sin evaluar no se inventa ninguna.</p>
+  </section>
+
+  <section id="v-tiempo" hidden>
+    <p class="finding" id="t-finding"></p>
+    <div class="kpis" id="t-kpis"></div>
+    <div class="grid2">
+      <div class="card">
+        <h2 style="margin-top:0">Día a día</h2>
+        <div class="scroll"><div class="days" id="days"></div></div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="card">
+        <h2 style="margin-top:0">Objetivos de la semana</h2>
+        <div class="bars" id="goals"></div>
+        <p class="note">La raya es el objetivo; la barra, lo hecho esta semana.</p>
+      </div>
+    </div>
+    <h2>Apuntar un bloque</h2>
+    <form class="add card" id="t-form">
+      <label style="grid-column:1/-1">Actividad
+        <span style="display:flex;gap:8px"><input id="t-act" required placeholder="Gancho del electrodo, en la pausa"><button type="button" class="ghost mic" id="t-mic" hidden>Dictar</button></span>
+      </label>
+      <label>Categoría<select id="t-cat"></select></label>
+      <label>Momento<select id="t-mom"><option>Tarde entre semana</option><option>Pausa en el trabajo</option><option>Trayecto</option><option>Jornada laboral</option><option>Fin de semana</option></select></label>
+      <label>Día<input id="t-day" type="date"></label>
+      <label>Inicio<input id="t-ini" type="time" value="19:00"></label>
+      <label>Minutos<input id="t-min" type="number" min="5" max="900" step="5" value="30"></label>
+      <label>Tipo<select id="t-tipo"><option>Hecho</option><option>Plan</option></select></label>
+      <button type="submit">Guardar</button>
+    </form>
+    <h2>Bloques del mes</h2>
+    <div class="list" id="t-list"></div>
+  </section>
+
+  <section id="v-ideas" hidden>
+    <p class="finding">Todo lo que se te ocurra, en un sitio. Luego se ordena.</p>
+    <form class="card" id="i-form" style="display:grid;gap:10px">
+      <label>Idea o nota<textarea id="i-text" required placeholder="Un vídeo sobre por qué los moldes llevan ángulo de desmoldeo"></textarea></label>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:end">
+        <label style="flex:1 1 10em">Frente<select id="i-frente"><option>Contenido</option><option>Leadec</option><option>MAG</option><option>Personal</option></select></label>
+        <button type="button" class="ghost mic" id="i-mic" hidden>Dictar</button>
+        <button type="submit">Guardar idea</button>
+      </div>
+    </form>
+    <h2>Bandeja</h2>
+    <div class="list" id="i-list"></div>
+  </section>
+</div>
+
+<script>
+{
+const STEPS=["Pregunta","Guion","Referencia","Fotos","Previa","Render","Publicado"];
+const CATS=[["Leadec","#1F4257"],["Trayecto","#7D94A3"],["Guiones","#D4AF37"],["Producción de vídeo","#B8932A"],["Redes sociales","#E6C766"],["MAG consultora","#8C6D1E"],["Pareja","#2EE6A8"],["Gimnasio","#1FB386"],["Idioma","#5FD3B0"],["Aprendizaje","#9BE8CF"],["Descanso","#B0C2CD"],["Casa y recados","#58768A"],["Otro","#C9D3DA"]];
+const COLOR=Object.fromEntries(CATS);
+const PROJECTS=["Guiones","Producción de vídeo","Redes sociales","MAG consultora"];
+const DEFAULT_GOALS={"Pareja":10,"Gimnasio":4,"Idioma":2,"Guiones":3,"Producción de vídeo":4,"Redes sociales":1.5};
+const S={guiones:[],tiempo:[],ideas:[],cfg:{jornada:10,sueno:7.5,objetivos:DEFAULT_GOALS},open:null};
+let db=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const today=()=>ymd(new Date());
+const fmtH=h=>(Math.round(h*10)/10).toLocaleString("es-ES")+" h";
+const parseD=s=>{const [y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
+
+function route(){
+  const v=(location.hash||"#resumen").slice(1);
+  const ok=["resumen","guiones","tiempo","ideas"].includes(v)?v:"resumen";
+  for(const k of ["resumen","guiones","tiempo","ideas"])$("v-"+k).hidden=k!==ok;
+  document.querySelectorAll("#tabs a").forEach(a=>{if(a.getAttribute("href")==="#"+ok)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+}
+addEventListener("hashchange",route);route();
+
+$("t-cat").innerHTML=CATS.map(([c])=>`<option${c==="Guiones"?" selected":""}>${esc(c)}</option>`).join("");
+$("t-day").value=today();
+
+/* ---------- escalera ---------- */
+function evalScore(g){const e=g.eval;if(!e)return null;const xs=[e.nicho,e.gancho,e.retencion].filter(x=>typeof x==="number");return xs.length?xs.reduce((a,b)=>a+b,0)/xs.length:null}
+function ladderHTML(full){
+  const gs=[...S.guiones].sort((a,b)=>(a.num||0)-(b.num||0));
+  if(!gs.length)return `<div class="empty">Aún no hay vídeos en el stock.</div>`;
+  const head=`<div class="lrow lhead"><div>Vídeo</div><div class="stepnames">${STEPS.map(s=>`<div>${s}</div>`).join("")}</div><div>Evaluación</div></div>`;
+  return head+gs.map(g=>{
+    const p=Math.max(0,Math.min(6,Number(g.peldano)||0));
+    const sc=evalScore(g);
+    const steps=STEPS.map((s,i)=>`<div class="st ${i<p||p===6&&i===6?"done":i===p?"now":""}" title="${esc(s)}">${i}</div>`).join("");
+    const open=full&&S.open===g._id;
+    const det=open?detailHTML(g):"";
+    return `<div class="lrow" data-id="${esc(g._id)}"><div class="vt">${esc(g.num)}. ${esc(g.titulo)}<span>${esc(g.pieza||"")}</span></div><div class="steps">${steps}</div><div class="evalcell">${sc==null?"sin evaluar":`<b>${sc.toFixed(1)}</b> / 10`}</div></div>${det}`;
+  }).join("");
+}
+function detailHTML(g){
+  const e=g.eval||{};
+  const bar=(k,l)=>{const v=e[k];return `<div class="br"><span>${l}</span><div class="track"><div class="fill" style="width:${typeof v==="number"?v*10:0}%"></div></div><span class="v">${typeof v==="number"?v+"/10":"–"}</span></div>`};
+  const huecos=(g.huecos||[]).map(h=>`<li>${esc(h)}</li>`).join("");
+  const link=String(g.archivo||"").startsWith("https://")?`<p><a href="${esc(g.archivo)}">Abrir el guion completo</a></p>`:"";
+  return `<div class="detail"><div><h3>Gancho (${esc(g.tipoGancho||"")})</h3><p>${esc(g.gancho||"—")}</p><h3>Huecos que solo tú puedes rellenar</h3>${huecos?`<ol>${huecos}</ol>`:"<p>Ninguno.</p>"}${link}
+  <p><button class="ghost" data-step="-1" data-id="${esc(g._id)}">Bajar peldaño</button> <button data-step="1" data-id="${esc(g._id)}">Subir peldaño</button></p></div>
+  <div><h3>Evaluación${e.fuente?" · "+esc(e.fuente):""}</h3><div class="bars">${bar("nicho","Nicho")}${bar("gancho","Gancho")}${bar("retencion","Retención")}</div><p class="note">${esc(e.notas||"Pendiente de evaluar con la herramienta de análisis.")}</p>
+  ${g.metricas?`<h3>Métricas publicadas</h3><p class="note">${esc(Object.entries(g.metricas).map(([k,v])=>k+": "+v).join(" · "))}</p>`:""}</div></div>`;
+}
+function onLadderClick(ev){
+  const b=ev.target.closest("button[data-step]");
+  if(b){ev.stopPropagation();moveStep(b.dataset.id,Number(b.dataset.step));return}
+  const r=ev.target.closest(".lrow[data-id]");if(!r)return;
+  if(ev.currentTarget.id==="ladder-mini"){location.hash="#guiones";S.open=r.dataset.id;renderAll();return}
+  S.open=S.open===r.dataset.id?null:r.dataset.id;renderGuiones();
+}
+$("ladder").addEventListener("click",onLadderClick);$("ladder-mini").addEventListener("click",onLadderClick);
+async function moveStep(id,d){
+  const g=S.guiones.find(x=>x._id===id);if(!g||!db)return;
+  const p=Math.max(0,Math.min(6,(Number(g.peldano)||0)+d));if(p===g.peldano)return;
+  try{await db.doc("guiones/"+id).update({peldano:p})}catch(e){setStatus("No se pudo guardar el peldaño.")}
+}
+function renderGuiones(){$("ladder").innerHTML=ladderHTML(true);$("ladder-mini").innerHTML=ladderHTML(false)}
+
+/* ---------- tiempo ---------- */
+function monthBlocks(){const t=new Date();const pre=t.getFullYear()+"-"+pad(t.getMonth()+1);return S.tiempo.filter(b=>String(b.fecha||"").startsWith(pre))}
+function hoursOf(b){return (Number(b.minutos)||0)/60}
+function weekStart(d){const x=new Date(d);const wd=(x.getDay()+6)%7;x.setDate(x.getDate()-wd);x.setHours(0,0,0,0);return x}
+function renderTiempo(){
+  const t=new Date();const mb=monthBlocks().filter(b=>b.tipo!=="Plan"&&b.fecha<=today());
+  const byCat={};for(const b of mb)byCat[b.cat]=(byCat[b.cat]||0)+hoursOf(b);
+  let wd=0;for(let d=1;d<=t.getDate();d++){const x=new Date(t.getFullYear(),t.getMonth(),d);if(x.getDay()%6)wd++}
+  const jornada=wd*S.cfg.jornada;const awake=t.getDate()*(24-S.cfg.sueno);
+  const lead=byCat["Leadec"]||0;const libre=Math.max(awake-Math.max(jornada,lead),0);
+  const proj=PROJECTS.reduce((a,c)=>a+(byCat[c]||0),0);
+  const huecos=mb.filter(b=>PROJECTS.includes(b.cat)&&["Pausa en el trabajo","Trayecto"].includes(b.momento)).reduce((a,b)=>a+hoursOf(b),0);
+  const top=Object.entries(byCat).filter(([c])=>c!=="Leadec"&&c!=="Trayecto").sort((a,b)=>b[1]-a[1])[0];
+  $("t-finding").textContent=mb.length?`Este mes llevas ${fmtH(proj)} en tus proyectos${top?` y lo que más tiempo libre se lleva es ${top[0].toLowerCase()} (${fmtH(top[1])})`:""}.`:"Aún no hay bloques este mes. Apunta el primero abajo, o dímelo en el chat y lo apunto yo.";
+  $("t-kpis").innerHTML=[["Jornada teórica",fmtH(jornada),wd+" días laborables"],["Leadec registrado",fmtH(lead),"frente a la teórica"],["Libre posible",fmtH(libre),"despierto y fuera de jornada"],["Proyectos propios",fmtH(proj),libre?Math.round(proj/libre*100)+" % del libre":""],["Huecos aprovechados",fmtH(huecos),"en pausas y trayectos"]].map(k=>`<div class="kpi"><div class="num">${esc(k[1])}</div><small>${esc(k[0])}${k[2]?" · "+esc(k[2]):""}</small></div>`).join("");
+  const last=new Date(t.getFullYear(),t.getMonth()+1,0).getDate();const per={};let mx=1;
+  for(const b of mb){const d=parseD(b.fecha).getDate();(per[d]=per[d]||{});per[d][b.cat]=(per[d][b.cat]||0)+hoursOf(b)}
+  for(const d in per)mx=Math.max(mx,Object.values(per[d]).reduce((a,b)=>a+b,0));mx=Math.max(mx,16);
+  let html="";for(let d=1;d<=last;d++){const c=per[d]||{};html+=`<div class="day" title="${d}">${CATS.filter(([k])=>c[k]).map(([k,col])=>`<i style="height:${c[k]/mx*100}%;background:${col}" title="${esc(k)}: ${fmtH(c[k])}"></i>`).join("")}<b>${d%2?d:""}</b></div>`}
+  $("days").innerHTML=html;$("days").style.minWidth=last*14+"px";
+  $("legend").innerHTML=CATS.filter(([k])=>byCat[k]).map(([k,c])=>`<span style="--c:${c}">${esc(k)} ${fmtH(byCat[k])}</span>`).join("")||`<span class="note">Sin datos todavía.</span>`;
+  const ws=weekStart(t);const wk={};for(const b of S.tiempo){if(b.tipo==="Plan")continue;const d=parseD(b.fecha);if(d>=ws&&b.fecha<=today())wk[b.cat]=(wk[b.cat]||0)+hoursOf(b)}
+  const goals=S.cfg.objetivos||DEFAULT_GOALS;const gmx=Math.max(...Object.keys(goals).map(k=>Math.max(goals[k],wk[k]||0)),1);
+  $("goals").innerHTML=Object.entries(goals).map(([k,g])=>`<div class="br"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${Math.min((wk[k]||0)/gmx*100,100)}%;background:${COLOR[k]||"var(--gold)"}"></div><div class="goal" style="left:${g/gmx*100}%"></div></div><span class="v">${fmtH(wk[k]||0)}</span></div>`).join("");
+  const rows=monthBlocks().sort((a,b)=>(b.fecha+(b.inicio||"")).localeCompare(a.fecha+(a.inicio||"")));
+  $("t-list").innerHTML=rows.length?rows.slice(0,60).map(b=>`<div class="item"><div>${esc(b.act)}<small>${esc(b.fecha)}${b.inicio?" "+esc(b.inicio):""} · ${esc(b.minutos)} min · ${esc(b.cat)} · ${esc(b.momento||"")}${b.tipo==="Plan"?" · plan":""}</small></div><button class="ghost" data-del-t="${esc(b._id)}">Borrar</button></div>`).join(""):`<div class="empty">Sin bloques este mes.</div>`;
+}
+$("t-list").addEventListener("click",async e=>{const b=e.target.closest("[data-del-t]");if(!b||!db)return;if(b.dataset.armed){try{await db.doc("tiempo/"+b.dataset.delT).delete()}catch(x){setStatus("No se pudo borrar.")}}else{b.dataset.armed="1";b.textContent="¿Seguro?"}});
+$("t-form").addEventListener("submit",async e=>{e.preventDefault();if(!db){setStatus("Sin conexión con los datos: no se ha guardado.");return}
+  const row={act:$("t-act").value.trim(),cat:$("t-cat").value,momento:$("t-mom").value,fecha:$("t-day").value||today(),inicio:$("t-ini").value||"",minutos:Number($("t-min").value)||0,tipo:$("t-tipo").value,origen:"Panel",creado:new Date().toISOString()};
+  if(!row.act||!row.minutos)return;
+  try{await db.collection("tiempo").add(row);$("t-act").value="";setStatus("Bloque guardado.")}catch(x){setStatus(x&&x.code==="quota_exceeded"?"El registro está lleno: borra bloques antiguos.":"No se pudo guardar.")}
+});
+
+/* ---------- ideas ---------- */
+function renderIdeas(){
+  const rows=[...S.ideas].sort((a,b)=>String(b.creado||"").localeCompare(String(a.creado||"")));
+  $("i-list").innerHTML=rows.length?rows.map(i=>`<div class="item"><div>${esc(i.texto)}<small>${esc(i.frente||"")} · ${esc(i.estado||"Bandeja")} · ${esc(String(i.creado||"").slice(0,10))}</small></div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="ghost" data-done-i="${esc(i._id)}">${i.estado==="Hecha"?"Reabrir":"Hecha"}</button><button class="ghost" data-del-i="${esc(i._id)}">Borrar</button></div></div>`).join(""):`<div class="empty">La bandeja está vacía.</div>`;
+}
+$("i-list").addEventListener("click",async e=>{if(!db)return;const d=e.target.closest("[data-del-i]"),h=e.target.closest("[data-done-i]");
+  try{if(d){if(d.dataset.armed)await db.doc("ideas/"+d.dataset.delI).delete();else{d.dataset.armed="1";d.textContent="¿Seguro?"}}
+  if(h){const it=S.ideas.find(x=>x._id===h.dataset.doneI);await db.doc("ideas/"+h.dataset.doneI).update({estado:it&&it.estado==="Hecha"?"Bandeja":"Hecha"})}}catch(x){setStatus("No se pudo guardar.")}});
+$("i-form").addEventListener("submit",async e=>{e.preventDefault();if(!db){setStatus("Sin conexión con los datos: no se ha guardado.");return}
+  const texto=$("i-text").value.trim();if(!texto)return;
+  try{await db.collection("ideas").add({texto,frente:$("i-frente").value,estado:"Bandeja",origen:"Panel",creado:new Date().toISOString()});$("i-text").value="";setStatus("Idea guardada.")}catch(x){setStatus("No se pudo guardar.")}});
+
+/* ---------- resumen ---------- */
+function renderResumen(){
+  const gs=S.guiones;const listos=gs.filter(g=>(Number(g.peldano)||0)>=5).length;
+  const pend=gs.reduce((a,g)=>a+(g.huecos||[]).length,0);const sinEval=gs.filter(g=>evalScore(g)==null).length;
+  const ws=weekStart(new Date());let wproj=0;for(const b of S.tiempo){if(b.tipo!=="Plan"&&parseD(b.fecha)>=ws&&b.fecha<=today()&&PROJECTS.includes(b.cat))wproj+=hoursOf(b)}
+  $("finding").textContent=gs.length?`Stock: ${listos} de 6 vídeos con render final. Lo que frena a los demás son ${pend} huecos que solo tú puedes contestar.`:"Cargando el stock…";
+  $("kpis").innerHTML=[[listos+" / 6","vídeos con render"],[pend,"huecos por contestar"],[sinEval,"guiones sin evaluar"],[fmtH(wproj),"en proyectos esta semana"],[S.ideas.filter(i=>i.estado!=="Hecha").length,"ideas en la bandeja"]].map(k=>`<div class="kpi"><div class="num">${esc(k[0])}</div><small>${esc(k[1])}</small></div>`).join("");
+}
+function renderAll(){renderResumen();renderGuiones();renderTiempo();renderIdeas();route()}
+function setStatus(t){$("status").textContent=t}
+
+/* ---------- datos ---------- */
+renderAll();
+const timer=setTimeout(()=>setStatus("Los datos aún no responden; lo que ves puede no estar al día."),10000);
+(async()=>{
+  try{db=await (window.claude&&window.claude.use?window.claude.use("db"):null)}catch(e){db=null}
+  if(!db){clearTimeout(timer);setStatus("Sin acceso a los datos en esta vista.");return}
+  const sub=(name,key)=>db.collection(name).onSnapshot(s=>{S[key]=s.docs.map(d=>({...d.data(),_id:d.id}));if(!s.metadata.fromCache){clearTimeout(timer);setStatus("Al día · "+new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}))}renderAll()},er=>{clearTimeout(timer);setStatus("Se perdió la conexión con los datos.")});
+  sub("guiones","guiones");sub("tiempo","tiempo");sub("ideas","ideas");
+  db.doc("config/general").onSnapshot(s=>{if(s.exists){S.cfg={...S.cfg,...s.data()};renderAll()}},()=>{});
+})();
+
+/* ---------- dictado ---------- */
+(async()=>{
+  let d=null;try{d=await window.claude.use("dictation")}catch(e){d=null}
+  if(!d)return;
+  let target=null;
+  d.onFinal(({text})=>{if(!target)return;target.value=(target.value?target.value+text:text.trimStart())});
+  d.onState(({state})=>{for(const id of ["t-mic","i-mic"])$(id).textContent=state==="idle"?"Dictar":"Parar"});
+  for(const [btn,field] of [["t-mic","t-act"],["i-mic","i-text"]]){
+    $(btn).hidden=false;
+    $(btn).addEventListener("click",()=>{if(d.active()){d.stop().catch(()=>{});return}target=$(field);d.start().catch(err=>{if(err&&err.code==="not_granted")$(btn).hidden=true})});
+  }
+})();
+}
+</script>
