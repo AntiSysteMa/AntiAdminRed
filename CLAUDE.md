@@ -34,16 +34,29 @@ choca con aquella, gana la de `mag-industries`.
   permiso), **Metas** (siete esferas; metas con objetivo en € y ahorrado) y **Mi tiempo**
   (semana dibujada con la jornada fija L-V 7-13 y 14-18, comida 13-14, y las horas libres
   de cada día). No añadir pestañas ni separar lo que va junto sin que Alex lo pida.
-  Diseño personal (no lleva la marca MAG): bento con ilustraciones animadas y polvo
-  iridiscente que vuela al medidor de poder. Base de datos: `items/*` (area: leadec, mag,
-  lovemoon, contenido, deporte, musica, pareja, metas; tipo: tarea, trabajo, rutina, proyecto,
-  serie, plan, fecha, meta; titulo, fecha, estado y campos según tipo: entrega, h_est, h_real,
-  fase, visto/total, objetivo/ahorrado, progreso), `salud/<fecha>` (sueno, kcal, peso, entreno,
-  nota), `recetas/*`, `estado/<sección>`,
-  `inspiracion/*` y `config/imagenes` (imágenes que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
+  **Pantalla de inicio (v6, 13-dic-2026):** arriba el carrusel de los tres proyectos (no gira
+  solo: se mueve con flechas, puntos o teclado); debajo, «cómo va» el proyecto elegido en
+  gráfico (resumen y cifras, la ruta hecho → ahora → después, «solo puedes hacerlo tú»,
+  «para pensar» y tiempo dedicado, o la escalera de los seis vídeos en Contenido); y al final
+  las otras seis secciones como mosaicos grandes que se abren al tocarlos. No hay pestañas
+  arriba. «Personalizar» cambia tamaño (normal, ancho, grande), orden, color e imagen de
+  cada mosaico. Diseño personal (no lleva la marca MAG): ilustraciones animadas y polvo
+  iridiscente que vuela al medidor de poder. Las imágenes y animaciones las genera Alex con
+  los prompts de `panel/prompts-imagenes.md` (también en el «Taller de imagen» del panel).
+  Base de datos: `items/*` (area: leadec, mag, lovemoon, contenido, deporte, musica, pareja,
+  metas; titulo, fecha, estado, creado y, según tipo: tarea; trabajo `entrega`, `entregado`,
+  `h_est`, `h_real`; rutina `dia` 0-6; proyecto `fase` 0-4, `clase`, `con`; serie `clase`,
+  `total`, `visto`; plan; fecha (se repite cada año); meta `objetivo`, `ahorrado`,
+  `progreso`), `salud/<fecha>` (sueno, kcal, peso, entreno, nota), `recetas/*` (nombre, kcal,
+  nota), `estado/<sección>` (resumen, siguiente[], de_ti[], pensar[], ultimo, fecha_ultimo,
+  historial[{t,f}], actualizado, fuente), `config/inicio` (orden, tam, color de los
+  mosaicos), `config/imagenes` ({sección: id del archivo, o {id, tipo:"video"}}) e
+  `inspiracion/*` (lo que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
-  minutos, cat, act, momento, tipo), `ideas/*`, `config/general` (jornada, sueno_obj, kcal_obj, objetivos). Cuando Alex dicte
-  tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
+  minutos, cat, act, momento, tipo Hecho/Plan), `ideas/*` (texto, area o frente, estado,
+  origen, creado) y `config/general` (jornada, `dormir` —si falta, el panel supone las
+  23:00—, sueno_obj, objetivos semanales; `kcal_obj` solo si Alex lo pone). Cuando Alex
+  dicte tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
   (sus bases siguen existiendo pero no se actualizan).
 - **Herramientas de análisis (consulta abierta, 13-dic-2026):** NexLev (unos 42 €/mes,
   solo YouTube) descartado por precio de momento; vidIQ conectado pero en pausa. Alex
@@ -81,6 +94,7 @@ choca con aquella, gana la de `mag-industries`.
 | Collage con material de archivo abierto | `.claude/skills/collage-design` |
 | Piezas en curso | `contenido/<pieza>/` (brief, fuentes, script, salida) |
 | Ideas, tareas, tiempo y vídeos | Panel «Sala del Tiempo» (artifact) |
+| Prompts de imagen y animación del panel | `panel/prompts-imagenes.md` |
 | Estado de cada proyecto (copia) | `ESTADO-PROYECTOS.md` |
 | Vídeos, figuras y plantilla 3D de MAG | repo `mag-industries`: `video/`, `figuras/`, `sim/` |
 
