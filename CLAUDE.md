@@ -29,7 +29,8 @@ choca con aquella, gana la de `mag-industries`.
   ve su estado, tareas y notas), **Leadec** (sola: tablero de trabajos Por hacer / En curso /
   Entregado con horas estimadas y reales, y notas de método; solo títulos genéricos),
   **Deporte y cuidado** (sueño, calorías, peso, entreno, rutina, recetas), **Música y
-  entretenimiento** (canciones y covers por fases, series y anime por episodios, pasatiempos),
+  entretenimiento** (canciones y covers por fases, series y anime por episodios, películas
+  por ver y vistas con nota, pasatiempos),
   **Con mi novia** (planes y fechas; conexión con Love Moon pendiente de diseño y de su
   permiso), **Metas** (siete esferas; metas con objetivo en € y ahorrado) y **Mi tiempo**
   (semana dibujada con la jornada fija L-V 7-13 y 14-18, comida 13-14, y las horas libres
@@ -40,13 +41,19 @@ choca con aquella, gana la de `mag-industries`.
   «para pensar» y tiempo dedicado, o la escalera de los seis vídeos en Contenido); y al final
   las otras seis secciones como mosaicos grandes que se abren al tocarlos. No hay pestañas
   arriba. «Personalizar» cambia tamaño (normal, ancho, grande), orden, color e imagen de
-  cada mosaico. Diseño personal (no lleva la marca MAG): ilustraciones animadas y polvo
-  iridiscente que vuela al medidor de poder. Las imágenes y animaciones las genera Alex con
-  los prompts de `panel/prompts-imagenes.md` (también en el «Taller de imagen» del panel).
+  cada mosaico. **Diseño v8 (13-dic-2026): cuaderno de tinta y acuarela** (no lleva la marca
+  MAG ni copia Love Moon, y no hay avatar). Sale de dos referencias de Alex: el boceto «Aero CNC»
+  (manda en MAG) y un guerrero en tinta de manga (manda en Deporte y cuidado). Papel crema
+  `#F1EADD` (noche `#0E1220`), tinta `#1B2340`, acento ultramar `#3460C0`→índigo `#4B3A9E`,
+  ocre y óxido; Bebas Neue + Manrope. Colores de sección validados (leadec `#0E9AA0`, mag
+  `#3460C0`, musica `#E07A1A`, lovemoon `#C2408F`, contenido `#C99412`, pareja `#B5332E`, metas
+  `#4FA03A`, deporte `#7A4FD0`). Las láminas son bocetos SVG en papel; las imágenes que sube
+  Alex se funden con el papel (multiplicar). Prompts en `panel/prompts-imagenes.md` y en el
+  «Taller de imagen»: estilo + referencias + escena + formato, sin personaje.
   Base de datos: `items/*` (area: leadec, mag, lovemoon, contenido, deporte, musica, pareja,
   metas; titulo, fecha, estado, creado y, según tipo: tarea; trabajo `entrega`, `entregado`,
   `h_est`, `h_real`; rutina `dia` 0-6; proyecto `fase` 0-4, `clase`, `con`; serie `clase`,
-  `total`, `visto`; plan; fecha (se repite cada año); meta `objetivo`, `ahorrado`,
+  `total`, `visto`; película `anio`, `nota`, `visto_el`, `valoracion` 0-5; plan; fecha (se repite cada año); meta `objetivo`, `ahorrado`,
   `progreso`), `salud/<fecha>` (sueno, kcal, peso, entreno, nota), `recetas/*` (nombre, kcal,
   nota), `estado/<sección>` (resumen, siguiente[], de_ti[], pensar[], ultimo, fecha_ultimo,
   historial[{t,f}], actualizado, fuente), `config/inicio` (orden, tam, color de los

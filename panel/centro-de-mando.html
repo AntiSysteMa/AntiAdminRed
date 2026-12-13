@@ -1,29 +1,31 @@
 <title>Sala del Tiempo</title>
-<meta name="claude:search" content="Panel personal de proyectos y vida diaria. Arriba, una ventana deslizante con tres proyectos y la ruta del elegido: lo hecho, lo de ahora y lo siguiente. Debajo, recuadros grandes y personalizables que abren cada sección: trabajo, deporte y cuidado, música y series, pareja, metas y una semana dibujada con la jornada y las horas libres. Tarjetas bento con ilustraciones animadas al estilo anime, taller de imágenes con prompts y polvo iridiscente al completar tareas.">
+<meta name="claude:search" content="Panel personal de proyectos y vida diaria con aspecto de cuaderno de bocetos: papel crema, tinta azul noche, líneas de construcción y manchas de acuarela. Arriba, una ventana deslizante con tres proyectos y la ruta del elegido; debajo, recuadros grandes y personalizables que abren cada sección: trabajo, deporte y cuidado, música, series y películas por ver, pareja, metas y una semana dibujada con la jornada y las horas libres.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, personal y con energía de anime de acción
-   IDEA una sala de entrenamiento: los proyectos giran en una ventana y cada parte de la vida es un recuadro grande que se abre
-   PICTURE el carrusel de proyectos en abanico y, debajo, la ruta del elegido: lo hecho, el ahora y lo que viene
-   COLOUR fondo lavanda #F1EEFA (noche #100A28), tarjetas blancas, degradado vivo propio de cada sección, naranja tostado de energía como acento
-   TYPE Bungee para títulos y cifras + Rubik para todo lo demás
+/* VOICE everyday, personal, un cuaderno de ingeniero con algo de manga
+   IDEA un cuaderno de bocetos: cada sección es una lámina en papel crema con tinta, líneas de construcción y acuarela
+   PICTURE las láminas de cada sección (boceto técnico en MAG, tinta de manga en Deporte) y la ruta del proyecto elegido
+   COLOUR papel #F1EADD (noche #0E1220), tinta azul noche #1B2340, ultramar #3460C0 de acento, ocre, lavanda y un toque óxido
+   TYPE Bebas Neue para títulos y cifras + Manrope para todo lo demás
    LAYOUT inicio: carrusel, ruta del proyecto y mosaico de secciones; cada sección abre con su cabecera grande; móvil en una columna */
-:root{color-scheme:light dark;--bg:light-dark(#F1EEFA,#100A28);--card:light-dark(#FFFFFF,#1B1440);--soft:light-dark(#F5F2FD,#231A4E);--soft2:light-dark(#EAE4F8,#2E2363);--line:light-dark(rgba(60,30,120,.13),rgba(255,255,255,.13));--ink:light-dark(#1C1236,#F4EEFF);--ink2:light-dark(#4D416E,#CFC3EF);--ink3:light-dark(#716396,#A495D0);--gold:#FFC83D;--mint:#20D39B;--violet:#7C4DFF;--cta:linear-gradient(90deg,#C94A0A,#C2185B);--free:light-dark(#DDF8EE,#113C33);--freeInk:light-dark(#0B6F51,#86F2CD);--sleep:light-dark(#E7E1F6,#140E33);--warn:light-dark(#C21F1F,#FF8B8B);--shadow:light-dark(0 1px 2px rgba(40,20,80,.06),0 1px 2px rgba(0,0,0,.5)),light-dark(0 10px 24px -18px rgba(60,30,120,.5),0 12px 28px -18px rgba(0,0,0,.9));--k-leadec:#2F6BFF;--k-mag:light-dark(#FF7A1A,#F06A12);--k-deporte:#12B886;--k-lovemoon:#B04BE6;--k-contenido:light-dark(#D49A00,#C48E00);--k-pareja:#FF4D88;--k-metas:#12A7C9;--k-musica:#5B5BF0;--k-otros:light-dark(#A59BC4,#6F6496);--k-comida:light-dark(#BDB2DE,#4B4078)}
+:root{color-scheme:light dark;--bg:light-dark(#F1EADD,#0E1220);--card:light-dark(#FCF9F3,#171C2E);--soft:light-dark(#F4EFE5,#1E2438);--soft2:light-dark(#E9E1D2,#283049);--line:light-dark(rgba(27,35,64,.14),rgba(241,235,223,.13));--ink:light-dark(#1B2340,#F1EBDF);--ink2:light-dark(#444B63,#CBC5B7);--ink3:light-dark(#626981,#A29D90);--gold:light-dark(#C99412,#E0A72A);--mint:#6FA86A;--violet:#7A4FD0;--cta:linear-gradient(90deg,#2B4FA8,#4B3A9E);--free:light-dark(#E3EEDC,#1C2E22);--freeInk:light-dark(#2F6B3A,#A9D9A0);--sleep:light-dark(#E9E3D6,#0B0E19);--warn:light-dark(#B3261E,#FF8B80);--shadow:light-dark(0 1px 0 rgba(27,35,64,.05),0 1px 2px rgba(0,0,0,.5)),light-dark(0 12px 26px -20px rgba(27,35,64,.45),0 12px 28px -18px rgba(0,0,0,.9));--k-leadec:#0E9AA0;--k-mag:#3460C0;--k-musica:#E07A1A;--k-lovemoon:#C2408F;--k-contenido:#C99412;--k-pareja:#B5332E;--k-metas:#4FA03A;--k-deporte:#7A4FD0;--k-otros:light-dark(#A39C8E,#6B6658);--k-comida:light-dark(#D4CBB8,#4A4536);--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .13 0 0 0 0 .25 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");--construct:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%231B2340' stroke-opacity='.09' stroke-width='.6'%3E%3Ccircle cx='262' cy='38' r='74'/%3E%3Ccircle cx='262' cy='38' r='48' stroke-dasharray='4 4'/%3E%3Cpath d='M0 170H320M22 0V200M0 200L190 0'/%3E%3C/g%3E%3C/svg%3E") center/cover no-repeat}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
 a{color:inherit}
 p{margin:0}
 .defs{position:absolute;width:0;height:0;overflow:hidden}
+body{background:radial-gradient(900px 640px at 0% 0%,light-dark(rgba(52,96,192,.10),rgba(52,96,192,.14)),transparent 70%),radial-gradient(820px 620px at 100% 26%,light-dark(rgba(201,148,18,.10),rgba(122,79,208,.12)),transparent 70%),var(--grain),var(--bg)}
+.card,.tile,.hero,.pcard,.back{border:1px solid var(--line)}
 .band{max-width:1280px;margin:0 auto;padding-block:16px 64px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
-h1,h2,.num{font-family:Bungee,Rubik,sans-serif;font-weight:400;line-height:1.02;margin:0}
-h1{font-size:clamp(28px,4.4vw,44px)}
-h1 a{text-decoration:none;background:linear-gradient(90deg,light-dark(#D2500B,#FFB13D),light-dark(#D41F5C,#FF5C8A) 60%,light-dark(#6D3BEF,#B79BFF));-webkit-background-clip:text;background-clip:text;color:transparent}
-h3{font:800 18px/1.25 Rubik,sans-serif;margin:0}
+h1,h2,.num{font-family:"Bebas Neue",Manrope,sans-serif;font-weight:400;line-height:1.02;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px);letter-spacing:.01em}
+h1 a{text-decoration:none;color:var(--ink)}
+h3{font:800 18px/1.25 Manrope,sans-serif;margin:0}
 h4{margin:0}
-.h2s{font:800 22px/1.2 Rubik,sans-serif;margin:0}
+.h2s{font:800 22px/1.2 Manrope,sans-serif;margin:0}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px}
 .today{margin-top:6px;color:var(--ink2);font-weight:500}
 .today b{color:var(--ink)}
@@ -31,7 +33,7 @@ h4{margin:0}
 .live{font-size:13px;color:var(--ink3);display:flex;align-items:center;gap:6px}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink3)}
 .live.ok::before{background:var(--mint)}
-button{font:700 15px Rubik,sans-serif;border:0;border-radius:999px;cursor:pointer;min-height:44px;padding:10px 18px;color:#fff;background:var(--cta);box-shadow:0 6px 16px -10px #C2185B}
+button{font:700 15px Manrope,sans-serif;border:0;border-radius:999px;cursor:pointer;min-height:44px;padding:10px 18px;color:#fff;background:var(--cta);box-shadow:0 6px 16px -10px rgba(27,35,64,.6)}
 button:hover{filter:brightness(1.08)}
 button:active{transform:translateY(1px)}
 button:disabled{opacity:.35;cursor:default}
@@ -40,11 +42,11 @@ button.mini{min-height:36px;padding:6px 12px;font-size:14px;color:var(--ink2)}
 button.icon{width:44px;padding:0;display:grid;place-items:center}
 button svg,a svg{width:18px;height:18px;flex:none}
 :focus-visible{outline:3px solid var(--violet);outline-offset:2px}
-input,select,textarea{font:16px Rubik,sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-height:44px;width:100%}
+input,select,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-height:44px;width:100%}
 textarea{min-height:110px;resize:vertical}
 .chip{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;color:var(--ink);background:var(--card);box-shadow:var(--shadow);text-align:left}
 .chip svg{width:34px;height:34px}
-.chip small{display:block;font:600 13px/1.1 Rubik,sans-serif;color:var(--ink3)}
+.chip small{display:block;font:600 13px/1.1 Manrope,sans-serif;color:var(--ink3)}
 .chip .num{font-size:21px}
 .chip.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
 @keyframes pop{40%{transform:scale(1.15)}}
@@ -52,10 +54,10 @@ textarea{min-height:110px;resize:vertical}
 #pop ul{margin:8px 0 0;padding-left:18px;color:var(--ink2)}
 #pop li{margin:4px 0}
 /* carrusel */
-.stage{position:relative;margin-top:16px;border-radius:32px;overflow:hidden;background:radial-gradient(90% 70% at 50% 108%,light-dark(rgba(255,255,255,.9),rgba(255,255,255,.08)),transparent 62%),linear-gradient(160deg,light-dark(#C4DCFF,#1A2A66),light-dark(#E4DAFF,#2A1B5E) 52%,light-dark(#FFD5EA,#4A1A48))}
+.stage{position:relative;margin-top:16px;border-radius:32px;overflow:hidden;background:radial-gradient(55% 75% at 12% 18%,light-dark(rgba(52,96,192,.22),rgba(52,96,192,.30)),transparent 70%),radial-gradient(50% 70% at 92% 92%,light-dark(rgba(201,148,18,.22),rgba(122,79,208,.24)),transparent 70%),var(--construct),light-dark(#EBE2D0,#131929)}
 .track{--cw:min(390px,76vw);display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:46px calc(50% - var(--cw)/2) 74px;position:relative;outline-offset:-6px}
 .track::-webkit-scrollbar{display:none}
-.pcard{flex:0 0 var(--cw);margin-inline:-16px;scroll-snap-align:center;position:relative;background:var(--card);border-radius:28px;padding:10px;box-shadow:0 18px 40px -22px rgba(40,10,90,.55);transform-origin:50% 100%;cursor:pointer}
+.pcard{flex:0 0 var(--cw);margin-inline:-16px;scroll-snap-align:center;position:relative;background:var(--card);border-radius:28px;padding:10px;box-shadow:0 18px 40px -22px rgba(27,35,64,.55);transform-origin:50% 100%;cursor:pointer}
 .pcard .art{height:clamp(150px,20vw,200px);border-radius:20px}
 .pc-body{padding:12px 8px 6px;display:grid;gap:8px}
 .pc-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 8px}
@@ -67,13 +69,13 @@ textarea{min-height:110px;resize:vertical}
 .pc-open{justify-self:start;display:inline-flex;gap:8px;align-items:center;font-weight:700;text-decoration:none;padding:8px 16px;border-radius:999px;min-height:40px;background:var(--soft);visibility:hidden}
 .pcard.on .pc-open{visibility:visible;background:var(--cta);color:#fff}
 .pc-edit{display:flex;gap:6px}
-.arrow{position:absolute;top:44%;z-index:30;width:46px;height:46px;padding:0;display:grid;place-items:center;background:var(--card);color:var(--ink);box-shadow:0 8px 18px -10px rgba(40,10,90,.6)}
+.arrow{position:absolute;top:44%;z-index:30;width:46px;height:46px;padding:0;display:grid;place-items:center;background:var(--card);color:var(--ink);box-shadow:0 8px 18px -10px rgba(27,35,64,.6)}
 .arrow.l{left:14px}.arrow.r{right:14px}
 .dots{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;gap:10px;z-index:30}
-.dots button{width:12px;height:12px;min-height:0;padding:0;background:light-dark(rgba(30,18,56,.25),rgba(255,255,255,.3));box-shadow:none;position:relative}
+.dots button{width:12px;height:12px;min-height:0;padding:0;background:light-dark(rgba(27,35,64,.25),rgba(255,255,255,.3));box-shadow:none;position:relative}
 .dots button::after{content:"";position:absolute;inset:-14px}
-.dots button[aria-current=true]{width:30px;background:light-dark(#1C1236,#fff)}
-.u{font-family:Rubik,sans-serif;font-weight:600;font-size:max(13px,.5em);letter-spacing:0}
+.dots button[aria-current=true]{width:30px;background:var(--ink)}
+.u{font-family:Manrope,sans-serif;font-weight:600;font-size:max(13px,.5em);letter-spacing:0}
 .stage-h{position:absolute;left:22px;top:14px;z-index:30;margin:0;font-size:14px;font-weight:600;color:var(--ink2);pointer-events:none}
 .stage-h b{color:var(--ink)}
 .nlist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
@@ -81,7 +83,7 @@ textarea{min-height:110px;resize:vertical}
 .nlist small{display:block;color:var(--ink3);font-size:13px;margin-top:2px}
 .t-res{font-size:15px;line-height:1.45;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .fresh{font-size:13px;font-weight:600;color:var(--ink3);white-space:nowrap}
-.fresh.old{color:light-dark(#A85800,#FFB869)}
+.fresh.old{color:light-dark(#8A5A00,#E0A72A)}
 /* cómo va */
 .snap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:18px}
 .s-res{grid-column:span 5;display:flex;flex-direction:column}.s-road{grid-column:span 7}.s-solo,.s-think,.s-extra{grid-column:span 4}
@@ -118,7 +120,7 @@ textarea{min-height:110px;resize:vertical}
 .acts{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
 .tickets{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .tickets li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border-radius:16px;background:color-mix(in srgb,var(--gold) 15%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold) 45%,transparent);font-size:15px;line-height:1.4}
-.key{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#5A3A00}
+.key{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#2A1E00}
 .key svg{width:20px;height:20px}
 .bubbles{display:grid;gap:16px}
 .bubble{position:relative;background:var(--soft);border-radius:22px;padding:12px 16px;margin-left:20px;font-size:15px;line-height:1.45}
@@ -139,7 +141,7 @@ textarea{min-height:110px;resize:vertical}
 .tile.w .tb{flex:1 1 0}
 .tile.l{grid-column:span 2;grid-row:span 2}
 .tile.l .art{flex:1 1 300px}
-a.tile:hover{transform:translateY(-4px);box-shadow:var(--shadow),0 22px 36px -26px rgba(60,30,120,.55)}
+a.tile:hover{transform:translateY(-4px);box-shadow:var(--shadow),0 22px 36px -26px rgba(27,35,64,.55)}
 .tb{padding:8px 8px 6px;display:flex;flex-direction:column;gap:8px}
 .tt{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .tt h3{font-size:20px}
@@ -170,8 +172,15 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .sw::after{content:"";position:absolute;inset:-6px}
 .sw[aria-pressed=true]{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--ink)}
 /* arte */
-.art{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--g1),var(--g2))}
+.art{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(48% 60% at 24% 30%,color-mix(in srgb,var(--g1) 70%,transparent),transparent 72%),radial-gradient(44% 56% at 80% 76%,color-mix(in srgb,var(--g2) 24%,transparent),transparent 72%),var(--grain),var(--construct),#F4EEE2;color:#1B2340}
 .art img,.art video,.art svg.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art img,.art video{mix-blend-mode:multiply}
+.art svg.scene .ink{fill:none;stroke:#1B2340;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.art svg.scene .ink .p,.art svg.scene .ink.p{fill:#F4EEE2}
+.art svg.scene .thin{stroke-width:.8;stroke-opacity:.75}
+.art svg.scene .con{fill:none;stroke:#1B2340;stroke-opacity:.28;stroke-width:.7;stroke-dasharray:7 3 1 3}
+.art svg.scene .wash,.art svg.scene .spl{mix-blend-mode:multiply}
+.art svg.scene .rust{stroke:#B5332E}
 .tw{transform-box:fill-box;transform-origin:center;animation:tw 2.8s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
 .float{animation:float 5s ease-in-out infinite}
@@ -201,7 +210,7 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .back{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:8px 16px 8px 12px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);min-height:44px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;background:var(--card);border-radius:32px;padding:14px;box-shadow:var(--shadow)}
 .hero .txt{padding:16px 10px 12px 14px;display:flex;flex-direction:column;gap:14px}
-.hero h2{font-size:clamp(30px,4.2vw,50px)}
+.hero h2{font-size:clamp(38px,5.2vw,62px);letter-spacing:.01em}
 .lead{font-size:18px;line-height:1.5;color:var(--ink2);max-width:58ch}
 .lead b{color:var(--ink)}
 .hero-art{min-height:270px;border-radius:24px}
@@ -228,11 +237,11 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .tick[aria-pressed=true]{background:var(--c,var(--violet));color:#fff}
 .del{width:36px;height:36px;min-height:36px;padding:0;border-radius:999px;background:transparent;color:var(--ink3);box-shadow:none;display:grid;place-items:center}
 .del svg{width:16px;height:16px}
-.del.armed{width:auto;padding:0 12px;background:color-mix(in srgb,#FF3D3D 15%,var(--card));color:var(--warn);font-size:13px}
+.del.armed{width:auto;padding:0 12px;background:color-mix(in srgb,var(--warn) 15%,var(--card));color:var(--warn);font-size:13px}
 .due{font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft2);color:var(--ink2);white-space:nowrap}
-.due.late{background:color-mix(in srgb,#FF3D3D 16%,var(--card));color:var(--warn)}
-.ok{font-size:13px;font-weight:700;color:light-dark(#0B7A55,#7FF0C9)}
-.cd{width:46px;height:46px;border-radius:14px;background:#D6286A;color:#fff;display:grid;place-items:center;font:400 18px Bungee,sans-serif}
+.due.late{background:color-mix(in srgb,var(--warn) 16%,var(--card));color:var(--warn)}
+.ok{font-size:13px;font-weight:700;color:var(--freeInk)}
+.cd{width:46px;height:46px;border-radius:14px;background:var(--k-pareja);color:#fff;display:grid;place-items:center;font:400 22px "Bebas Neue",sans-serif}
 .add{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:flex-end}
 .add input,.add select{flex:1 1 9em;width:auto}
 .add .grow{flex:3 1 14em}
@@ -248,11 +257,11 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 /* tablero */
 .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .col{background:var(--soft);border-radius:18px;padding:10px;min-height:120px}
-.col h4{margin:2px 4px 4px;font:700 15px Rubik,sans-serif;display:flex;justify-content:space-between}
+.col h4{margin:2px 4px 4px;font:700 15px Manrope,sans-serif;display:flex;justify-content:space-between}
 .col h4 span{color:var(--ink3)}
 .col-empty{color:var(--ink3);font-size:14px;padding:8px 4px}
 .job{background:var(--card);border-radius:14px;padding:12px;box-shadow:var(--shadow);margin-top:8px;display:grid;gap:8px}
-.job.late{box-shadow:inset 0 0 0 2px color-mix(in srgb,#FF3D3D 55%,transparent)}
+.job.late{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--warn) 55%,transparent)}
 .job .acts{margin-top:0}
 .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--ink2);align-items:center}
 /* gráficos */
@@ -260,8 +269,8 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .b14 .b{flex:1;height:100%;display:flex;align-items:flex-end;position:relative}
 .b14 .b i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--c);min-height:2px}
 .b14 .b i.zero{background:var(--soft2)}
-.b14 .b>b{position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);font:500 13px Rubik,sans-serif;color:var(--ink3);white-space:nowrap}
-.b14 .v{position:absolute;left:50%;transform:translateX(-50%);font:700 13px Rubik,sans-serif;white-space:nowrap;background:var(--card);padding:0 4px;border-radius:6px;z-index:2}
+.b14 .b>b{position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);font:500 13px Manrope,sans-serif;color:var(--ink3);white-space:nowrap}
+.b14 .v{position:absolute;left:50%;transform:translateX(-50%);font:700 13px Manrope,sans-serif;white-space:nowrap;background:var(--card);padding:0 4px;border-radius:6px;z-index:2}
 .fillc{display:flex;flex-direction:column}
 .fillc>.empty{flex:1 1 auto;flex-direction:column;justify-content:center;text-align:center;min-height:150px}
 .fillc>.b14{flex:1 1 auto;height:auto;min-height:170px;align-items:stretch}
@@ -284,17 +293,17 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .pz-plot .pzd{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--k-deporte);box-shadow:0 0 0 2.5px var(--card);transform:translate(-50%,50%);z-index:2}
 .pz-plot .pzd.last{width:15px;height:15px}
 .pz-plot .gl2{position:absolute;left:0;right:0;border-top:1px dashed color-mix(in srgb,var(--ink3) 45%,transparent)}
-.pz-plot .gl2 em{position:absolute;right:0;top:-19px;font:500 13px Rubik,sans-serif;color:var(--ink3);font-style:normal;background:var(--card);padding:0 4px;border-radius:6px}
-.pz-plot .px{position:absolute;bottom:-24px;font:500 13px Rubik,sans-serif;color:var(--ink3);white-space:nowrap}
+.pz-plot .gl2 em{position:absolute;right:0;top:-19px;font:500 13px Manrope,sans-serif;color:var(--ink3);font-style:normal;background:var(--card);padding:0 4px;border-radius:6px}
+.pz-plot .px{position:absolute;bottom:-24px;font:500 13px Manrope,sans-serif;color:var(--ink3);white-space:nowrap}
 .b14 .goal{position:absolute;left:0;right:0;border-top:2px dashed var(--ink2);z-index:1;pointer-events:none}
-.b14 .goal em{position:absolute;left:0;top:-21px;font:600 13px Rubik,sans-serif;color:var(--ink2);font-style:normal;background:var(--card);padding:0 4px}
+.b14 .goal em{position:absolute;left:0;top:-21px;font:600 13px Manrope,sans-serif;color:var(--ink2);font-style:normal;background:var(--card);padding:0 4px}
 .dbl{display:grid;gap:10px}
 .dbr{display:grid;grid-template-columns:minmax(6em,12em) minmax(0,1fr) 4.5em;gap:10px;align-items:center}
 .dbr .lbl{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .trk{position:relative;height:22px}
 .trk::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
 .seg-d{position:absolute;top:calc(50% - 3px);height:6px;border-radius:3px;background:var(--k-otros)}
-.seg-d.over{background:color-mix(in srgb,#FF3D3D 60%,var(--card))}
+.seg-d.over{background:color-mix(in srgb,var(--warn) 60%,var(--card))}
 .pt{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%}
 .pt.est{background:var(--card);box-shadow:inset 0 0 0 3px var(--k-leadec)}
 .pt.real{background:var(--k-leadec)}
@@ -319,7 +328,7 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .lad-h em{font-style:normal}
 .lad-h .sm{display:none}
 .lad-t{all:unset;cursor:pointer;font-size:15px;font-weight:600;line-height:1.3;padding:6px 4px;border-radius:8px}
-.lad-t b{color:light-dark(#8A5A00,#FFC94D);margin-right:4px}
+.lad-t b{color:light-dark(#8A5A00,#E0A72A);margin-right:4px}
 .lad-t:focus-visible{outline:3px solid var(--violet)}
 span.lad-t{cursor:default}
 .cell{height:26px;border-radius:8px;background:var(--soft2)}
@@ -346,7 +355,7 @@ span.lad-t{cursor:default}
 .blk.free .fl{position:absolute;left:6px;right:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .wk-h{font-size:14px;text-align:center;font-weight:700;padding-bottom:6px}
 .wk-h small{display:block;font-weight:500;font-size:13px;color:var(--ink3)}
-.wk-h.now{color:light-dark(#B23C06,#FF9F5A)}
+.wk-h.now{color:light-dark(#B5332E,#F0A090)}
 .hours{position:relative}
 .hours span{position:absolute;right:6px;font-size:13px;color:var(--ink3);transform:translateY(-50%)}
 .day{position:relative;border-radius:14px;background:var(--soft);overflow:hidden}
@@ -354,12 +363,27 @@ span.lad-t{cursor:default}
 .blk{position:absolute;left:4px;right:4px;border-radius:9px;padding:3px 6px;font-size:13px;line-height:1.2;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-style:normal;font-weight:600}
 .blk.work{background:var(--k-leadec);color:#fff;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.12) 0 6px,transparent 6px 12px)}
 .blk.lunch{background:var(--k-comida);color:var(--ink)}
-button.blk.free{min-height:0;background:var(--free);color:var(--freeInk);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--mint) 75%,transparent);text-align:left;font:600 13px/1.2 Rubik,sans-serif;display:block;left:3px;right:3px}
+button.blk.free{min-height:0;background:var(--free);color:var(--freeInk);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--mint) 75%,transparent);text-align:left;font:600 13px/1.2 Manrope,sans-serif;display:block;left:3px;right:3px}
 .blk.log{background:color-mix(in srgb,var(--c) 24%,var(--card));color:var(--ink);box-shadow:inset 4px 0 0 var(--c);z-index:2}
 .blk.log.plan{background:var(--card);box-shadow:inset 4px 0 0 var(--c),inset 0 0 0 1.5px var(--c)}
 .nowline{position:absolute;left:0;right:0;height:2px;background:var(--k-pareja);z-index:3}
 /* música, metas, salud */
 .mps,.series{display:grid;gap:10px}
+.steps{margin:14px 0 0;padding-left:22px;display:grid;gap:10px;line-height:1.5}
+.films{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px}
+h4.sub{font:700 14px Manrope,sans-serif;color:var(--ink2);margin:0 0 10px}
+.posters{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px}
+.film .fp{aspect-ratio:2/3;border-radius:12px;padding:10px 10px 12px;display:flex;flex-direction:column;justify-content:space-between;color:#1B2340;border:1px solid rgba(27,35,64,.18);background:radial-gradient(70% 55% at 35% 30%,color-mix(in srgb,var(--fc) 45%,transparent),transparent 75%),radial-gradient(60% 50% at 75% 85%,color-mix(in srgb,var(--fc) 28%,transparent),transparent 75%),var(--grain),#F4EEE2}
+.posters .film:nth-child(4n+1){--fc:#E07A1A}.posters .film:nth-child(4n+2){--fc:#3460C0}.posters .film:nth-child(4n+3){--fc:#7A4FD0}.posters .film:nth-child(4n){--fc:#C99412}
+.film .fp b{font:400 24px/1 "Bebas Neue",sans-serif;letter-spacing:.01em;overflow-wrap:anywhere}
+.film .fy{font-size:13px;font-weight:700;opacity:.7}
+.posters .film>small{display:block;color:var(--ink3);font-size:13px;margin:6px 2px 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.posters .film .acts{display:flex;gap:6px;align-items:center}
+.stars{display:inline-flex}
+button.star{background:none;box-shadow:none;min-height:36px;width:28px;padding:0;color:var(--soft2);display:grid;place-items:center}
+button.star svg{width:20px;height:20px}
+button.star.on{color:var(--gold)}
+@media(max-width:700px){.films{grid-template-columns:minmax(0,1fr)}}
 .mp{background:var(--soft);border-radius:18px;padding:12px 14px}
 .mp-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
 .phases{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
@@ -370,27 +394,27 @@ button.blk.free{min-height:0;background:var(--free);color:var(--freeInk);box-sha
 .se small{display:block;color:var(--ink3);font-size:13px}
 .ring{display:block;flex:none}
 .orbs{display:flex;flex-wrap:wrap;gap:8px}
-.orb{--p:0;width:28px;height:28px;border-radius:50%;flex:none;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.85) 0 11%,transparent 12%),linear-gradient(to top,#FFB21A calc(var(--p)*1%),var(--soft2) 0);box-shadow:inset 0 -3px 6px rgba(120,60,0,.16)}
-.orb.lit{background:radial-gradient(circle at 34% 30%,#FFF8D6,#FFC53D 45%,#F07A00);box-shadow:0 0 16px #FFB21A}
+.orb{--p:0;width:28px;height:28px;border-radius:50%;flex:none;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.85) 0 11%,transparent 12%),linear-gradient(to top,#C99412 calc(var(--p)*1%),var(--soft2) 0);box-shadow:inset 0 0 0 1px var(--line)}
+.orb.lit{background:radial-gradient(circle at 34% 30%,#FFF3D0,#E0A72A 45%,#A8740A);box-shadow:0 0 14px rgba(201,148,18,.6)}
 .orb.none{background:var(--soft2);box-shadow:inset 0 0 0 2px var(--line)}
 .orbs.big{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;text-align:center}
 .orbs.big .orb{display:block;width:clamp(48px,8vw,86px);height:clamp(48px,8vw,86px);margin:0 auto 10px}
-.orbs.big .orb.lit{animation:glow 2.6s ease-in-out infinite}
-@keyframes glow{50%{box-shadow:0 0 30px #FFB21A}}
+.orbs.big .orb.lit{animation:oglow 2.6s ease-in-out infinite}
+@keyframes oglow{50%{box-shadow:0 0 28px rgba(201,148,18,.8)}}
 .orbs.big .ob b{display:block;font-size:14px;line-height:1.3}
 .orbs.big .ob small{font-size:13px;color:var(--ink3)}
 .ob b{display:block;font-size:14px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
 .ob small{color:var(--ink3);font-size:13px}
 .pbar{height:8px;border-radius:999px;background:var(--soft2);margin-top:6px;overflow:hidden}
-.pbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#FFC53D,#FF8A00)}
-.pct{font:400 16px Bungee,sans-serif;white-space:nowrap}
+.pbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#E0B34A,#C99412)}
+.pct{font:400 16px "Bebas Neue",sans-serif;white-space:nowrap}
 .dots7{display:flex;gap:6px;flex-wrap:wrap}
 .dots7 span{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--soft2);color:var(--ink3)}
-.dots7 span.on{background:#0B7A55;color:#fff}
+.dots7 span.on{background:#2F6B3A;color:#fff}
 .dots7 span.fut{opacity:.5}
 .rut{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
 .rd{background:var(--soft);border-radius:16px;padding:10px;min-height:110px;display:grid;align-content:start;gap:6px}
-.rd h4{font:700 14px Rubik,sans-serif;color:var(--ink2)}
+.rd h4{font:700 14px Manrope,sans-serif;color:var(--ink2)}
 .rd.now{box-shadow:inset 0 0 0 2px var(--k-deporte)}
 .rchip{display:flex;align-items:center;justify-content:space-between;gap:4px;background:var(--card);border-radius:12px;padding:6px 4px 6px 10px;font-size:14px;line-height:1.3}
 .rchip .del{width:30px;height:30px;min-height:30px}
@@ -399,8 +423,8 @@ button.blk.free{min-height:0;background:var(--free);color:var(--freeInk);box-sha
 .rec p{font-size:14px;color:var(--ink2);margin-top:2px}
 .mini-list{margin:10px 0 0;padding-left:18px;color:var(--ink2)}
 /* hoja del taller */
-.scrim{position:fixed;inset:0;background:rgba(16,8,40,.45);z-index:39}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;max-height:86vh;overflow:auto;background:var(--card);border-radius:28px 28px 0 0;box-shadow:0 -10px 40px -10px rgba(20,10,60,.45);padding:16px max(4vw,16px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px)) max(4vw,16px,env(safe-area-inset-left,0px))}
+.scrim{position:fixed;inset:0;background:rgba(10,14,28,.45);z-index:39}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;max-height:86vh;overflow:auto;background:var(--card);border-radius:28px 28px 0 0;box-shadow:0 -10px 40px -10px rgba(10,14,28,.45);padding:16px max(4vw,16px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px)) max(4vw,16px,env(safe-area-inset-left,0px))}
 .sheet .inner{max-width:980px;margin:0 auto;display:grid;gap:16px}
 .sh-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .sh-head{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;align-items:start}
@@ -425,16 +449,16 @@ button.blk.free{min-height:0;background:var(--free);color:var(--freeInk);box-sha
 <linearGradient id="gGlass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".97"/><stop offset="1" stop-color="#fff" stop-opacity=".74"/></linearGradient>
 <linearGradient id="gShine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <radialGradient id="gShadow"><stop offset="0" stop-color="#1C0F4A" stop-opacity=".3"/><stop offset="1" stop-color="#1C0F4A" stop-opacity="0"/></radialGradient>
-<radialGradient id="gOrb" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FFF8D6"/><stop offset=".45" stop-color="#FFC53D"/><stop offset="1" stop-color="#F07A00"/></radialGradient>
+<radialGradient id="gOrb" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FFF3D0"/><stop offset=".45" stop-color="#E0A72A"/><stop offset="1" stop-color="#A8740A"/></radialGradient>
 <linearGradient id="gMoon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB0DA"/><stop offset="1" stop-color="#8B3DFF"/></linearGradient>
 <mask id="mCres" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120"><circle r="36" fill="#fff"/><circle cx="15" cy="-11" r="31" fill="#000"/></mask>
-<symbol id="spark" viewBox="-10 -10 20 20"><path d="M0-10C1-3 3-1 10 0 3 1 1 3 0 10-1 3-3 1-10 0-3-1-1-3 0-10z" fill="currentColor"/></symbol>
+<clipPath id="cMoon"><circle r="36"/></clipPath><symbol id="spark" viewBox="-10 -10 20 20"><path d="M0-10C1-3 3-1 10 0 3 1 1 3 0 10-1 3-3 1-10 0-3-1-1-3 0-10z" fill="currentColor"/></symbol>
 </defs></svg>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div class="band">
   <header class="top">
     <div><h1><a href="#inicio">Sala del Tiempo</a></h1><p class="today" id="today"></p></div>
-    <div class="tools"><span class="live" id="live" role="status">Conectando…</span><button class="chip" id="chip" data-act="pop" aria-expanded="false" aria-controls="pop"><svg viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD66B"/><stop offset="1" stop-color="#FF4FA3"/></linearGradient></defs><circle cx="15" cy="15" r="15" fill="url(#bolt)"/><path d="M16.5 5 9 16.5h5L12.5 25 21 12.8h-5.2z" fill="#fff"/></svg><span><small>Nivel de poder</small><span class="num" id="chipv">0</span></span></button></div>
+    <div class="tools"><span class="live" id="live" role="status">Conectando…</span><button class="chip" id="chip" data-act="pop" aria-expanded="false" aria-controls="pop"><svg viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3460C0"/><stop offset="1" stop-color="#4B3A9E"/></linearGradient></defs><circle cx="15" cy="15" r="15" fill="url(#bolt)"/><path d="M16.5 5 9 16.5h5L12.5 25 21 12.8h-5.2z" fill="#fff"/></svg><span><small>Nivel de poder</small><span class="num" id="chipv">0</span></span></button></div>
   </header>
   <div id="pop" hidden></div>
   <main id="view"></main>
@@ -444,36 +468,7 @@ button.blk.free{min-height:0;background:var(--free);color:var(--freeInk);box-sha
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <input type="file" id="g-file" accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm" hidden>
 
-<script type="application/json" id="prompts">
-{
-"estilo": "Original anime key art in the look of a 1990s Japanese shonen action TV series. Bold, confident ink outlines of varying weight; two-tone cel shading with hard-edged shadows; hand-painted gradient skies; saturated colours. Energy is drawn the classic way: a flickering flame-shaped aura that hugs the silhouette, sharp radial speed lines, glowing particles and small four-pointed sparkles. Warm key light from the upper left and a coloured rim light from behind that matches this scene's palette. The recurring hero is an original character based on my photo and on the character sheet I attach: same face shape, hairstyle and skin tone, translated into this anime style; spiky dark hair lifted slightly by the aura; determined, friendly expression; athletic build; dark navy technical jacket with orange details over a white T-shirt, dark trousers, white trainers. His design is identical in every image. Everything is original: no existing anime characters, no logos, no brand names.",
-"formato": "Format: 16:9, 1920x1080 or larger. Keep the hero and the key objects inside the central area of the frame, about the middle 55 % of the width and 75 % of the height; the background continues calmly to every edge, because the dashboard crops this image to shapes from nearly square to about 2:1. Sharp focus, clean edges, rich detail in the centre and calmer detail towards the borders. No text, no letters, no numbers, no logos, no watermark anywhere in the image.",
-"animacion": "Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. Keep the composition, the colours and the hero's face and design exactly as in the image; the last frame matches the first. No new objects, no text. Only subtle, continuous motion:",
-"personaje": {
- "titulo": "1 · Hoja de tu personaje",
- "es": "Primero se fija tu personaje, como se hizo con los zorritos de Love Moon: una hoja con vistas de frente, de tres cuartos y de espaldas. Esa hoja va adjunta en todas las demás imágenes para que salgas igual en todas.",
- "refs": ["Una foto tuya de frente con luz de día (y otra de perfil si la tienes)"],
- "prompt": "Character turnaround sheet for an original anime hero in the look of a 1990s Japanese shonen action TV series, based on the attached photo of me: keep my face shape, hairstyle and skin tone, translated into that style. On a plain off-white background, show the same character five times: full body from the front, from three-quarters and from the back in a relaxed standing pose, plus two head close-ups, one calm and one powered up with a golden flame-shaped aura and his spiky dark hair lifted by the energy. Outfit: dark navy technical jacket with orange details over a white T-shirt, dark trousers, white trainers. Bold ink outlines of varying weight, flat two-tone cel shading with hard-edged shadows, consistent proportions in every view, about seven heads tall. Under the figures, a row of small colour squares with his palette: hair, skin, jacket, orange details and aura. No text, no letters, no numbers, no logos. Landscape 3:2, 2400x1600 or larger."
-},
-"lamina": {
- "titulo": "2 · Lámina con los nueve recuadros",
- "es": "Como las láminas de Love Moon: los nueve recuadros en una sola imagen, para que compartan estilo, luz y personaje. Después rehaces cada uno en grande con su prompt y su viñeta de la lámina como referencia.",
- "refs": ["Tu foto", "La hoja del personaje (paso 1)", "Escenas de Love Moon: abrazo, cocinar juntos, tarde de mantita y propuesta", "Una foto de tu novia, solo si ella quiere salir"],
- "prompt": "One sheet with a 3x3 grid of nine separate anime key-art panels, each panel 16:9, separated by thin white gutters. Style for every panel: 1990s Japanese shonen action TV series, bold ink outlines, two-tone cel shading with hard-edged shadows, hand-painted gradient skies, flame-shaped auras, speed lines and small four-pointed sparkles, warm key light from the upper left. The same original hero from the attached character sheet appears in every panel except panel 2. Panels, left to right and top to bottom. 1, consulting: the hero programs a glowing orange toolpath around a floating holographic metal turbine impeller, all digital, peach to blazing orange. 2, Love Moon: the two foxes from the attached app art, he on the left in darker red-orange, she on the right in peach with a lilac flower, sit on a giant crescent moon over a night city, in their own flat cartoon style, pink to violet sky. 3, content: the hero films a slowly turning steel crankshaft hologram with a phone on a gimbal while six video thumbnails glow in an arc, one of them gold, butter yellow to amber. 4, work: a calm engineering office, the hero studies a blue wireframe 3D assembly on two monitors, subtle cool aura, ice blue to cobalt. 5, sport and care: sunrise rooftop, the hero lifts a dumbbell with a green aura, a meal-prep box on a bench, mint to emerald. 6, music: the hero sings and plays electric guitar in a home studio, friends in silhouette, violet sound rings, lavender to indigo. 7, girlfriend: the hero and his girlfriend share headphones on a hilltop at sunset, soft pink aura, blush to rose. 8, goals: on a summit at dawn, seven glowing golden orbs float in a circle above his open palm, sunflower to orange. 9, my time: the hero meditates in front of a giant 24-hour clock dial in the sky with blue work hours, mint free hours and an indigo night, pale sky to cornflower. Consistent line weight, lighting and character design across all nine panels. No text, no letters, no numbers, no logos."
-},
-"slots": {
- "mag": {"es": "Tú programando una trayectoria de cinco ejes alrededor de un rodete holográfico. Todo digital: MAG diseña y programa, no fabrica.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: in a dark, minimal design studio, the hero stands at a sleek desk, programming a five-axis machining toolpath. In front of him floats a large translucent hologram of a metal turbine impeller; bright orange toolpath lines spiral around its curved blades like streams of energy, and tiny sparks appear where the virtual tool touches the surface. Behind him hangs a softly glowing technical drawing with an empty title block. One hand is raised, guiding the path, with a calm orange aura around him. There is no real machine and no factory: it is design and programming, all digital. Palette: peach #FFC48A to blazing orange #FF6A1A, deep navy shadows, white highlights. Medium-wide shot from a slightly low angle; the hero and the hologram share the centre of the frame.", "anim": "the orange toolpath lines flow along the blades, tiny sparks pop and fade, the hologram turns a few degrees and back, the aura flickers and his hair moves slightly."},
- "lovemoon": {"es": "Los zorritos de Love Moon, tal cual su hoja de personaje, sentados en una luna creciente sobre la ciudad de noche. Sin tu personaje.", "refs": ["Escenas de Love Moon: abrazo, cocinar juntos, tarde de mantita y propuesta", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: the two Love Moon foxes from the attached app art sit together on top of a giant glowing crescent moon above a sleeping city at night. He sits on the LEFT with darker red-orange fur (#F0804C); she sits on the RIGHT with lighter peach fur (#FAAD75) and a small lilac flower on one ear. They share a checked blanket and look at a small floating heart. Keep the foxes exactly in their own flat cartoon style from the references: thin dark maroon outline, flat shading, cream chest, lilac blush. Only the sky, the moon and the city are painted in the anime style. Lilac sparkles, tiny hearts and stars around them. Palette: candy pink #FFB8DE to violet #9B4DFF night sky, warm window lights in the city below. Wide shot; the moon and the foxes fill the centre and the sky fades softly to every edge. The hero does not appear in this image.", "anim": "stars twinkle, the foxes' tails sway slowly, the small heart floats up and down, a few city windows switch on and off."},
- "contenido": {"es": "Tú grabando un cigüeñal holográfico con el móvil; seis miniaturas en arco: una dorada (el vídeo terminado) y cinco en marcha.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: the hero as an engineering video creator in a compact home studio at golden hour. A vertical phone on a small gimbal points at a glowing hologram of a steel crankshaft that turns slowly in mid-air. Around it, six floating vertical video thumbnails form an arc like charging crystals: one is fully lit in gold, the finished video, and the other five glow as soft outlines, still in progress. A ring light makes a bright halo behind him; he is mid-explanation, one open hand toward the part, with a golden aura. Palette: butter yellow #FFE58A to amber #FF9F1A, warm white light, deep brown shadows. Medium shot at eye level; the hero and the arc of thumbnails fill the centre, with soft bokeh towards the edges.", "anim": "the crankshaft turns slowly, the six thumbnails drift a little along their arc, the gold one pulses, the ring light shimmers and the aura flickers."},
- "leadec": {"es": "Tú en una oficina de ingeniería tranquila, revisando un conjunto 3D genérico en dos monitores. Sin logos ni nada de la empresa, y sin fotos de tu puesto real.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: the hero in a calm, modern engineering office early in the morning, seated at a desk with two monitors and a headset around his neck. On the screens, a large generic 3D assembly of an industrial machine frame is drawn as clean blue wireframe and shaded parts, inside an invented interface with no recognisable software and no readable text. Beside the keyboard lie a printed drawing with an empty title block, a red pen and a cup of coffee. His aura is subtle and cool blue: focused work mode, not battle mode. Palette: ice blue #9CCBFF to cobalt #2F5BFF, white daylight from a large window, soft grey shadows. Medium-wide shot from behind his shoulder; the monitors and the hero share the centre. No company names, logos or badges anywhere.", "anim": "the 3D assembly on the screen rotates slowly, daylight shifts a little across the desk, steam rises from the coffee and the blue aura breathes softly."},
- "deporte": {"es": "Entreno al amanecer en una azotea: pesas, comida preparada y la luna que se va. Sueño, comida y entreno en una sola escena.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: sunrise training on a city rooftop. The hero, in a sleeveless training top and shorts, lifts a heavy dumbbell overhead with a bright green aura; drops of sweat catch the light. A jump rope and a water bottle lie at his feet. On a bench beside him: a meal-prep box with rice, chicken and vegetables and a bowl of fruit. In the sky, the pale crescent of the setting moon fades on one side while the sun rises on the other. Palette: mint #A6F5DB to emerald #12B886, warm sunrise orange on the skin, long morning shadows. Full-body shot from a low angle; the hero and the bench fill the centre and the sky gradient runs to every edge.", "anim": "the hero lifts and lowers the dumbbell in one smooth repetition, sweat drops glint, the green aura pulses with the lift, the sun rises a touch while the moon fades."},
- "musica": {"es": "Tú tocando y cantando en un estudio en casa con amigos en silueta; pósters inventados y un mando de consola para series, anime y juegos.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: a jam session in a small, cosy home studio at night. The hero plays an electric guitar and sings into a microphone, mouth open mid-note; two friends are partly visible behind him as soft silhouettes, one on drums and one on keys. The speakers pulse with visible sound waves drawn as violet energy rings, and musical notes float up as sparkles. On the wall, posters of invented anime and series with no readable text; a shelf of figures, and a TV with a game controller on the sofa. Palette: lavender #CFC2FF to electric indigo #5B3BF0, warm lamp light and a neon purple rim light. Medium shot with a slight tilt; the hero fills the centre and the room continues softly to the edges.", "anim": "the speaker rings pulse to a steady beat, notes drift upward and fade, the guitar strings vibrate and the lamp light flickers softly."},
- "pareja": {"es": "Vosotros dos al atardecer en una colina, compartiendo auriculares junto a un mapa de planes. Solo si ella quiere salir.", "refs": ["Tu foto", "La hoja del personaje", "Una foto que ella elija, solo con su permiso", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: the hero and his girlfriend, drawn from the photo she chose, sit close together on a blanket on a hilltop at sunset, sharing a pair of headphones and looking at the city lights switching on below. Next to them lie a picnic basket and a small paper map with a route of plans drawn in pink marker. A soft pink aura surrounds both of them; petals and tiny heart-shaped sparkles drift in the air. Tender and calm, no action poses. Palette: blush #FFC6DA to rose #FF3D7F sky, warm gold sun, violet dusk shadows. Wide shot, the couple seen three-quarters from behind in the centre of the frame; the sunset sky extends to every edge.", "anim": "petals and heart sparkles drift, hair and the blanket move in a light breeze, the city lights twinkle on and the sun dips slightly."},
- "metas": {"es": "Tú en una cumbre al amanecer con siete esferas doradas en círculo sobre la mano, tus siete metas, y luz que sube del valle: ahorro e inversión.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: the hero stands on a mountain summit at dawn with one palm open; above it, seven glowing golden orbs float in a perfect circle, each with a soft inner light. Some orbs shine brightly and others are dimmer, like goals at different stages. Small coins of light rise from the valley below like particles and gather into the orbs: savings and investment becoming goals. A small flag planted beside him flutters in the wind. Palette: sunflower #FFE58A to orange #FF8A00, cool blue mountains, pink dawn clouds. Wide shot from a low angle; the hero and the circle of orbs fill the centre and the sky continues calmly to the edges.", "anim": "the seven orbs orbit slowly in their circle and glow one after another, coins of light rise from the valley and the flag flutters."},
- "tiempo": {"es": "Tú meditando ante un reloj gigante de 24 horas con tu jornada real: trabajo en azul, comida en lila, horas libres en verde y la noche en añil.", "refs": ["Tu foto", "La hoja del personaje", "Su viñeta de la lámina (paso 2), recortada: guía el encuadre y la luz"], "escena": "Scene: the hero sits cross-legged in mid-air, meditating calmly in front of an enormous translucent clock face that fills the sky. The dial is a 24-hour ring: the work hours from seven to one and from two to six glow cobalt blue, the lunch hour glows lilac, the free evening hours glow mint green and the night is deep indigo with a small moon; the sun rises on the left of the ring. Small floating hourglasses and calendar pages drift around him. A thin white aura, focused and serene. Palette: pale sky #BFE6FF to cornflower #3F7BFF, mint #20D39B accents, indigo night. Medium-wide shot; the hero sits in the centre, in front of the dial, and the sky gradient extends to every edge.", "anim": "the clock hand sweeps slowly, the ring segments glow softly, the hourglasses turn and the hero floats gently up and down."}
-}
-}
-</script>
+<script type="application/json" id="prompts">{"estilo": "Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.", "referencias": "The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.", "formato": "Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.", "animacion": "Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion:", "metodo": {"titulo": "Cómo hacer las imágenes", "es": "Sin personaje ni lámina: cada imagen sale de tus dos referencias, usadas solo como estilo. Así todo el panel parece dibujado en el mismo cuaderno.", "pasos": ["Abre el generador de imágenes y adjunta tus dos referencias: el boceto Aero CNC y el guerrero de tinta. Son referencias de estilo: se copia el trazo, la acuarela y el papel, no los personajes.", "Copia el prompt de imagen del recuadro que quieras (en Personalizar, «Cambiar imagen») y saca tres o cuatro variantes. Quédate con la que mejor se funda con el papel crema.", "Si quieres movimiento, lleva la imagen elegida al generador de vídeo con el prompt de animación: 5 segundos en bucle y sin sonido.", "Súbela en el recuadro. El panel la mezcla con su papel (fusión «multiplicar»), así que el fondo crema de la imagen desaparece y solo queda el dibujo.", "En MAG manda la referencia Aero CNC y en Deporte y cuidado, el guerrero. El resto usa las dos por igual."]}, "slots": {"mag": {"es": "Boceto técnico de un motor a reacción en corte, con un blisk (disco de álabes de una pieza) en detalle y su trayectoria de cinco ejes. Todo diseño y programación: sin máquinas ni taller.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema): manda en estilo y en tema", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: a technical ink study of a turbofan jet engine in a three-quarter cutaway, the fan blades and the compressor stages drawn with precise, layered lines, and beside it a detail callout circle that opens into a close-up of a single blisk, a disc with integral curved blades, with a thin dashed toolpath spiralling over one blade in rust red. A small airliner silhouette in light pencil floats in the upper left. Construction circles, centre lines and dimension arrows surround the parts. Ultramarine and cerulean watercolour splashes sit behind the engine, ochre touches the blade edges. It reads as engineering design on paper: no machine tool, no workshop, no factory, no person. Engine slightly left of centre, blisk close-up right of centre, both inside the central area.", "anim": "the dashed toolpath slowly draws itself along the blade and starts again, the fan blades turn a few degrees, one or two watercolour blooms spread a little and settle, tiny ink flecks shimmer."}, "deporte": {"es": "Un luchador original en tinta de manga, en plena acción, con salpicaduras de acuarela lavanda y añil. No eres tú ni ningún personaje conocido: solo el mismo estilo de tu referencia.", "refs": ["Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo, color y energía", "Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)"], "escena": "Scene: an original martial-arts athlete drawn in expressive manga ink, caught mid-action in a deep forward stance throwing a straight punch towards the viewer, seen from a low three-quarter angle with strong foreshortening on the fist. Original design, not based on any existing character: short tousled dark hair swept by the motion, focused eyes, a cropped lavender-and-navy training jacket over a dark tank top, an ochre cloth belt with a small rust-red knot, dark training trousers and wrapped hands. Bold ink outlines with cross-hatching in the shadows, speed lines behind the fist, and lavender, indigo and soft blue watercolour splashes and splatter bursting around the figure like energy. A faint construction circle and a balance line under the feet, as in a figure study. The figure is centred, from the knees up, inside the central area.", "anim": "the jacket hem and the hair flutter, the speed lines pulse softly, the watercolour splatter drifts a little outward and settles back; the fist and the face stay still."}, "leadec": {"es": "Vista explosionada de un conjunto industrial genérico: carcasa, eje, rodamientos, engranaje y tapa. Nada de la empresa ni de tu puesto.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: an exploded-view ink drawing of a generic industrial assembly: a rectangular housing at the bottom, a shaft with two bearings, a spur gear and a cover plate floating apart above it along a dashed vertical explosion axis, drawn on a faint isometric grid. Empty balloon circles with leader lines point to the parts. Teal and cerulean watercolour washes pool under the parts, a touch of ochre on the gear teeth. No company logos, no real product, no people.", "anim": "the parts drift a few millimetres apart along the dashed axis and back together, the gear turns slowly, the teal wash breathes."}, "contenido": {"es": "Un móvil en trípode grabando un cigüeñal dibujado como estudio técnico, y arriba seis fotogramas en arco: uno lleno (el vídeo hecho) y cinco por hacer.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: an ink sketch of a vertical smartphone on a small tripod, filming a crankshaft drawn beside it as a technical study, with its main journals, crank pins, webs and counterweights clearly drawn, a dash-dot centre line and a dashed rotation arrow. Above, six small empty frames run in a gentle arc: the first one washed in warm ochre, the other five only outlined. Ochre and warm yellow watercolour washes, a little ultramarine in the shadows, one small rust-red recording dot on the phone.", "anim": "the crankshaft turns slowly a quarter turn and back, the small red dot on the phone blinks, the ochre wash in the first frame shimmers."}, "lovemoon": {"es": "Una luna creciente en tinta y acuarela magenta y violeta, con dos zorros sentados en su curva.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: a large crescent moon drawn in ink and wet watercolour, magenta and violet washes bleeding into each other, with two small fox silhouettes in solid ink sitting side by side on the lower curve of the moon, facing each other. A faint pencil construction circle completes the moon's full outline, with centre lines through it. A few hand-drawn four-pointed stars around it and plenty of bare paper.", "anim": "the stars twinkle, the foxes' tails sway gently, the magenta wash ripples softly."}, "musica": {"es": "Bodegón en tinta: guitarra eléctrica, cascos y una bobina de película con la tira suelta. Música, series y cine en una sola lámina.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: an ink still life of an electric guitar leaning diagonally across the sheet, a pair of over-ear headphones in the lower left, and a film reel in the upper right with a loose strip of film curling down across the foreground, plus two small musical notes drawn as ink flourishes. Burnt-orange and sienna watercolour washes, a touch of ultramarine in the shadows, a few ink splatters.", "anim": "the film strip curls and uncurls slightly, the reel turns, the notes float up and fade, one guitar string vibrates."}, "pareja": {"es": "Solo objetos, sin personas: dos tazas en una mesa de café, dos entradas de cine cruzadas y un atardecer en acuarela.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: objects only, no people: two coffee cups side by side on a small café table drawn in ink, two cinema tickets crossed in front of them, and a little heart taking shape in the rising steam; behind, a loose sunset over a horizon line, washed in carmine and soft ochre, with a pencil construction circle around the sun. Warm and quiet, lots of bare paper.", "anim": "the steam rises and curls, the heart in the steam forms and fades, the sunset wash glows a little."}, "metas": {"es": "Plano técnico de siete esferas en arco sobre el perfil de una montaña, con un camino discontinuo hasta la bandera.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: a technical drawing of seven spheres arranged on an arc above a mountain profile, each sphere drawn with a construction circle, a centre cross and a leader line to an empty label box. Three spheres are filled with sap-green and ochre watercolour, four are only outlined. A dashed path climbs the mountain to a small rust-red flag on the summit. Sage and ochre washes, a little ultramarine in the far ridges.", "anim": "the spheres glow softly one after another, the dashed path draws itself upward, the flag ripples."}, "tiempo": {"es": "Una esfera de 24 horas dibujada como un astrolabio, con arcos de acuarela: trabajo en turquesa, comida en lavanda, horas libres en verde y la noche en añil.", "refs": ["Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)", "Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)"], "escena": "Scene: a large 24-hour dial drawn like an astrolabe in technical ink: concentric circles, 24 tick marks, a single rust-red hand, and watercolour arcs laid on the ring: a teal arc for working hours, a muted lavender arc for lunch, a sage-green arc for free hours and an indigo arc for the night. A small sun and a crescent moon sit near the edges, with construction lines and a compass mark.", "anim": "the hand moves smoothly a few degrees and back, the sun and the moon drift slightly, the washes shimmer."}}}</script>
 <script src="https://cdn.jsdelivr.net/npm/morphdom@2.7.4/dist/morphdom-umd.min.js"></script>
 <script>
 {
@@ -513,23 +508,23 @@ try{PROMPTS=JSON.parse($("prompts").textContent)}catch(e){}
 
 /* ---------- secciones ---------- */
 const A={
- mag:{n:"MAG Industries",d:"Consultora CAM y app de documentación",g:["#FFC48A","#FF6A1A"],cats:["MAG consultora"]},
- lovemoon:{n:"Love Moon",d:"Nuestra app de pareja",g:["#FFB8DE","#9B4DFF"],cats:["Love Moon"]},
- contenido:{n:"Contenido",d:"Vídeos de ingeniería para monetizar",g:["#FFE58A","#FF9F1A"],cats:["Guiones","Producción de vídeo","Redes sociales"]},
- leadec:{n:"Leadec",d:"Mi trabajo principal",g:["#9CCBFF","#2F5BFF"],cats:["Leadec"]},
- deporte:{n:"Deporte y cuidado",d:"Sueño, comida, entreno y rutina",g:["#A6F5DB","#12B886"],cats:["Gimnasio","Cuidado personal"]},
- musica:{n:"Música y entretenimiento",d:"Canciones, covers, series y anime",g:["#CFC2FF","#5B3BF0"],cats:["Música y entretenimiento"]},
- pareja:{n:"Con mi novia",d:"Planes y fechas juntos",g:["#FFC6DA","#FF3D7F"],cats:["Pareja"]},
- metas:{n:"Metas",d:"Dinero, inversión y metas de vida",g:["#FFE58A","#FF8A00"],cats:["Idioma","Aprendizaje"]},
- tiempo:{n:"Mi tiempo",d:"Cómo se me va cada día",g:["#BFE6FF","#3F7BFF"],cats:[]}
+ mag:{n:"MAG Industries",d:"Consultora CAM y app de documentación",g:["#BFD3F2","#3460C0"],cats:["MAG consultora"]},
+ lovemoon:{n:"Love Moon",d:"Nuestra app de pareja",g:["#F0C6DC","#C2408F"],cats:["Love Moon"]},
+ contenido:{n:"Contenido",d:"Vídeos de ingeniería para monetizar",g:["#F1DFA8","#C99412"],cats:["Guiones","Producción de vídeo","Redes sociales"]},
+ leadec:{n:"Leadec",d:"Mi trabajo principal",g:["#B7E3E3","#0E9AA0"],cats:["Leadec"]},
+ deporte:{n:"Deporte y cuidado",d:"Sueño, comida, entreno y rutina",g:["#D5CCF2","#4B3A9E"],cats:["Gimnasio","Cuidado personal"]},
+ musica:{n:"Música y entretenimiento",d:"Canciones, covers, series, anime y películas",g:["#F6D2B0","#E07A1A"],cats:["Música y entretenimiento"]},
+ pareja:{n:"Con mi novia",d:"Planes y fechas juntos",g:["#EFC2BB","#B5332E"],cats:["Pareja"]},
+ metas:{n:"Metas",d:"Dinero, inversión y metas de vida",g:["#CDE6C2","#4FA03A"],cats:["Idioma","Aprendizaje"]},
+ tiempo:{n:"Mi tiempo",d:"Cómo se me va cada día",g:["#D6DEEA","#4A5A7A"],cats:[]}
 };
 const PROJ=["mag","lovemoon","contenido"];
 const SECS=["leadec","deporte","musica","pareja","metas","tiempo"];
 const DEFSIZE={leadec:"w",tiempo:"w"};
-const SW={fuego:["#FFB36B","#FF4A1A"],oro:["#FFE58A","#FF9F1A"],cielo:["#BFE6FF","#3F7BFF"],cobalto:["#9CCBFF","#2F5BFF"],bosque:["#A6F5DB","#12B886"],uva:["#CFC2FF","#5B3BF0"],chicle:["#FFC6DA","#FF3D7F"],noche:["#6B5BD6","#1A1050"]};
+const SW={ultramar:["#BFD3F2","#3460C0"],ceruleo:["#B7E3E3","#0E9AA0"],indigo:["#D5CCF2","#4B3A9E"],siena:["#F6D2B0","#E07A1A"],ocre:["#F1DFA8","#C99412"],carmin:["#EFC2BB","#B5332E"],salvia:["#CDE6C2","#4FA03A"],tinta:["#C9CDD8","#1B2340"]};
 const CATS=[["Leadec","leadec"],["Trayecto","otros"],["Guiones","contenido"],["Producción de vídeo","contenido"],["Redes sociales","contenido"],["MAG consultora","mag"],["Love Moon","lovemoon"],["Pareja","pareja"],["Gimnasio","deporte"],["Cuidado personal","deporte"],["Música y entretenimiento","musica"],["Idioma","metas"],["Aprendizaje","metas"],["Descanso","otros"],["Casa y recados","otros"],["Otro","otros"]];
 const CAT2=Object.fromEntries(CATS);
-const GROUPS=[["leadec","Leadec"],["mag","MAG"],["deporte","Deporte y cuidado"],["lovemoon","Love Moon"],["contenido","Contenido"],["pareja","Pareja"],["metas","Crecimiento"],["musica","Música"],["otros","Otros"]];
+const GROUPS=[["leadec","Leadec"],["mag","MAG"],["musica","Música"],["lovemoon","Love Moon"],["contenido","Contenido"],["pareja","Pareja"],["metas","Crecimiento"],["deporte","Deporte y cuidado"],["otros","Otros"]];
 const GNAME=Object.fromEntries(GROUPS);
 const KC=k=>"var(--k-"+k+")";
 const FRENTE={Contenido:"contenido",Leadec:"leadec",MAG:"mag","Love Moon":"lovemoon",Personal:"metas"};
@@ -588,20 +583,82 @@ const GLASS=(x,y,w,h,r)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"
 const HEART="M0 10C-12 2-16-6-10-11-6-14-1-12 0-8 1-12 6-14 10-11 16-6 12 2 0 10Z";
 function gearPath(R,r,n){const pts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,s=Math.PI/n;[[a-s*.55,r],[a-s*.3,R],[a+s*.3,R],[a+s*.55,r]].forEach(([b,rr])=>pts.push((Math.cos(b)*rr).toFixed(1)+","+(Math.sin(b)*rr).toFixed(1)))}return "M"+pts.join("L")+"Z"}
 const GEAR=gearPath(31,24,10);
+const INK="#1B2340",PAPER="#F4EEE2",RUST="#B5332E";
+const rnd=s=>()=>(s=s*16807%2147483647)/2147483647;
+const WASH=(cx,cy,rx,ry,c,o,seed)=>{const r=rnd(seed),n=13,p=[];for(let i=0;i<n;i++){const a=i/n*6.283,k=.74+r()*.46;p.push([cx+Math.cos(a)*rx*k,cy+Math.sin(a)*ry*k])}
+ const m=(a,b)=>((a[0]+b[0])/2).toFixed(1)+" "+((a[1]+b[1])/2).toFixed(1);let d="M"+m(p[n-1],p[0]);for(let i=0;i<n;i++)d+="Q"+p[i][0].toFixed(1)+" "+p[i][1].toFixed(1)+" "+m(p[i],p[(i+1)%n]);
+ return '<path class="wash" d="'+d+'Z" style="fill:'+c+';stroke:'+c+'" fill-opacity="'+o+'" stroke-width="1.1" stroke-opacity="'+Math.min(1,o*1.5).toFixed(2)+'"/>'};
+const SPL=(seed,cx,cy,rad,n,c)=>{const r=rnd(seed);let s="";for(let i=0;i<n;i++){const a=r()*6.283,d=rad*(.35+r()*.9),z=(r()*r()*2.6+.45).toFixed(1);s+='<circle cx="'+(cx+Math.cos(a)*d).toFixed(1)+'" cy="'+(cy+Math.sin(a)*d*.72).toFixed(1)+'" r="'+z+'" style="fill:'+c+'"/>'}return '<g class="spl">'+s+'</g>'};
+const CON=(cx,cy,r)=>'<g class="con"><circle cx="'+cx+'" cy="'+cy+'" r="'+r+'"/><path d="M'+(cx-r-16)+' '+cy+'H'+(cx+r+16)+'M'+cx+' '+(cy-r-16)+'V'+(cy+r+16)+'"/></g>';
+const BAL=(x,y,lx,ly)=>'<path class="thin" d="M'+lx+' '+ly+'L'+(x-7)+' '+y+'"/><circle cx="'+x+'" cy="'+y+'" r="7" class="p"/>';
+const STAR=(x,y,s,d)=>'<use href="#spark" x="'+(x-s/2)+'" y="'+(y-s/2)+'" width="'+s+'" height="'+s+'" color="'+INK+'" class="tw" style="animation-delay:'+d+'s"/>';
+const FOX='M0 0C-3-5-2-11 1-14L0-20 3-16.5 6-20 6-14C9-12 8.5-8.5 6.5-7 9.5-4 10.5 0 8 0Z';
+const W1="var(--g1)",W2="var(--g2)";
 const SC={
- mag:()=>AURA+'<g transform="rotate(-9 118 96)">'+GLASS(70,52,100,74,10)+'<g stroke="#FF7A1A" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".85"><path d="M82 66h46M82 75h30"/><circle cx="100" cy="102" r="12"/><path d="M88 102h24M100 90v24" stroke-dasharray="2 3"/><rect x="122" y="104" width="40" height="15" rx="2"/><path d="M135 104v15M148 104v15"/></g></g>'+SHD(186,172,52)+'<g class="float"><g transform="translate(140 58)">'+GLASS(0,0,92,92,22)+'<g transform="translate(46 46)"><g class="spin"><path d="'+GEAR+'" fill="#FF6A1A"/><circle r="11" fill="#fff"/></g><path d="M-33 0a33 33 0 0 1 66 0z" fill="#fff" opacity=".18"/></g></g></g><path d="M238 62c22 8 30 24 22 38s-26 16-30 32" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 7" class="dash"/>'+SPK([[64,46,12,0],[258,152,10,.8],[232,38,8,1.6]]),
- lovemoon:()=>AURA+SHD(160,174,48)+'<g class="float"><circle cx="160" cy="98" r="54" fill="url(#gGlass)"/><circle cx="160" cy="98" r="54" fill="url(#gShine)" opacity=".5"/><g transform="translate(160 98)"><circle r="36" fill="url(#gMoon)" mask="url(#mCres)"/></g><g transform="translate(194 70)"><g class="beat"><path d="'+HEART+'" fill="#FF4FA3"/></g></g></g>'+SPK([[70,52,12,0],[250,60,9,.7],[96,150,8,1.3],[240,140,11,1.9]]),
- contenido:()=>AURA+'<g transform="rotate(-13 116 108)">'+GLASS(90,54,54,98,12)+'<rect x="96" y="62" width="42" height="50" rx="7" fill="#FFD36B"/></g><g transform="rotate(13 204 108)">'+GLASS(176,54,54,98,12)+'<rect x="182" y="62" width="42" height="50" rx="7" fill="#FFC23D"/></g>'+SHD(160,178,46)+'<g class="float">'+GLASS(126,38,68,124,16)+'<rect x="133" y="46" width="54" height="74" rx="10" fill="#FF9F1A"/><path d="M152 70l18 13-18 13z" fill="#fff"/><rect x="133" y="128" width="54" height="6" rx="3" fill="#FFE2B0"/><rect x="133" y="128" width="32" height="6" rx="3" fill="#FF7A1A"/><rect x="133" y="141" width="38" height="6" rx="3" fill="#EFE6FF"/></g><circle cx="214" cy="46" r="7" fill="#FF3D3D" class="blink"/>'+SPK([[70,60,11,0],[258,150,9,1],[250,76,7,.5]]),
- leadec:()=>AURA+SHD(160,178,66)+'<g class="float">'+GLASS(88,40,144,100,16)+'<g transform="translate(160 90)" stroke="#2F5BFF" stroke-width="2.2" fill="none" stroke-linejoin="round"><path d="M0-30l32 17v34L0 38-32 21v-34z" fill="#2F5BFF" fill-opacity=".1"/><path d="M-32-13L0 4 32-13M0 4v34"/><path d="M-12-6l24-13" opacity=".5"/></g><rect x="150" y="140" width="20" height="14" fill="#fff" opacity=".9"/><rect x="132" y="152" width="56" height="6" rx="3" fill="#fff"/></g><g class="bob">'+GLASS(222,46,48,44,10)+'<rect x="222" y="46" width="48" height="12" rx="6" fill="#2F5BFF"/><path d="M236 72l7 7 13-14" fill="none" stroke="#12B886" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>'+SPK([[62,60,11,0],[78,152,8,1.2],[264,152,10,.6]]),
- deporte:()=>AURA+SHD(160,178,62)+'<g class="lift"><rect x="100" y="92" width="120" height="12" rx="6" fill="#fff"/><rect x="88" y="70" width="18" height="56" rx="6" fill="url(#gGlass)"/><rect x="72" y="80" width="16" height="36" rx="5" fill="#0E8F6A"/><rect x="214" y="70" width="18" height="56" rx="6" fill="url(#gGlass)"/><rect x="232" y="80" width="16" height="36" rx="5" fill="#0E8F6A"/></g><path d="M52 152h56l9-15 11 28 11-38 9 25h120" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="190 30" class="dash"/><g transform="translate(70 48)"><circle r="17" fill="url(#gGlass)"/><path d="M5-9a10 10 0 1 0 4 15A8 8 0 0 1 5-9z" fill="#0E8F6A"/></g>'+SPK([[252,48,12,.3],[262,122,8,1.1]]),
- musica:()=>AURA+SHD(150,178,56)+'<g class="float"><g transform="translate(146 98)"><circle r="56" fill="#1E1238"/><circle r="46" fill="none" stroke="#3A2A6B" stroke-width="2"/><circle r="38" fill="none" stroke="#3A2A6B" stroke-width="2"/><circle r="30" fill="none" stroke="#3A2A6B" stroke-width="2"/><g class="spin"><circle r="20" fill="#7C4DFF"/><path d="M-20 0a20 20 0 0 1 20-20v20z" fill="#A98BFF"/><circle r="4" fill="#fff"/></g><path d="M-50-18a54 54 0 0 1 30-34" stroke="#fff" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/></g></g><g class="eq" transform="translate(214 74)"><rect x="0" y="0" width="9" height="60" rx="4.5" fill="#fff"/><rect x="14" y="0" width="9" height="60" rx="4.5" fill="#fff"/><rect x="28" y="0" width="9" height="60" rx="4.5" fill="#fff"/><rect x="42" y="0" width="9" height="60" rx="4.5" fill="#fff"/></g><g class="drift"><path d="M84 52V30l16-4v20" fill="none" stroke="#fff" stroke-width="3"/><circle cx="80" cy="52" r="5" fill="#fff"/><circle cx="96" cy="46" r="5" fill="#fff"/></g>'+SPK([[262,48,10,.4],[70,152,9,1.2]]),
- pareja:()=>AURA+SHD(160,178,58)+'<g class="float"><g transform="translate(140 96)"><g class="beat"><path d="'+HEART+'" transform="scale(3.1)" fill="url(#gGlass)"/></g></g><g transform="translate(184 106)"><g class="beat" style="animation-delay:-.5s"><path d="'+HEART+'" transform="scale(2.6)" fill="#FF3D7F"/><path d="'+HEART+'" transform="scale(2.6)" fill="url(#gShine)" opacity=".45"/></g></g></g><g class="bob">'+GLASS(226,38,46,44,10)+'<rect x="226" y="38" width="46" height="12" rx="6" fill="#FF3D7F"/><circle cx="249" cy="68" r="7" fill="#FF8DB4"/></g>'+SPK([[66,56,12,0],[88,152,9,.9],[258,142,10,1.5]]),
- metas:()=>AURA+'<path d="M96 176l46-64 20 26 18-20 44 58z" fill="url(#gGlass)"/><path d="M142 112l10 14-10-4-8 8z" fill="#fff" opacity=".9"/><g transform="translate(180 118)"><path d="M0 0v-26" stroke="#fff" stroke-width="2.5"/><path d="M0-26l16 5-16 6z" fill="#FF3D3D" class="flag"/></g>'+[0,1,2,3,4,5,6].map(i=>{const a=Math.PI*(1.08+i/6*.84),x=160+Math.cos(a)*96,y=124+Math.sin(a)*82;return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><g class="glow" style="animation-delay:'+(i*.35)+'s"><circle r="13" fill="url(#gOrb)"/><ellipse cx="-4" cy="-5" rx="4" ry="2.6" fill="#fff" opacity=".85"/></g></g>'}).join("")+SPK([[66,162,9,.5],[256,164,8,1.4]]),
- tiempo:()=>{const P=dayPlan(today()),R=54,cx=160,cy=96,ang=h=>h/24*Math.PI*2-Math.PI/2;
+ mag:()=>{let fan="";for(let i=0;i<12;i++){const a=i/12*6.283;fan+='M88 104L'+(88+Math.cos(a)*13).toFixed(1)+' '+(104+Math.sin(a)*45).toFixed(1)}
+  let bl="";for(let i=0;i<14;i++){const a=i/14*6.283,b=a+.42;bl+='M'+(Math.cos(a)*9).toFixed(1)+' '+(Math.sin(a)*9).toFixed(1)+'Q'+(Math.cos(a+.3)*20).toFixed(1)+' '+(Math.sin(a+.3)*20).toFixed(1)+' '+(Math.cos(b)*28).toFixed(1)+' '+(Math.sin(b)*28).toFixed(1)}
+  return WASH(150,108,104,66,W2,.2,7)+WASH(112,96,58,42,W1,.55,3)+WASH(262,58,40,34,W1,.6,11)+SPL(5,216,150,46,22,W2)+SPL(9,60,60,30,10,INK)
+  +CON(150,104,44)+'<g class="con"><path d="M18 168H302M36 18V186"/></g>'
+  +'<g class="ink"><path d="M88 58C130 52 190 60 226 80L246 92V116L226 128C190 148 130 156 88 150"/><ellipse cx="88" cy="104" rx="14" ry="46" class="p"/><path class="thin" d="'+fan+'"/><path d="M88 92Q72 104 88 116"/><path class="thin" d="M112 72V136M122 74V134M132 77V131M142 80V128M152 83V125M162 86V122M172 88V120M182 90V118"/><path d="M226 92L264 104L226 116"/><path class="thin" d="M200 84H246M200 124H246"/></g>'
+  +'<g class="con"><circle cx="150" cy="104" r="20"/><path d="M168 94L238 66"/></g>'
+  +'<g class="ink" transform="translate(262 58)"><g class="spin"><circle r="30" class="p"/><circle r="9"/><path class="thin" d="'+bl+'"/></g><path class="rust dash" stroke-dasharray="4 4" d="M-22-10Q-6-24 12-22Q24-14 22 4"/></g>'
+  +'<g class="ink thin"><path d="M22 38Q44 33 70 37Q44 42 22 40Z"/><path d="M40 37L52 26L57 37M42 39L54 48L58 39M24 38L20 30L28 37"/></g>'
+  +'<g class="ink thin dash" stroke-dasharray="6 5"><path d="M28 86H66M24 104H66M28 122H66"/></g>'},
+ deporte:()=>WASH(160,104,92,64,W2,.22,4)+WASH(150,112,50,44,W1,.6,8)+SPL(3,214,74,48,26,W2)+SPL(12,96,150,36,14,INK)+CON(160,112,34)
+  +'<g class="ink"><g class="lift"><path d="M140 86C138 58 182 58 180 86" style="stroke-width:5"/><path d="M140 86C140 66 180 66 180 86" class="thin"/><circle cx="160" cy="112" r="34" class="p"/><path class="thin" d="M178 96l8-6M182 104l9-6M184 113l9-6M183 122l8-6M179 130l7-5"/><path d="M142 98Q150 92 158 92" class="thin"/></g>'
+  +'<path d="M196 158H262" style="stroke-width:4"/><rect x="200" y="144" width="10" height="28" rx="2" class="p"/><rect x="212" y="148" width="7" height="20" rx="2" class="p"/><rect x="239" y="148" width="7" height="20" rx="2" class="p"/><rect x="248" y="144" width="10" height="28" rx="2" class="p"/></g>'
+  +'<path class="ink dash" stroke-dasharray="190 30" d="M36 176H84L92 162 102 188 112 150 120 176H190"/>'
+  +'<g class="ink thin"><path d="M120 60L104 48M118 52L108 38M200 60L216 48M202 52L212 38"/></g>'
+  +'<g transform="translate(62 50)" class="ink"><path d="M6-12A13 13 0 1 0 10 8A10 10 0 0 1 6-12Z" style="fill:'+W2+'" fill-opacity=".35"/></g>'+STAR(262,40,11,.3)+STAR(284,128,8,1.1),
+ leadec:()=>{let t="";for(let i=0;i<16;i++){const a=i/16*6.283;t+='M'+(160+Math.cos(a)*26).toFixed(1)+' '+(70+Math.sin(a)*12).toFixed(1)+'L'+(160+Math.cos(a)*31).toFixed(1)+' '+(70+Math.sin(a)*14.5).toFixed(1)}
+  return WASH(160,128,84,46,W2,.2,6)+WASH(154,96,46,70,W1,.55,2)+SPL(7,238,160,36,16,W2)
+  +'<g class="con"><path d="M160 10V190"/><path d="M60 170L160 120 260 170M60 120L160 70 260 120"/></g>'
+  +'<g class="ink"><path d="M126 132L160 115 194 132 160 149Z" class="p"/><path d="M126 132V156L160 173 194 156V132M160 149V173"/><path class="thin" d="M134 160V146M186 160V146"/><ellipse cx="160" cy="132" rx="9" ry="4.5"/></g>'
+  +'<g class="ink bob"><path d="M155 104V80M165 104V80"/><ellipse cx="160" cy="104" rx="5" ry="2.5" class="p"/><path class="thin" d="'+t+'"/><ellipse cx="160" cy="70" rx="26" ry="12" class="p"/><ellipse cx="160" cy="70" rx="8" ry="3.6"/>'
+  +'<path d="M140 34L160 24 180 34 160 44Z" class="p"/><path class="thin" d="M140 34V38L160 48 180 38V34M160 44V48"/></g>'
+  +'<g class="ink">'+BAL(236,34,182,36)+BAL(242,70,188,70)+BAL(236,136,196,138)+'</g>'},
+ contenido:()=>{let fr="";for(let i=0;i<6;i++){const x=56+i*36,y=26+Math.abs(i-2.5)*4;fr+=(i===0?WASH(x+12,y+9,15,11,W2,.55,20+i):"")+'<rect x="'+x+'" y="'+y+'" width="24" height="17" rx="2" class="p"/>'}
+  return WASH(150,112,104,62,W2,.18,8)+WASH(118,98,40,54,W1,.6,5)+SPL(4,250,150,40,18,W2)+CON(232,118,30)
+  +'<g class="ink">'+fr+'<rect x="96" y="54" width="46" height="88" rx="8" class="p"/><rect x="101" y="62" width="36" height="66" rx="3"/><path d="M114 86L128 95 114 104Z" style="fill:'+INK+'"/><path d="M119 142V158M119 158L102 186M119 158L136 186M119 158V188"/></g>'
+  +'<circle cx="134" cy="67" r="3" fill="'+RUST+'" class="blink"/>'
+  +'<g class="ink"><path class="con" d="M166 118H300"/><rect x="170" y="112" width="16" height="12" rx="2" class="p"/><rect x="222" y="112" width="16" height="12" rx="2" class="p"/><rect x="274" y="112" width="16" height="12" rx="2" class="p"/>'
+  +'<path d="M186 110L192 84H210L222 110M186 126L192 152H210L222 126" class="p"/><rect x="194" y="80" width="14" height="10" rx="2" class="p"/><rect x="194" y="146" width="14" height="10" rx="2" class="p"/>'
+  +'<path d="M238 110L244 92H262L274 110M238 126L244 140H262L274 126" class="p"/><rect x="246" y="138" width="14" height="10" rx="2" class="p"/>'
+  +'<path class="thin rust dash" stroke-dasharray="5 4" d="M300 96A30 30 0 0 1 300 140"/></g>'},
+ lovemoon:()=>WASH(160,98,80,66,W1,.5,9)+WASH(150,104,54,54,W2,.22,3)+SPL(6,230,150,40,16,W2)
+  +'<g class="con"><circle cx="160" cy="98" r="52"/><path d="M90 98H230M160 30V166"/></g>'
+  +'<g transform="translate(160 98) scale(1.45)"><circle r="36" style="fill:'+W2+'" fill-opacity=".45" mask="url(#mCres)"/><circle r="36" class="ink" mask="url(#mCres)"/><circle cx="15" cy="-11" r="31" class="ink" clip-path="url(#cMoon)"/></g>'
+  +'<g transform="translate(120 152)"><g class="beat"><path d="'+FOX+'" fill="'+INK+'" transform="scale(1.7)"/><path d="M14 0C24 1 27-8 22-12" class="ink"/></g></g><g transform="translate(150 150) scale(-1 1)"><path d="'+FOX+'" fill="'+INK+'" transform="scale(1.6)"/><path d="M13 0C22 1 25-7 21-11" class="ink"/></g>'
+  +STAR(70,48,13,0)+STAR(250,52,10,.7)+STAR(96,140,8,1.3)+STAR(258,124,11,1.9)+STAR(226,30,7,.4),
+ musica:()=>WASH(150,110,106,62,W2,.2,5)+WASH(126,118,60,46,W1,.6,7)+WASH(250,64,40,36,W1,.55,13)+SPL(8,70,70,34,14,W2)+SPL(2,280,160,26,10,INK)
+  +'<g class="ink" transform="rotate(-32 132 122)"><path d="M82 122C82 100 98 94 110 98C118 101 122 97 130 97C148 97 156 110 156 122C156 136 148 148 130 148C122 148 118 143 110 146C98 150 82 144 82 122Z" class="p"/><circle cx="128" cy="122" r="9"/><path d="M156 118H232V126H156" class="p"/><path d="M232 116L252 112V136L232 130Z" class="p"/><path class="thin" d="M92 119H244M92 122H244M92 125H244"/><path class="thin" d="M104 112V132"/></g>'
+  +'<g class="ink" transform="translate(250 64)"><g class="spin"><circle r="30" class="p"/><circle r="5"/>'+[0,1,2,3,4].map(i=>'<circle cx="'+(Math.cos(i*1.2566)*17).toFixed(1)+'" cy="'+(Math.sin(i*1.2566)*17).toFixed(1)+'" r="7"/>').join("")+'</g></g>'
+  +'<g class="ink"><path d="M226 86C216 120 250 140 236 176" class="thin"/><path d="M240 92C232 124 264 144 252 178" class="thin"/><path class="thin" d="M232 104h8M234 120h9M238 136h9M240 152h9M241 166h8" stroke-dasharray="3 3"/></g>'
+  +'<g class="ink"><path d="M42 172V152C42 128 82 128 82 152V172"/><rect x="34" y="152" width="14" height="24" rx="5" class="p"/><rect x="76" y="152" width="14" height="24" rx="5" class="p"/></g>'
+  +'<g class="ink drift"><path d="M96 46V26L114 21V41"/><ellipse cx="92" cy="47" rx="5" ry="3.6" style="fill:'+INK+'"/><ellipse cx="110" cy="42" rx="5" ry="3.6" style="fill:'+INK+'"/></g>',
+ pareja:()=>WASH(236,62,62,40,W2,.3,4)+WASH(160,130,92,46,W1,.55,6)+SPL(10,92,60,32,14,W2)
+  +'<g class="con"><circle cx="236" cy="96" r="30"/><path d="M40 96H300"/></g>'
+  +'<g class="ink"><path d="M206 96A30 30 0 0 1 266 96" style="fill:'+W2+'" fill-opacity=".35"/><path class="thin" d="M196 86l-10-4M206 70l-8-8M236 58V48M266 70l8-8M276 86l10-4"/></g>'
+  +'<g class="ink"><path d="M60 160H262"/><path d="M110 120H146L142 156H114Z" class="p"/><path d="M146 128C158 128 158 146 144 146"/><ellipse cx="128" cy="157" rx="26" ry="4" class="p"/><path d="M168 122H202L198 156H172Z" class="p"/><path d="M202 130C214 130 214 148 200 148"/><ellipse cx="185" cy="157" rx="24" ry="4" class="p"/></g>'
+  +'<g class="ink thin dash" stroke-dasharray="20 6"><path d="M124 112C118 102 130 96 124 84M134 112C128 100 140 94 134 80M180 112C174 100 188 94 182 82"/></g>'
+  +'<g transform="translate(158 66)"><g class="beat"><path d="'+HEART+'" transform="scale(1.3)" class="ink" style="fill:'+W2+'" fill-opacity=".5"/></g></g>'
+  +'<g class="ink" transform="rotate(-14 70 176)"><rect x="40" y="166" width="60" height="24" rx="3" class="p"/><path class="thin" d="M84 166V190" stroke-dasharray="2 3"/></g><g class="ink" transform="rotate(10 84 172)"><rect x="56" y="162" width="60" height="24" rx="3" class="p"/><path class="thin" d="M100 162V186" stroke-dasharray="2 3"/></g>',
+ metas:()=>{const M=its("metas","meta");
+  return WASH(160,150,120,40,W2,.18,3)+WASH(160,90,96,54,W1,.45,9)+SPL(5,262,40,28,12,W2)
+  +'<g class="ink"><path d="M24 182L92 124 118 146 160 96 196 136 220 118 298 182" class="p"/><path class="thin" d="M160 96L150 120M160 96L172 122M92 124L86 140"/></g>'
+  +'<path class="ink thin dash" stroke-dasharray="4 4" d="M60 180C90 170 110 160 124 146S150 112 160 98"/><g transform="translate(160 96)" class="ink"><path d="M0 0V-20"/><path d="M0-20L14-15 0-10Z" fill="'+RUST+'" class="flag"/></g>'
+  +[0,1,2,3,4,5,6].map(i=>{const a=Math.PI*(1.1+i/6*.8),x=160+Math.cos(a)*112,y=128+Math.sin(a)*92,m=M[i],p=m?metaPct(m):0;
+   return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><g class="glow" style="animation-delay:'+(i*.35)+'s">'+(p>0?'<circle r="11" style="fill:'+(p>=100?"#C99412":W2)+'" fill-opacity="'+(.15+p/100*.55).toFixed(2)+'"/>':"")+'<circle r="11" class="ink"/><path class="con" d="M-15 0H15M0-15V15"/></g></g>'}).join("")},
+ tiempo:()=>{const P=dayPlan(today()),R=60,cx=160,cy=100,ang=h=>h/24*Math.PI*2-Math.PI/2;
   const arc=(a,b,r)=>{const x0=cx+Math.cos(ang(a))*r,y0=cy+Math.sin(ang(a))*r,x1=cx+Math.cos(ang(b))*r,y1=cy+Math.sin(ang(b))*r;return "M"+x0.toFixed(1)+" "+y0.toFixed(1)+"A"+r+" "+r+" 0 "+(b-a>12?1:0)+" 1 "+x1.toFixed(1)+" "+y1.toFixed(1)};
-  const segs=[[P.bed,P.wake+24,"#2A1E6E"],...P.busy.map(b=>[b.a,b.b,b.k==="leadec"?"#2F5BFF":"#B9AEDB"]),...P.free.map(f=>[f.a,f.b,"#20D39B"])];
-  const n=new Date(),h=n.getHours()+n.getMinutes()/60,hx=cx+Math.cos(ang(h))*(R-16),hy=cy+Math.sin(ang(h))*(R-16);
-  return AURA+SHD(160,178,52)+'<g class="float"><circle cx="'+cx+'" cy="'+cy+'" r="'+(R+14)+'" fill="url(#gGlass)"/>'+segs.map(([a,b,c])=>'<path d="'+arc(a,b,R)+'" fill="none" stroke="'+c+'" stroke-width="11"/>').join("")+[0,6,12,18].map(t=>'<circle cx="'+(cx+Math.cos(ang(t))*(R-14)).toFixed(1)+'" cy="'+(cy+Math.sin(ang(t))*(R-14)).toFixed(1)+'" r="2.2" fill="#9C8CC8"/>').join("")+'<path d="M'+cx+' '+cy+'L'+hx.toFixed(1)+' '+hy.toFixed(1)+'" stroke="#FF4D88" stroke-width="4" stroke-linecap="round"/><circle cx="'+cx+'" cy="'+cy+'" r="6" fill="#FF4D88"/></g><g class="bob"><circle cx="246" cy="52" r="14" fill="#FFD66B"/><circle cx="246" cy="52" r="20" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-dasharray="3 5"/></g><g transform="translate(74 54)"><circle r="15" fill="url(#gGlass)"/><path d="M4-8a9 9 0 1 0 4 13A7 7 0 0 1 4-8z" fill="#3F4BC9"/></g>'+SPK([[262,140,9,.6],[64,150,10,1.3]])}
+  const segs=[[P.bed,P.wake+24,"#2B3570"],...P.busy.map(b=>[b.a,b.b,b.k==="leadec"?"#0E9AA0":"#A898D0"]),...P.free.map(f=>[f.a,f.b,"#6FA86A"])];
+  const n=new Date(),h=n.getHours()+n.getMinutes()/60,hx=cx+Math.cos(ang(h))*(R-18),hy=cy+Math.sin(ang(h))*(R-18);
+  let tk="";for(let i=0;i<24;i++){const a=ang(i),r0=i%6?R+8:R+5;tk+='M'+(cx+Math.cos(a)*r0).toFixed(1)+' '+(cy+Math.sin(a)*r0).toFixed(1)+'L'+(cx+Math.cos(a)*(R+12)).toFixed(1)+' '+(cy+Math.sin(a)*(R+12)).toFixed(1)}
+  return WASH(160,100,104,70,W2,.16,2)+WASH(160,100,78,70,W1,.45,5)+SPL(9,262,160,30,14,W2)+CON(cx,cy,R+24)
+  +segs.map(([a,b,c])=>'<path class="wash" d="'+arc(a,b,R)+'" fill="none" stroke="'+c+'" stroke-opacity=".8" stroke-width="12"/>').join("")
+  +'<g class="ink"><circle cx="'+cx+'" cy="'+cy+'" r="'+(R+12)+'"/><circle cx="'+cx+'" cy="'+cy+'" r="'+(R-7)+'" class="thin"/><path class="thin" d="'+tk+'"/><path d="M'+cx+' '+cy+'L'+hx.toFixed(1)+' '+hy.toFixed(1)+'" class="rust" style="stroke-width:2.6"/><circle cx="'+cx+'" cy="'+cy+'" r="3.5" fill="'+RUST+'" stroke="none"/></g>'
+  +'<g class="ink bob"><circle cx="262" cy="46" r="11" style="fill:#E0A72A" fill-opacity=".45"/><path class="thin" d="M262 28v-6M262 64v6M244 46h-6M280 46h6M249 33l-4-4M275 59l4 4M275 33l4-4M249 59l-4 4"/></g>'
+  +'<g class="ink" transform="translate(62 50)"><path d="M5-11A12 12 0 1 0 9 7A9 9 0 0 1 5-11Z" style="fill:#2B3570" fill-opacity=".3"/></g>'}
 };
 const order=()=>{const o=(S.home.orden||[]).filter(k=>SECS.includes(k));for(const k of SECS)if(!o.includes(k))o.push(k);return o};
 const size=k=>(S.home.tam&&S.home.tam[k])||DEFSIZE[k]||"s";
@@ -616,6 +673,7 @@ const numH=v=>{const t=esc(v),m=/^(\S+)\s(.+)$/.exec(t);return m?m[1]+'<small cl
 const stat=(n,l)=>'<div class="st"><span class="num">'+numH(n)+'</span><span>'+esc(l)+'</span></div>';
 const hstat=(n,l)=>'<div class="hstat"><span class="num">'+numH(n)+'</span><span>'+esc(l)+'</span></div>';
 const kpi=(n,l)=>'<div class="kpi"><span class="num">'+numH(n)+'</span><span>'+esc(l)+'</span></div>';
+const STARI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z" fill="currentColor"/></svg>';
 const delBtn=id=>'<button class="del" data-act="del" data-id="'+esc(id)+'" aria-label="Borrar">'+I.x+'</button>';
 function ring(p,col,sz=56){return '<svg class="ring" viewBox="0 0 40 40" width="'+sz+'" height="'+sz+'" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="var(--soft2)" stroke-width="5"/>'+(p>0?'<circle cx="20" cy="20" r="16" fill="none" stroke="'+col+'" stroke-width="5" stroke-linecap="round" stroke-dasharray="'+(Math.min(p,100)/100*100.5).toFixed(1)+' 200" transform="rotate(-90 20 20)"/>':"")+'</svg>'}
 function freshChip(e){const d=parseEs(e.actualizado);if(!d)return "";const n=diffDays(d,new Date());return '<span class="fresh'+(n>21?" old":"")+'" data-tip="Estado actualizado el '+esc(e.actualizado)+'">'+(n>21?"Revisar · ":"Actualizado ")+esc(rel(d))+'</span>'}
@@ -625,7 +683,7 @@ function road(k,{full=false}={}){const e=est(k),hist=(e.historial&&e.historial.l
  const nodes=[...hist.map(h=>({type:"past",t:h.t,f:h.f})),...sig.map((t,i)=>({type:i===0?"now":"next",t,i}))];
  if(!nodes.length)return empty("Sin pasos todavía.");
  return '<ol class="road" style="--c:'+KC(k)+'">'+nodes.map((n,j)=>'<li class="node '+n.type+(j===nodes.length-1?" last":"")+'"><span class="dot" aria-hidden="true">'+(n.type==="past"?I.check:"")+'</span>'+(n.type==="now"?'<span class="tag-now">Ahora</span>':"")+'<p class="lab">'+esc(n.t)+'</p><p class="when">'+(n.type==="past"?(n.f?"Hecho · "+esc(n.f):"Hecho"):n.type==="now"?"Siguiente paso":"Después")+'</p>'+(n.type!=="past"&&(full||n.type==="now")?'<div class="acts"><button class="mini" data-act="step-done" data-k="'+k+'" data-i="'+n.i+'">Hecho</button>'+(full?'<button class="mini" data-act="step-del" data-k="'+k+'" data-i="'+n.i+'">Quitar</button>':"")+'</div>':"")+'</li>').join("")+'</ol>'+(all.length>sig.length?'<p class="more">Y '+(all.length-sig.length)+' pasos más en <a href="#'+k+'">su página</a>.</p>':"")}
-function soloHTML(k){const L=est(k).de_ti||[];return L.length?'<ul class="tickets">'+L.map((t,i)=>'<li><span class="key" aria-hidden="true">'+I.key+'</span><p>'+esc(t)+'</p><button class="tick" style="--c:#B98500" data-act="solo-done" data-k="'+k+'" data-i="'+i+'" aria-label="Hecho">'+I.check+'</button></li>').join("")+'</ul>':empty("Nada depende solo de ti ahora mismo.")}
+function soloHTML(k){const L=est(k).de_ti||[];return L.length?'<ul class="tickets">'+L.map((t,i)=>'<li><span class="key" aria-hidden="true">'+I.key+'</span><p>'+esc(t)+'</p><button class="tick" style="--c:#A8740A" data-act="solo-done" data-k="'+k+'" data-i="'+i+'" aria-label="Hecho">'+I.check+'</button></li>').join("")+'</ul>':empty("Nada depende solo de ti ahora mismo.")}
 function thinkHTML(k,full){const L=est(k).pensar||[];return L.length?'<div class="bubbles">'+L.map((t,i)=>'<div class="bubble"><p>'+esc(t)+'</p>'+(full?'<div class="acts"><button class="mini" data-act="think-step" data-k="'+k+'" data-i="'+i+'">Convertir en paso</button><button class="mini" data-act="think-del" data-k="'+k+'" data-i="'+i+'">Quitar</button></div>':"")+'</div>').join("")+'</div>':empty("Nada pendiente de pensar.")}
 function weeksChart(cats,col){const W=catWeeks(cats);if(!W.some(w=>w.h))return empty('Aún no has apuntado tiempo aquí. Hazlo en <a href="#tiempo">Mi tiempo</a>.');const mx=Math.max(...W.map(w=>w.h))*1.18;
  return '<div class="b14" style="--c:var(--k-otros)">'+W.map((w,i)=>'<div class="b" data-tip="Semana del '+w.a.getDate()+' '+MES[w.a.getMonth()]+': '+fmtH(w.h)+'"><i style="height:'+(w.h/mx*100).toFixed(1)+'%;'+(i===W.length-1?"background:"+col:"")+'"></i>'+(w.h&&i===W.length-1?'<span class="v" style="bottom:calc('+(w.h/mx*100).toFixed(1)+'% + 4px)">'+fmtH(w.h)+'</span>':"")+'<b>'+(i%2?"":w.a.getDate()+" "+MES[w.a.getMonth()])+'</b></div>').join("")+'</div>'}
@@ -648,7 +706,7 @@ function nextLine(k){const s=(est(k).siguiente||[])[0];return s?'<p class="gl-ne
 const GL={
  leadec(){const J=its("leadec","trabajo"),open=J.filter(j=>j.estado!=="hecho");if(!J.length)return nextLine("leadec");const nx=open.filter(j=>j.entrega).sort((a,b)=>a.entrega.localeCompare(b.entrega))[0];return '<div class="glrow"><span class="num">'+open.length+'</span><span>trabajos abiertos'+(nx?'<br><b>Entrega '+esc(fmtD(nx.entrega))+'</b> · '+esc(untilTxt(until(nx.entrega))):"")+'</span></div>'},
  deporte(){const d=lastSalud(),wk=trainWeek();if(!d)return nextLine("deporte")+dots7(wk);const so=+S.cfg.sueno_obj||7.5;return '<div class="glrow">'+ring((+d.sueno||0)/so*100,"var(--k-deporte)",52)+'<span><b class="num sm">'+numH(nf(d.sueno||0)+' h')+'</b> de sueño · '+esc(fmtD(d.fecha))+(+d.kcal?'<br>'+nf(d.kcal,0)+' kcal':"")+'</span></div>'+dots7(wk)},
- musica(){const P=its("musica","proyecto").filter(p=>(+p.fase||0)<4),Se=its("musica","serie").filter(s=>s.estado!=="hecho");if(!P.length&&!Se.length)return nextLine("musica");return '<div class="glrow"><span class="num">'+P.length+'</span><span>proyectos en marcha'+(Se[0]?'<br>Viendo <b>'+esc(Se[0].titulo)+'</b>'+(+Se[0].total?" · "+(+Se[0].visto||0)+"/"+(+Se[0].total):""):"")+'</span></div>'},
+ musica(){const P=its("musica","proyecto").filter(p=>(+p.fase||0)<4),Se=its("musica","serie").filter(s=>s.estado!=="hecho"),Fp=its("musica","pelicula").filter(f=>f.estado!=="hecho");if(!P.length&&!Se.length&&!Fp.length)return nextLine("musica");return '<div class="glrow"><span class="num">'+P.length+'</span><span>proyectos en marcha'+(Se[0]?'<br>Viendo <b>'+esc(Se[0].titulo)+'</b>'+(+Se[0].total?" · "+(+Se[0].visto||0)+"/"+(+Se[0].total):""):"")+(Fp.length?'<br>'+Fp.length+(Fp.length===1?" peli":" pelis")+' por ver':"")+'</span></div>'},
  pareja(){const nx=upcoming()[0];if(!nx)return nextLine("pareja");const n=until(nx.fecha);return '<div class="glrow"><span class="num">'+(n===0?"Hoy":n)+'</span><span>'+(n===0?"":n===1?"día para<br>":"días para<br>")+'<b>'+esc(nx.titulo)+'</b></span></div>'},
  metas(){const M=its("metas","meta");if(!M.length)return nextLine("metas")+orbsMini([]);const to=totObj(M);return orbsMini(M)+'<p class="gl-line"><b>'+M.filter(m=>metaPct(m)>=100).length+' de '+M.length+'</b> conseguidas'+(to?" · "+eur(totAh(M))+" de "+eur(to):"")+'</p>'},
  tiempo(big){const W=weekFree();return '<p class="gl-line"><b class="num sm">'+numH(fmtH(freeLeft()))+'</b> libres hoy</p>'+(big?'<p class="gl-line">Esta semana: <b>'+fmtH(W.free)+'</b> libres · <b>'+fmtH(W.mine)+'</b> apuntadas en lo tuyo</p>':"")+timeline(today(),{mini:true})}
@@ -672,7 +730,7 @@ function vInicio(){const n=PROJ.length,cur=Math.min(Math.max(S.sel,0),n-1),k=PRO
  return '<section class="stage" aria-label="Proyectos"><p class="stage-h">Proyectos · <b>'+(cur+1)+' de '+n+'</b></p><div class="track" id="track" tabindex="0" aria-label="Proyectos: desliza o usa las flechas">'+PROJ.map((pk,i)=>pcard(pk,i,i===cur)).join("")+'</div><button class="arrow l" data-act="pnav" data-d="-1" aria-label="Proyecto anterior"'+(cur===0?" disabled":"")+'>'+I.back+'</button><button class="arrow r" data-act="pnav" data-d="1" aria-label="Proyecto siguiente"'+(cur===n-1?" disabled":"")+'>'+I.next+'</button><div class="dots">'+PROJ.map((pk,i)=>'<button data-act="pgo" data-i="'+i+'" aria-label="'+esc(A[pk].n)+'" aria-current="'+(i===cur)+'"></button>').join("")+'</div></section>'
  +snapHTML(k)
  +'<section aria-labelledby="secs-h"><div class="secs-head"><h2 id="secs-h" class="h2s">Tus secciones</h2><button class="'+(S.edit?"":"ghost")+'" data-act="edit" aria-pressed="'+S.edit+'">'+(S.edit?"Listo":"Personalizar")+'</button></div>'
- +(S.edit?'<div class="editbar"><p><b>Modo personalizar.</b> Cambia el orden, el tamaño, el color y la imagen de cada recuadro y de cada proyecto. Para crear las imágenes, empieza por tu personaje y por la lámina de los nueve.</p><div class="row-btns"><button class="mini" data-act="sheet" data-k="_personaje">1 · Tu personaje</button><button class="mini" data-act="sheet" data-k="_lamina">2 · Lámina de los nueve</button></div></div>':"")
+ +(S.edit?'<div class="editbar"><p><b>Modo personalizar.</b> Cambia el orden, el tamaño, el color y la imagen de cada recuadro y de cada proyecto. Las imágenes se hacen con tus dos referencias como estilo: sin personaje y sin lámina.</p><div class="row-btns"><button class="mini" data-act="sheet" data-k="_metodo">Cómo hacer las imágenes</button></div></div>':"")
  +'<div class="tiles">'+order().map(tileHTML).join("")+'</div></section>'}
 
 /* ---------- páginas ---------- */
@@ -728,12 +786,15 @@ function vDeporte(){const k="deporte",e=est(k),days=last14(),hoy=S.salud[today()
  +'<article class="card c12"><header><h3>Rutina de la semana</h3><small>Hoy, resaltado</small></header>'+rutina()+'</article>'
  +'<article class="card c6"><header><h3>Recetas</h3><small>'+S.recetas.length+'</small></header>'+(S.recetas.length?'<div class="recs">'+S.recetas.map(r=>'<div class="rec"><div><b>'+esc(r.nombre)+'</b>'+(r.nota?'<p>'+esc(r.nota)+'</p>':"")+'</div><div class="r-end">'+(+r.kcal?'<span class="due">'+nf(r.kcal,0)+' kcal</span>':"")+'<button class="del" data-act="rec-del" data-id="'+esc(r._id)+'" aria-label="Borrar">'+I.x+'</button></div></div>').join("")+'</div>':empty("Guarda aquí tus recetas con sus calorías."))+'<form class="add" data-form="rec"><input id="rec-n" name="n" required class="grow" placeholder="Nombre de la receta" autocomplete="off"><input id="rec-k" name="k" type="number" min="0" placeholder="kcal" inputmode="numeric"><input id="rec-t" name="t" class="wide" placeholder="Ingredientes o nota" autocomplete="off"><button type="submit">Guardar</button></form></article>'
  +notesCard(k,"Cuidado personal y dieta","c6")+roadCard(k,"c12")+extraEst(k)+'</div>'}
-function vMusica(){const k="musica",e=est(k),P=its(k,"proyecto"),Se=its(k,"serie");
+function vMusica(){const k="musica",e=est(k),P=its(k,"proyecto"),Se=its(k,"serie"),Fi=its(k,"pelicula"),FP=Fi.filter(f=>f.estado!=="hecho"),FV=Fi.filter(f=>f.estado==="hecho").sort((a,b)=>String(b.visto_el||"").localeCompare(String(a.visto_el||"")));
+ const poster=f=>'<div class="film"><div class="fp"><span class="fy">'+esc(f.anio||"")+'</span><b>'+esc(f.titulo)+'</b></div><small>'+esc(f.nota||"Por ver")+'</small><div class="acts"><button class="mini" data-act="film-seen" data-id="'+esc(f._id)+'">Ya la vi</button>'+delBtn(f._id)+'</div></div>';
+ const seen=f=>{const v=+f.valoracion||0;return '<li class="row film"><div><span class="t">'+esc(f.titulo)+'</span><small>'+(f.anio?esc(f.anio)+" · ":"")+(f.visto_el?"vista el "+esc(fmtD(f.visto_el)):"vista")+(f.nota?" · "+esc(f.nota):"")+'</small></div><div class="r-end"><span class="stars" role="group" aria-label="Tu nota">'+[1,2,3,4,5].map(n=>'<button class="star'+(n<=v?" on":"")+'" data-act="film-rate" data-id="'+esc(f._id)+'" data-v="'+n+'" aria-label="'+n+' de 5" aria-pressed="'+(n===v)+'">'+STARI+'</button>').join("")+'</span><button class="mini" data-act="film-seen" data-id="'+esc(f._id)+'" aria-label="Volver a por ver">'+I.back+'</button>'+delBtn(f._id)+'</div></li>'};
  const mp=p=>{const f=Math.max(0,Math.min(4,+p.fase||0));return '<div class="mp"><div class="mp-top"><b>'+esc(p.titulo)+'</b><span class="due">'+esc(p.clase||"Canción")+(p.con?" · con "+esc(p.con):"")+'</span></div><ol class="phases">'+FASES.map((s,i)=>'<li class="'+(i<f||f===4?"done":i===f?"now":"")+'" data-tip="'+esc(s)+'">'+esc(s)+'</li>').join("")+'</ol><div class="acts">'+(f<4?'<button class="mini" data-act="fase" data-id="'+esc(p._id)+'" data-d="1">Pasar a '+esc(FASES[f+1])+'</button>':'<span class="ok">Publicado</span>')+(f>0?'<button class="mini" data-act="fase" data-id="'+esc(p._id)+'" data-d="-1" aria-label="Volver a la fase anterior">'+I.back+'</button>':"")+delBtn(p._id)+'</div></div>'};
  const se=s=>{const t=+s.total||0,v=+s.visto||0;return '<div class="se">'+ring(t?v/t*100:0,"var(--k-musica)",52)+'<div><b>'+esc(s.titulo)+'</b><small>'+esc(s.clase||"Serie")+' · '+(t?v+" de "+t:v+" vistos")+'</small></div><div class="r-end">'+(s.estado!=="hecho"?'<button class="mini" data-act="ep" data-id="'+esc(s._id)+'" aria-label="Sumar un episodio">+1</button>':'<span class="ok">Terminada</span>')+delBtn(s._id)+'</div></div>'};
- return backBar()+hero(k,{lead:esc(sinConf(e)?"Tus canciones, covers y proyectos con amigos, y lo que estás viendo o jugando.":e.resumen),stats:hstat(P.filter(p=>(+p.fase||0)<4).length,"en marcha")+hstat(P.filter(p=>(+p.fase||0)>=4).length,"publicados")+hstat(Se.filter(s=>s.estado!=="hecho").length,"viendo")+hstat(Se.filter(s=>s.estado==="hecho").length,"terminadas")})
+ return backBar()+hero(k,{lead:esc(sinConf(e)?"Tus canciones, covers y proyectos con amigos, y lo que estás viendo o jugando.":e.resumen),stats:hstat(P.filter(p=>(+p.fase||0)<4).length,"en marcha")+hstat(P.filter(p=>(+p.fase||0)>=4).length,"publicados")+hstat(Se.filter(s=>s.estado!=="hecho").length,"viendo")+hstat(FP.length,FP.length===1?"peli por ver":"pelis por ver")})
  +'<div class="grid"><article class="card c7"><header><h3>Mis canciones y proyectos</h3></header>'+(P.length?'<div class="mps">'+P.map(mp).join("")+'</div>':empty("Apunta una canción, un cover o un proyecto con amigos y ve pasándolo de fase."))+'<form class="add" data-form="mproj" data-k="musica"><input id="mp-t" name="t" required class="wide" placeholder="Título de la canción o del proyecto" autocomplete="off"><select id="mp-c" name="c" aria-label="Tipo"><option>Canción propia</option><option>Cover</option><option>Con amigos</option></select><input id="mp-w" name="w" placeholder="Con quién (opcional)" autocomplete="off"><button type="submit">Añadir</button></form></article>'
- +'<article class="card c5"><header><h3>Series, anime y juegos</h3></header>'+(Se.length?'<div class="series">'+Se.map(se).join("")+'</div>':empty("Apunta lo que estás viendo y ve sumando episodios."))+'<form class="add" data-form="serie" data-k="musica"><input id="se-t" name="t" required class="grow" placeholder="Título" autocomplete="off"><select id="se-c" name="c" aria-label="Tipo"><option>Serie</option><option>Anime</option><option>Juego</option><option>Película</option></select><input id="se-n" name="n" type="number" min="0" placeholder="Episodios" inputmode="numeric"><button type="submit">Añadir</button></form></article>'
+ +'<article class="card c5"><header><h3>Series, anime y juegos</h3></header>'+(Se.length?'<div class="series">'+Se.map(se).join("")+'</div>':empty("Apunta lo que estás viendo y ve sumando episodios."))+'<form class="add" data-form="serie" data-k="musica"><input id="se-t" name="t" required class="grow" placeholder="Título" autocomplete="off"><select id="se-c" name="c" aria-label="Tipo"><option>Serie</option><option>Anime</option><option>Juego</option></select><input id="se-n" name="n" type="number" min="0" placeholder="Episodios" inputmode="numeric"><button type="submit">Añadir</button></form></article>'
+ +'<article class="card c12 fl-col"><header><h3>Películas</h3><small>'+FP.length+' por ver · '+FV.length+' vistas</small></header><div class="films">'+(Fi.length?'<div><h4 class="sub">Por ver</h4>'+(FP.length?'<div class="posters">'+FP.map(poster).join("")+'</div>':empty("Nada pendiente. Apunta la próxima que te recomienden."))+'</div><div><h4 class="sub">Vistas</h4>'+(FV.length?'<ul class="list">'+FV.map(seen).join("")+'</ul>':empty("Cuando veas una, márcala y ponle nota."))+'</div>':'<div style="grid-column:1/-1">'+empty("Apunta las películas que quieres ver; al verlas, márcalas y ponles nota.")+'</div>')+'</div><form class="add" data-form="film" data-k="musica"><input id="fi-t" name="t" required class="wide" placeholder="Título de la película" autocomplete="off"><input id="fi-y" name="y" type="number" min="1890" max="2100" placeholder="Año" inputmode="numeric"><input id="fi-n" name="n" class="grow" placeholder="Dónde verla o quién te la recomendó" autocomplete="off"><button type="submit">Añadir</button></form></article>'
  +notesCard(k,"Pasatiempos e ideas","c6")+roadCard(k,"c6")+extraEst(k)+'</div>'}
 function planCard(tipo,title,ph,cls){const L=its("pareja",tipo).map(i=>({...i,_f:tipo==="fecha"?nextOcc(i.fecha):i.fecha})).sort((a,b)=>(a.estado==="hecho")-(b.estado==="hecho")||String(a._f||"9").localeCompare(String(b._f||"9")));
  return '<article class="card fl-col '+cls+'"><header><h3>'+title+'</h3></header>'+(L.length?'<ul class="list">'+L.map(i=>{const n=i._f?until(i._f):null;return '<li class="row'+(i.estado==="hecho"?" done":"")+'" style="--c:var(--k-pareja)">'+(tipo==="plan"?'<button class="tick" data-act="toggle" data-id="'+esc(i._id)+'" aria-label="Hecho" aria-pressed="'+(i.estado==="hecho")+'">'+I.check+'</button>':'<span class="cd" data-tip="'+esc(untilTxt(n))+'">'+(n===null?"—":n)+'</span>')+'<div><span class="t">'+esc(i.titulo)+'</span><small>'+(i._f?esc(fmtD(i._f))+" · "+esc(untilTxt(n)):"Sin fecha")+(tipo==="fecha"?" · cada año":"")+'</small></div><div class="r-end">'+delBtn(i._id)+'</div></li>'}).join("")+'</ul>':empty(tipo==="plan"?"Ningún plan apuntado todavía.":"Ninguna fecha apuntada todavía."))+'<form class="add" data-form="task" data-k="pareja" data-tipo="'+tipo+'"><input id="pl-'+tipo+'" name="t" required class="grow" placeholder="'+esc(ph)+'" autocomplete="off"><input id="pl-'+tipo+'-f" name="f" type="date" aria-label="Fecha"'+(tipo==="fecha"?" required":"")+'><button type="submit">Añadir</button></form></article>'}
@@ -778,12 +839,12 @@ function vTiempo(){const ws=weekStart(new Date()),we=ymd(new Date(ws.getFullYear
 const promptBox=(id,txt,label)=>'<div class="pbox"><div class="ptext" id="'+id+'">'+esc(txt)+'</div><button class="mini" data-act="copy" data-src="'+id+'" data-label="'+esc(label)+'">'+esc(label)+'</button></div>';
 const refs=r=>r&&r.length?'<div class="refs"><b>Adjunta en este orden:</b><ol>'+r.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></div>':"";
 function overHTML(){if(!S.sheet)return "";const k=S.sheet,P=PROMPTS;let body="";
- if(k==="_personaje"||k==="_lamina"){const p=k==="_personaje"?P.personaje:P.lamina;body='<h2 class="h2s">'+esc(p.titulo)+'</h2><p>'+esc(p.es)+'</p>'+refs(p.refs)+promptBox("pr-main",p.prompt||"","Copiar prompt")}
- else{const s=P.slots[k]||{},a=A[k];body='<div class="sh-head">'+art(k,"sh-art")+'<div><h2 class="h2s">Imagen de «'+esc(a.n)+'»</h2><p style="margin-top:6px">'+esc(s.es||"")+'</p><ul class="specs"><li>Imagen 16:9, 1920×1080 o más, en PNG, JPG o WebP.</li><li>Lo importante, en el centro: el panel recorta los bordes según el recuadro, de casi cuadrado a 2:1.</li><li>Animación: MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB.</li></ul></div></div>'+refs(s.refs)+promptBox("pr-img",P.estilo+"\n\n"+(s.escena||"")+"\n\n"+P.formato,"Copiar prompt de imagen")+promptBox("pr-anim",P.animacion+" "+(s.anim||""),"Copiar prompt de animación")+'<div class="row-btns">'+(assets?'<button data-act="upload" data-k="'+k+'">Subir imagen o vídeo</button>':'<p class="note">Para subir imágenes, abre el panel con permiso de edición.</p>')+(S.imgs[k]?'<button class="ghost" data-act="img-del" data-k="'+k+'">Quitar la actual</button>':"")+'</div>'}
+ if(k==="_metodo"){const p=P.metodo;body='<h2 class="h2s">'+esc(p.titulo)+'</h2><p>'+esc(p.es)+'</p><ol class="steps">'+p.pasos.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol>'}
+ else{const s=P.slots[k]||{},a=A[k];body='<div class="sh-head">'+art(k,"sh-art")+'<div><h2 class="h2s">Imagen de «'+esc(a.n)+'»</h2><p style="margin-top:6px">'+esc(s.es||"")+'</p><ul class="specs"><li>Imagen 16:9, 1920×1080 o más, en PNG, JPG o WebP.</li><li>Lo importante, en el centro: el panel recorta los bordes según el recuadro, de casi cuadrado a 2:1.</li><li>Animación: MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB.</li></ul></div></div>'+refs(s.refs)+promptBox("pr-img",P.estilo+"\n\n"+P.referencias+"\n\n"+(s.escena||"")+"\n\n"+P.formato,"Copiar prompt de imagen")+promptBox("pr-anim",P.animacion+" "+(s.anim||""),"Copiar prompt de animación")+'<div class="row-btns">'+(assets?'<button data-act="upload" data-k="'+k+'">Subir imagen o vídeo</button>':'<p class="note">Para subir imágenes, abre el panel con permiso de edición.</p>')+(S.imgs[k]?'<button class="ghost" data-act="img-del" data-k="'+k+'">Quitar la actual</button>':"")+'</div>'}
  return '<div class="scrim" data-act="sheet-close"></div><section class="sheet" role="dialog" aria-modal="true" aria-label="Taller de imagen"><div class="inner"><div class="sh-top"><span class="h2s">Taller de imagen</span><button class="icon" id="sh-close" data-act="sheet-close" aria-label="Cerrar">'+I.x+'</button></div>'+body+'</div></section>'}
 
 /* ---------- polvo iridiscente ---------- */
-const IRI=["#FFFFFF","#E9E2FF","#C9B8FF","#9AD7FF","#FFB8E6","#FFE08A","#B8FFF0"];
+const IRI=["#1B2340","#3460C0","#0E9AA0","#7A4FD0","#C99412","#E07A1A","#B5332E"];
 const cv=$("fx"),cx=cv.getContext("2d");let parts=[],raf=0;
 function sizeFx(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;cv.style.width=innerWidth+"px";cv.style.height=innerHeight+"px";cx.setTransform(r,0,0,r,0,0)}
 sizeFx();addEventListener("resize",()=>{sizeFx();fan()});
@@ -883,11 +944,13 @@ document.addEventListener("click",async e=>{
  }
  const it=findItem(id);if(!it)return;const ref=()=>db.doc("items/"+it._id);
  switch(a){
- case "del":if(!t.dataset.armed){arm(t);return}await snap(t.closest(".row,.job,.mp,.se,.rchip"));W(()=>ref().delete());return;
+ case "del":if(!t.dataset.armed){arm(t);return}await snap(t.closest(".film,.row,.job,.mp,.se,.rchip"));W(()=>ref().delete());return;
  case "toggle":{const done=it.estado==="hecho";if(!done)await snap(t.closest(".row"),{to:$("chip"),keep:true});W(()=>ref().update({estado:done?"pendiente":"hecho",hecho_el:done?"":today()}));return}
  case "job-move":{const ord=["pendiente","curso","hecho"],ni=Math.max(0,Math.min(2,ord.indexOf(it.estado||"pendiente")+(+t.dataset.d))),upd={estado:ord[ni],entregado:ord[ni]==="hecho"?today():""};if(ord[ni]==="hecho")await snap(t.closest(".job"),{to:$("chip"),keep:true});W(()=>ref().update(upd));return}
  case "fase":{const f=Math.max(0,Math.min(4,(+it.fase||0)+(+t.dataset.d)));if(+t.dataset.d>0)await snap(t.closest(".mp"),{to:$("chip"),keep:true});W(()=>ref().update({fase:f,estado:f>=4?"hecho":"pendiente"}));return}
  case "ep":{const v=(+it.visto||0)+1,fin=+it.total>0&&v>=+it.total;if(fin)await snap(t.closest(".se"),{to:$("chip"),keep:true});W(()=>ref().update({visto:v,estado:fin?"hecho":"pendiente"}));return}
+ case "film-seen":{const done=it.estado==="hecho";if(!done)await snap(t.closest(".film"),{to:$("chip"),keep:true});W(()=>ref().update({estado:done?"pendiente":"hecho",visto_el:done?"":today()}));return}
+ case "film-rate":{const v=+t.dataset.v;W(()=>ref().update({valoracion:v===+it.valoracion?0:v}));return}
  case "up10":{const p=Math.min(100,(+it.progreso||0)+10);await snap(t,{to:$("chip"),keep:true});W(()=>ref().update({progreso:p,estado:p>=100?"hecho":"pendiente"}));return}
  }
 });
@@ -904,7 +967,8 @@ document.addEventListener("submit",async e=>{const f=e.target.closest("form[data
  case "hours":{const it=findItem(f.dataset.id);if(it)ok=await W(()=>db.doc("items/"+it._id).update({h_real:+v("h")||0}));close=true;break}
  case "rutina":ok=await W(()=>db.collection("items").add({area:"deporte",tipo:"rutina",titulo:v("t"),dia:+v("d")||0,estado:"pendiente",creado:nowIso()}));keep=true;if(ok){const el=f.elements.namedItem("t");if(el)el.value=""}break;
  case "mproj":ok=await W(()=>db.collection("items").add({area:"musica",tipo:"proyecto",titulo:v("t"),clase:v("c"),con:v("w"),fase:0,estado:"pendiente",creado:nowIso()}));break;
- case "serie":ok=await W(()=>db.collection("items").add({area:"musica",tipo:"serie",titulo:v("t"),clase:v("c"),total:+v("n")||0,visto:0,estado:"pendiente",creado:nowIso()}));break;
+ case "film":ok=await W(()=>db.collection("items").add({area:"musica",tipo:"pelicula",titulo:v("t"),anio:v("y"),nota:v("n"),estado:"pendiente",valoracion:0,visto_el:"",creado:nowIso()}));break;
+case "serie":ok=await W(()=>db.collection("items").add({area:"musica",tipo:"serie",titulo:v("t"),clase:v("c"),total:+v("n")||0,visto:0,estado:"pendiente",creado:nowIso()}));break;
  case "meta":ok=await W(()=>db.collection("items").add({area:"metas",tipo:"meta",titulo:v("t"),objetivo:+v("o")||0,ahorrado:0,progreso:0,fecha:v("f"),estado:"pendiente",creado:nowIso()}));break;
  case "ahorro":{const it=findItem(f.dataset.id);if(!it)return;const nv=(+it.ahorrado||0)+(+v("v")||0);await snap(b,{to:$("chip"),keep:true});ok=await W(()=>db.doc("items/"+it._id).update({ahorrado:nv,estado:+it.objetivo>0&&nv>=+it.objetivo?"hecho":"pendiente"}));close=true;break}
  case "rec":ok=await W(()=>db.collection("recetas").add({nombre:v("n"),kcal:+v("k")||0,nota:v("t"),creado:nowIso()}));break;
