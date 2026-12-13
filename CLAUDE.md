@@ -24,8 +24,12 @@ choca con aquella, gana la de `mag-industries`.
   (Supabase, GitHub, IA en la nube) hasta que Leadec lo autorice por escrito.
 - **Panel personal «Sala del Tiempo» (sustituye a Notion desde el 13-dic-2026):**
   https://claude.ai/artifact/DwdWnBRwBDwiZFUbAzyEh3 · código en `panel/centro-de-mando.html`.
-  Diseño personal (no lleva la marca MAG): colores vivos, estética Dragon Ball Z,
-  desintegración en partículas al actuar. Base de datos: `items/*` (area: leadec, mag,
+  **Una pestaña por sección, sin agrupaciones inventadas** (Alex lo pidió así): Leadec,
+  MAG Industries, Love Moon, Contenido, Deporte y cuidado, Música y entretenimiento,
+  Con mi novia, Metas y Mi tiempo. Cada sección lleva su estado (`estado/<sección>`:
+  resumen, ultimo, siguiente, de_ti, pensar), tareas, notas e imagen.
+  Diseño personal (no lleva la marca MAG): bento con ilustraciones animadas y polvo
+  iridiscente que vuela al medidor de poder. Base de datos: `items/*` (area: leadec, mag,
   lovemoon, contenido, deporte, musica, pareja, metas; titulo, fecha, estado, progreso),
   `inspiracion/*` y `config/imagenes` (imágenes que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
@@ -68,6 +72,7 @@ choca con aquella, gana la de `mag-industries`.
 | Collage con material de archivo abierto | `.claude/skills/collage-design` |
 | Piezas en curso | `contenido/<pieza>/` (brief, fuentes, script, salida) |
 | Ideas, tareas, tiempo y vídeos | Panel «Sala del Tiempo» (artifact) |
+| Estado de cada proyecto (copia) | `ESTADO-PROYECTOS.md` |
 | Vídeos, figuras y plantilla 3D de MAG | repo `mag-industries`: `video/`, `figuras/`, `sim/` |
 
 ## Conexiones
