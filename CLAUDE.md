@@ -49,9 +49,9 @@ choca con aquella, gana la de `mag-industries`.
   Colores de sección validados: leadec `#A9592C`, mag `#4A86C5`, musica `#E07A1A`, lovemoon
   `#C2408F`, contenido `#C99412`, pareja `#B8322A`, metas `#4FA03A`, deporte `#5B4FB0`.
   **Sus imágenes van tal cual:** Aero CNC en MAG y el guerrero en Deporte y cuidado
-  (`config/imagenes`). No hay avatar ni se copia Love Moon. Prompts en
-  `panel/prompts-imagenes.md` y en el «Taller de imagen»: estilo + referencias + escena +
-  formato, sin personaje.
+  (`config/imagenes`). No hay avatar ni se copia Love Moon. Se muestran
+  enteras (sin recorte) en recuadros altos. Prompts en `panel/prompts-imagenes.md` y en el
+  «Taller de imagen»: cada uno completo, vertical 3:4, listo para pegar; sin personaje.
   Base de datos: `items/*` (area: leadec, mag, lovemoon, contenido, deporte, musica, pareja,
   metas; titulo, fecha, estado, creado y, según tipo: tarea; trabajo `entrega`, `entregado`,
   `h_est`, `h_real`; rutina `dia` 0-6; proyecto `fase` 0-4, `clase`, `con`; serie `clase`,

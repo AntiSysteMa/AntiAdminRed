@@ -1,24 +1,24 @@
 # Imágenes y animaciones del panel «Sala del Tiempo»
 
-Prompts para las nueve imágenes del panel: las tres tarjetas de proyectos del carrusel y los seis mosaicos de secciones. Ya no hay personaje ni lámina de nueve: todas salen de tus dos referencias, el boceto **Aero CNC** y el **guerrero de tinta**, usadas solo como estilo. Los colores del panel salen de esas dos imágenes (crema, índigo de la chaqueta, dorado del pelo, rojo de la hebilla y el azul acuarela del motor). En MAG y en Deporte y cuidado ya están puestas tus dos imágenes tal cual; estos prompts sirven para las demás secciones o para cambiarlas.
+Prompts para las nueve imágenes del panel: las tres tarjetas de proyectos del carrusel y los seis mosaicos de secciones. Cada prompt está completo: se copia y se pega entero, sin añadir nada delante ni detrás. Todas salen de tus dos referencias, el boceto **Aero CNC** y el **guerrero de tinta**, usadas solo como estilo. Los colores del panel salen de esas dos imágenes (crema, índigo de la chaqueta, dorado del pelo, rojo de la hebilla y el azul acuarela del motor). En MAG y en Deporte y cuidado ya están puestas tus dos imágenes tal cual; estos prompts sirven para las demás secciones o para cambiarlas.
 
-Los prompts están en inglés porque los generadores responden mejor así; las explicaciones van en español. Son una base para que tú los afines. Si alguna imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
+Los prompts están en inglés porque los generadores responden mejor así; las explicaciones van en español. Funcionan solos; si quieres afinarlos, abajo hay variantes. Si alguna imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
 
 ## Cómo hacer las imágenes
 
-Sin personaje ni lámina: cada imagen sale de tus dos referencias, usadas solo como estilo. Así todo el panel parece dibujado en el mismo cuaderno.
+Cada prompt está completo: se copia entero y se pega tal cual, sin añadir nada delante ni detrás. Todas siguen el sistema de tus dos imágenes: dibujo vertical sobre papel claro, tinta y acuarela, con el motivo entero y margen de papel alrededor.
 
-1. Abre el generador de imágenes y adjunta tus dos referencias: el boceto Aero CNC y el guerrero de tinta. Son referencias de estilo: se copia el trazo, la acuarela y el papel, no los personajes.
-2. Copia el prompt de imagen del recuadro que quieras (en Personalizar, «Cambiar imagen») y saca tres o cuatro variantes. Quédate con la que mejor se funda con el papel crema.
-3. Si quieres movimiento, lleva la imagen elegida al generador de vídeo con el prompt de animación: 5 segundos en bucle y sin sonido.
-4. Súbela en el recuadro con «Subir imagen o vídeo». El panel la recorta al tamaño del mosaico y centra la parte de arriba, donde suelen ir la cara o la pieza.
-5. En MAG manda la referencia Aero CNC y en Deporte y cuidado, el guerrero. Esas dos ya están puestas tal cual; el resto usa las dos por igual.
+1. Abre el generador de imágenes y adjunta tus dos referencias (el boceto Aero CNC y el guerrero de tinta). Son solo de estilo; si no las adjuntas, el prompt funciona igual.
+2. Pulsa «Copiar prompt de imagen», pégalo entero y pide formato vertical 3:4. Saca tres o cuatro variantes y quédate con la que mejor respire sobre el papel crema.
+3. Para movimiento, lleva la imagen elegida al generador de vídeo y pega entero el «prompt de animación»: 5 segundos en bucle, vertical y sin sonido.
+4. Súbela con «Subir imagen o vídeo». El panel la muestra entera, sin recortarla, en un recuadro alto.
+5. En MAG y en Deporte y cuidado ya están tus dos imágenes tal cual. Sus prompts sirven solo si un día quieres cambiarlas.
 
 ## Medidas
 
-- **Imagen:** 16:9, 1920×1080 o más, en PNG, JPG o WebP, con fondo crema o blanco.
-- **Encuadre:** el panel recorta según el tamaño del mosaico, desde casi cuadrada hasta 2:1. Lo importante, en el 55 % central del ancho y algo por encima del centro: el panel enfoca un poco hacia arriba, donde suelen ir la cara o la pieza.
-- **Vídeo:** MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB. Si no subes nada, el mosaico conserva su boceto animado.
+- **Imagen:** vertical 3:4, 1536×2048 o más, en PNG, JPG o WebP, con fondo crema o blanco, como tus dos referencias.
+- **Encuadre:** el panel la muestra entera, sin recortar, en un recuadro alto. Por eso cada prompt pide el motivo completo con margen de papel alrededor.
+- **Vídeo:** vertical como la imagen, MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB. Si no subes nada, el mosaico conserva su boceto animado.
 
 ## La paleta del panel
 
@@ -43,121 +43,111 @@ Cada sección tiene su color:
 | Metas | verde pálido `#CDE8BF` | verde savia `#4FA03A` |
 | Mi tiempo | lila `#DCD6F0` | violeta `#6E5BBF` |
 
-## Bloques comunes
-
-El prompt de imagen se forma así: **estilo + referencias + escena + formato**. Abajo van ya unidos.
-
-### Estilo
-
-```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
-```
-
-### Referencias
-
-```text
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
-```
-
-### Formato
-
-```text
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
-```
-
-### Animación
-
-```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion:
-```
-
-## Las nueve imágenes, listas para pegar
+## Las nueve imágenes: cada prompt completo, se copia entero
 
 ### 1. MAG Industries
 
-**Qué muestra:** Boceto técnico de un motor a reacción en corte, con un blisk (disco de álabes de una pieza) en detalle y su trayectoria de cinco ejes. Todo diseño y programación: sin máquinas ni taller.
+**Qué muestra:** Boceto técnico vertical de un motor a reacción en corte, con un blisk (disco de álabes de una pieza) en detalle y su trayectoria de cinco ejes. Todo diseño y programación: sin máquinas ni taller.
 
 **Dónde va:** tarjeta del carrusel. Colores: de azul cielo `#BCD6EE` a azul acuarela `#4A86C5`.
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema): manda en estilo y en tema
+1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo y en tema
 2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: a technical ink study of a turbofan jet engine in a three-quarter cutaway, filling the upper two thirds of the sheet, its fan blades and compressor stages drawn with precise, layered lines. In the lower third, a detail callout circle linked to the engine by a leader line opens into a close-up of a single blisk, a disc with integral curved blades, with a thin dashed toolpath in rust red spiralling over one blade. A small airliner silhouette in light pencil floats near the top. It reads as engineering design on paper: no machine tool, no workshop, no factory, no person.
 
-Scene: a technical ink study of a turbofan jet engine in a three-quarter cutaway, the fan blades and the compressor stages drawn with precise, layered lines, and beside it a detail callout circle that opens into a close-up of a single blisk, a disc with integral curved blades, with a thin dashed toolpath spiralling over one blade in rust red. A small airliner silhouette in light pencil floats in the upper left. Construction circles, centre lines and dimension arrows surround the parts. Ultramarine and cerulean watercolour splashes sit behind the engine, ochre touches the blade edges. It reads as engineering design on paper: no machine tool, no workshop, no factory, no person. Engine slightly left of centre, blisk close-up right of centre, both inside the central area.
+Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: watercolour sky blue and ultramarine splashes behind the engine, soft lavender in the shadows, warm golden amber touches on the blade edges and one small rust-red accent on the toolpath, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the dashed toolpath slowly draws itself along the blade and starts again, the fan blades turn a few degrees, one or two watercolour blooms spread a little and settle, tiny ink flecks shimmer.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the dashed toolpath slowly draws itself along the blade and starts again, the fan blades turn a few degrees, one or two watercolour blooms spread a little and settle, tiny ink flecks shimmer.
 ```
 
 ### 2. Deporte y cuidado
 
-**Qué muestra:** Un luchador original en tinta de manga, en plena acción, con salpicaduras de acuarela lavanda y añil. No eres tú ni ningún personaje conocido: solo el mismo estilo de tu referencia.
+**Qué muestra:** Un luchador original en tinta de manga, de cuerpo entero y en plena acción, con salpicaduras de acuarela lavanda y añil. No eres tú ni ningún personaje conocido: solo el mismo estilo de tu referencia.
 
 **Dónde va:** mosaico de la pantalla de inicio. Colores: de lavanda `#CFC8F0` a índigo `#5B4FB0`.
 
 **Adjunta, en este orden:**
 
 1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo, color y energía
-2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
+2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: an original martial-arts athlete, shown full body from head to feet, standing in a strong ready stance with one fist raised close to the chest and the other arm drawn back, seen from a slightly low three-quarter angle. Original design, not based on any existing character: short tousled dark brown hair lifted by the wind, focused eyes, a cropped indigo training jacket with rolled sleeves over a dark tank top, a leather-brown belt with a small red buckle, dark training trousers, wrapped hands and light shoes. A faint construction circle and a balance line under the feet, as in a figure study.
 
-Scene: an original martial-arts athlete drawn in expressive manga ink, caught mid-action in a deep forward stance throwing a straight punch towards the viewer, seen from a low three-quarter angle with strong foreshortening on the fist. Original design, not based on any existing character: short tousled dark hair swept by the motion, focused eyes, a cropped lavender-and-navy training jacket over a dark tank top, an ochre cloth belt with a small rust-red knot, dark training trousers and wrapped hands. Bold ink outlines with cross-hatching in the shadows, speed lines behind the fist, and lavender, indigo and soft blue watercolour splashes and splatter bursting around the figure like energy. A faint construction circle and a balance line under the feet, as in a figure study. The figure is centred, from the knees up, inside the central area.
+Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: jacket indigo and soft lavender, warm golden amber in the light, leather brown, one small accent of buckle red, and lavender and indigo watercolour splatter around the figure, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the jacket hem and the hair flutter, the speed lines pulse softly, the watercolour splatter drifts a little outward and settles back; the fist and the face stay still.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the hair and the jacket hem flutter in a light wind, the speed lines pulse softly, the watercolour splatter drifts a little outward and settles back; the face and the hands stay still.
 ```
 
 ### 3. Leadec
 
-**Qué muestra:** Vista explosionada de un conjunto industrial genérico: carcasa, eje, rodamientos, engranaje y tapa. Nada de la empresa ni de tu puesto.
+**Qué muestra:** Vista explosionada vertical de un conjunto industrial genérico: carcasa, eje, rodamientos, engranaje y tapa. Nada de la empresa ni de tu puesto.
 
 **Dónde va:** mosaico de la pantalla de inicio. Colores: de arena `#EBC6A8` a cuero `#A9592C`.
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
+1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
 2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: an exploded-view ink drawing of a generic industrial assembly stacked along a dashed vertical explosion axis that runs from top to bottom of the sheet: a cover plate at the top, then a spur gear, two bearings on a shaft, and a rectangular housing at the bottom, each part floating apart from the next on a faint isometric grid. Empty balloon circles with leader lines point to the parts. No company logos, no real product, no people.
 
-Scene: an exploded-view ink drawing of a generic industrial assembly: a rectangular housing at the bottom, a shaft with two bearings, a spur gear and a cover plate floating apart above it along a dashed vertical explosion axis, drawn on a faint isometric grid. Empty balloon circles with leader lines point to the parts. Teal and cerulean watercolour washes pool under the parts, a touch of ochre on the gear teeth. No company logos, no real product, no people.
+Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: leather brown and warm sand watercolour washes pooling under the parts, golden amber touches on the gear teeth and a little indigo in the shadows, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the parts drift a few millimetres apart along the dashed axis and back together, the gear turns slowly, the teal wash breathes.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the parts drift a few millimetres apart along the dashed axis and back together, the gear turns slowly, the brown wash breathes.
 ```
 
 ### 4. Contenido
@@ -168,25 +158,31 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
+1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
 2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: at the top of the sheet, six small empty film frames run in a gentle arc, the first one washed in warm ochre and the other five only outlined. In the middle, a crankshaft drawn as a technical study, standing diagonally, with its main journals, crank pins, webs and counterweights clearly drawn, a dash-dot centre line and a dashed rotation arrow. At the bottom, a vertical smartphone on a small tripod films it, with one small red recording dot.
 
-Scene: an ink sketch of a vertical smartphone on a small tripod, filming a crankshaft drawn beside it as a technical study, with its main journals, crank pins, webs and counterweights clearly drawn, a dash-dot centre line and a dashed rotation arrow. Above, six small empty frames run in a gentle arc: the first one washed in warm ochre, the other five only outlined. Ochre and warm yellow watercolour washes, a little ultramarine in the shadows, one small rust-red recording dot on the phone.
+Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: ochre and warm golden yellow washes, a little indigo in the shadows and one small accent of buckle red on the recording dot, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the crankshaft turns slowly a quarter turn and back, the small red dot on the phone blinks, the ochre wash in the first frame shimmers.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the crankshaft turns slowly a quarter turn and back, the small red dot on the phone blinks, the ochre wash in the first frame shimmers.
 ```
 
 ### 5. Love Moon
@@ -197,54 +193,66 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo
+2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: a large crescent moon standing tall in the sheet, drawn in ink and wet watercolour, with two small fox silhouettes in solid ink sitting side by side on its lower curve, facing each other. A faint pencil construction circle completes the moon's full outline, with centre lines through it. A few hand-drawn four-pointed stars float above and below.
 
-Scene: a large crescent moon drawn in ink and wet watercolour, magenta and violet washes bleeding into each other, with two small fox silhouettes in solid ink sitting side by side on the lower curve of the moon, facing each other. A faint pencil construction circle completes the moon's full outline, with centre lines through it. A few hand-drawn four-pointed stars around it and plenty of bare paper.
+Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: magenta and violet washes bleeding into each other, soft lavender in the halo and a touch of golden amber on the stars, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the stars twinkle, the foxes' tails sway gently, the magenta wash ripples softly.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the stars twinkle, the foxes' tails sway gently, the magenta wash ripples softly.
 ```
 
 ### 6. Música y entretenimiento
 
-**Qué muestra:** Bodegón en tinta: guitarra eléctrica, cascos y una bobina de película con la tira suelta. Música, series y cine en una sola lámina.
+**Qué muestra:** Bodegón vertical en tinta: guitarra eléctrica de pie, cascos y una bobina de película con la tira suelta. Música, series y cine en una sola imagen.
 
 **Dónde va:** mosaico de la pantalla de inicio. Colores: de melocotón `#F8D2AA` a ámbar `#E07A1A`.
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo
+2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: an ink still life arranged vertically: an electric guitar standing upright through the centre of the sheet, a pair of over-ear headphones hanging from its headstock, and a film reel at its foot with a loose strip of film curling up around the guitar body, plus two small musical notes drawn as ink flourishes.
 
-Scene: an ink still life of an electric guitar leaning diagonally across the sheet, a pair of over-ear headphones in the lower left, and a film reel in the upper right with a loose strip of film curling down across the foreground, plus two small musical notes drawn as ink flourishes. Burnt-orange and sienna watercolour washes, a touch of ultramarine in the shadows, a few ink splatters.
+Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: burnt orange and amber watercolour washes, warm golden highlights, a little indigo in the shadows and a few ink splatters, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the film strip curls and uncurls slightly, the reel turns, the notes float up and fade, one guitar string vibrates.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the film strip curls and uncurls slightly, the reel turns, the notes float up and fade, one guitar string vibrates.
 ```
 
 ### 7. Con mi novia
@@ -255,90 +263,108 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo
+2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject, objects only and no people: in the upper half, a loose sunset over a horizon line with a pencil construction circle around the sun; in the lower half, two coffee cups side by side on a small café table drawn in ink, two cinema tickets crossed in front of them, and a little heart taking shape in the rising steam. Warm and quiet.
 
-Scene: objects only, no people: two coffee cups side by side on a small café table drawn in ink, two cinema tickets crossed in front of them, and a little heart taking shape in the rising steam; behind, a loose sunset over a horizon line, washed in carmine and soft ochre, with a pencil construction circle around the sun. Warm and quiet, lots of bare paper.
+Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: buckle red and soft rose washes in the sunset, warm golden amber light, a little lavender in the shadows, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the steam rises and curls, the heart in the steam forms and fades, the sunset wash glows a little.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the steam rises and curls, the heart in the steam forms and fades, the sunset wash glows a little.
 ```
 
 ### 8. Metas
 
-**Qué muestra:** Plano técnico de siete esferas en arco sobre el perfil de una montaña, con un camino discontinuo hasta la bandera.
+**Qué muestra:** Plano técnico vertical de una montaña con siete esferas escalonadas en su ladera y un camino discontinuo hasta la bandera.
 
 **Dónde va:** mosaico de la pantalla de inicio. Colores: de verde pálido `#CDE8BF` a verde savia `#4FA03A`.
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
+1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
 2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: a tall mountain profile rising from the bottom to near the top of the sheet, with a dashed path zigzagging up to a small red flag on the summit. Seven spheres sit along the path at rising heights, each drawn with a construction circle, a centre cross and a leader line to an empty label box. Three spheres are filled with green and amber watercolour, four are only outlined.
 
-Scene: a technical drawing of seven spheres arranged on an arc above a mountain profile, each sphere drawn with a construction circle, a centre cross and a leader line to an empty label box. Three spheres are filled with sap-green and ochre watercolour, four are only outlined. A dashed path climbs the mountain to a small rust-red flag on the summit. Sage and ochre washes, a little ultramarine in the far ridges.
+Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: sap green and fresh green washes, golden amber touches, a little indigo in the far ridges and one small accent of buckle red on the flag, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the spheres glow softly one after another, the dashed path draws itself upward, the flag ripples.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the spheres glow softly one after another, the dashed path draws itself upward, the flag ripples.
 ```
 
 ### 9. Mi tiempo
 
-**Qué muestra:** Una esfera de 24 horas dibujada como un astrolabio, con arcos de acuarela: trabajo en turquesa, comida en lavanda, horas libres en verde y la noche en añil.
+**Qué muestra:** Una esfera de 24 horas dibujada como un astrolabio, con arcos de acuarela: trabajo, comida, horas libres y noche. El sol arriba y la luna abajo.
 
 **Dónde va:** mosaico de la pantalla de inicio. Colores: de lila `#DCD6F0` a violeta `#6E5BBF`.
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel crema)
+1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
 2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
 
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
 
-The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
+Subject: a large 24-hour dial drawn like an astrolabe in technical ink in the middle of the sheet: concentric circles, 24 tick marks, a single red hand, and watercolour arcs laid on the ring: a brown arc for working hours, a muted lavender arc for lunch, a green arc for free hours and an indigo arc for the night. A small sun sits above the dial and a crescent moon below it, linked by construction lines and a compass mark.
 
-Scene: a large 24-hour dial drawn like an astrolabe in technical ink: concentric circles, 24 tick marks, a single rust-red hand, and watercolour arcs laid on the ring: a teal arc for working hours, a muted lavender arc for lunch, a sage-green arc for free hours and an indigo arc for the night. A small sun and a crescent moon sit near the edges, with construction lines and a compass mark.
+Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: violet and indigo washes, soft lavender, leather brown, green and golden amber on the arcs, and one small accent of buckle red on the hand, with large areas of untouched cream paper.
 
-Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area of the frame, about the middle 55 % of the width and 75 % of the height, with calm paper around it, because the dashboard crops the image to shapes from nearly square to about 2:1. Tiny illegible pencil marks may suggest technical notes, but no readable letters, words or numbers, no logos and no watermark.
+Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+
+If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
 
 ```text
-Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion: the hand moves smoothly a few degrees and back, the sun and the moon drift slightly, the washes shimmer.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+
+The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+
+Only these subtle, continuous movements: the hand moves smoothly a few degrees and back, the sun and the moon drift slightly, the washes shimmer.
 ```
 
 ## Para llevarlos más lejos
 
-- **Más técnico:** añade *"orthographic side view with a section cut, hatched cut faces, centre marks on every hole"*.
-- **Más manga:** añade *"dramatic brush-pen strokes, heavy black spotting in the shadows, dry-brush streaks following the motion"*.
-- **Menos color:** cambia la paleta por *"monochrome ink with a single wash colour"*. Queda muy limpio en los mosaicos pequeños.
+- **Más técnico:** añade al final *"orthographic side view with a section cut, hatched cut faces, centre marks on every hole"*.
+- **Más manga:** añade al final *"dramatic brush-pen strokes, heavy black spotting in the shadows, dry-brush streaks following the motion"*.
+- **Menos color:** cambia la frase de la paleta por *"monochrome ink with a single wash colour"*. Queda muy limpio en los mosaicos pequeños.
 
 ## Qué no debe salir
 
