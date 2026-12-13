@@ -22,7 +22,14 @@ choca con aquella, gana la de `mag-industries`.
   `docx`, Supabase). Idea en estudio: espacios de trabajo conmutables
   (MAG / Leadec / Contenido). **Datos de Leadec fuera de servicios personales**
   (Supabase, GitHub, IA en la nube) hasta que Leadec lo autorice por escrito.
-- **Bandeja única de ideas y notas:** Notion, base Asistente MAG.
+- **Notion (tres bases):** Asistente MAG (bandeja de ideas, con campo Frente),
+  Registro de tiempo (bloques dictados por voz; alimenta el espacio Mi tiempo) y
+  Guiones (un vídeo por fila con su peldaño de la escalera de aprobación).
+- **Guiones del stock:** vídeos 2-6 redactados (peldaños 0 y 1) en
+  `mag-industries`, rama `claude/guiones-stock-2-6`, carpeta `docs/guiones/stock/`.
+  Pendientes de los huecos de Alex y de elegir gancho.
+- **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP con los espacios
+  MAG / Leadec / Contenido / Mi tiempo. Falta el token de Notion en sus secretos.
 - **Collage `contenido/collage-ia-cadcam`:** prueba técnica del flujo de collage.
   Su metáfora (lote inspeccionado) es de fabricación, no del servicio de MAG: no
   publicar en `mag.industries` sin replantearlo.
