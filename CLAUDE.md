@@ -24,16 +24,25 @@ choca con aquella, gana la de `mag-industries`.
   (Supabase, GitHub, IA en la nube) hasta que Leadec lo autorice por escrito.
 - **Panel personal «Sala del Tiempo» (sustituye a Notion desde el 13-dic-2026):**
   https://claude.ai/artifact/DwdWnBRwBDwiZFUbAzyEh3 · código en `panel/centro-de-mando.html`.
-  **Una pestaña por sección, sin agrupaciones inventadas** (Alex lo pidió así): Leadec,
-  MAG Industries, Love Moon, Contenido, Deporte y cuidado, Música y entretenimiento,
-  Con mi novia, Metas y Mi tiempo. Cada sección lleva su estado (`estado/<sección>`:
-  resumen, ultimo, siguiente, de_ti, pensar), tareas, notas e imagen.
+  **Siete secciones, en este orden** (Alex lo fijó así): **Proyectos** (la principal: MAG
+  Industries, Love Moon y Contenido juntos en una ventana que se desliza; al elegir uno se
+  ve su estado, tareas y notas), **Leadec** (sola: tablero de trabajos Por hacer / En curso /
+  Entregado con horas estimadas y reales, y notas de método; solo títulos genéricos),
+  **Deporte y cuidado** (sueño, calorías, peso, entreno, rutina, recetas), **Música y
+  entretenimiento** (canciones y covers por fases, series y anime por episodios, pasatiempos),
+  **Con mi novia** (planes y fechas; conexión con Love Moon pendiente de diseño y de su
+  permiso), **Metas** (siete esferas; metas con objetivo en € y ahorrado) y **Mi tiempo**
+  (semana dibujada con la jornada fija L-V 7-13 y 14-18, comida 13-14, y las horas libres
+  de cada día). No añadir pestañas ni separar lo que va junto sin que Alex lo pida.
   Diseño personal (no lleva la marca MAG): bento con ilustraciones animadas y polvo
   iridiscente que vuela al medidor de poder. Base de datos: `items/*` (area: leadec, mag,
-  lovemoon, contenido, deporte, musica, pareja, metas; titulo, fecha, estado, progreso),
+  lovemoon, contenido, deporte, musica, pareja, metas; tipo: tarea, trabajo, rutina, proyecto,
+  serie, plan, fecha, meta; titulo, fecha, estado y campos según tipo: entrega, h_est, h_real,
+  fase, visto/total, objetivo/ahorrado, progreso), `salud/<fecha>` (sueno, kcal, peso, entreno,
+  nota), `recetas/*`, `estado/<sección>`,
   `inspiracion/*` y `config/imagenes` (imágenes que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
-  minutos, cat, act, momento, tipo), `ideas/*`, `config/general`. Cuando Alex dicte
+  minutos, cat, act, momento, tipo), `ideas/*`, `config/general` (jornada, sueno_obj, kcal_obj, objetivos). Cuando Alex dicte
   tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
   (sus bases siguen existiendo pero no se actualizan).
 - **Herramientas de análisis (consulta abierta, 13-dic-2026):** NexLev (unos 42 €/mes,
