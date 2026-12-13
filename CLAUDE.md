@@ -22,16 +22,21 @@ choca con aquella, gana la de `mag-industries`.
   `docx`, Supabase). Idea en estudio: espacios de trabajo conmutables
   (MAG / Leadec / Contenido). **Datos de Leadec fuera de servicios personales**
   (Supabase, GitHub, IA en la nube) hasta que Leadec lo autorice por escrito.
-- **Panel «Centro de mando» (sustituye a Notion desde el 13-dic-2026):**
+- **Panel personal «Sala del Tiempo» (sustituye a Notion desde el 13-dic-2026):**
   https://claude.ai/artifact/DwdWnBRwBDwiZFUbAzyEh3 · código en `panel/centro-de-mando.html`.
-  Base de datos del artifact: `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
+  Diseño personal (no lleva la marca MAG): colores vivos, estética Dragon Ball Z,
+  desintegración en partículas al actuar. Base de datos: `items/*` (area: leadec, mag,
+  lovemoon, contenido, deporte, musica, pareja, metas; titulo, fecha, estado, progreso),
+  `inspiracion/*` y `config/imagenes` (imágenes que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
   minutos, cat, act, momento, tipo), `ideas/*`, `config/general`. Cuando Alex dicte
   tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
   (sus bases siguen existiendo pero no se actualizan).
-- **Evaluación de ideas y guiones:** Alex quiere pasarlas por NexLev (conector MCP de
-  pago, pendiente de que lo conecte en claude.ai). Notas de evaluación solo con datos
-  de la herramienta, nunca estimadas a ojo.
+- **Herramientas de análisis (consulta abierta, 13-dic-2026):** NexLev (unos 42 €/mes,
+  solo YouTube) descartado por precio de momento; vidIQ conectado pero en pausa. Alex
+  quiere reevaluar más adelante y buscar alternativas gratuitas u open source
+  (bangermap-mcp, Creator Research MCP, TubeLab, Viral Outliers). Notas de evaluación
+  solo con datos de una herramienta, nunca estimadas a ojo.
 - **Guiones del stock:** vídeos 2-6 redactados (peldaños 0 y 1) en
   `mag-industries`, rama `claude/guiones-stock-2-6`, carpeta `docs/guiones/stock/`.
   Pendientes de los huecos de Alex y de elegir gancho.
@@ -49,7 +54,8 @@ choca con aquella, gana la de `mag-industries`.
 2. Si la tarea toca marca, vídeo o reglas de contenido, añade `mag-industries` a
    la sesión y clónalo. Lee su `CLAUDE.md` y `PROJECT_STATE.md`.
 3. Lee `.claude/instagram/contexto.md` (cuentas, pilares, voz pendiente).
-4. Consulta la base de Notion **Asistente MAG** para ver notas e ideas recientes.
+4. Lee el panel «Sala del Tiempo» (ArtifactData: `ideas`, `items`, `guiones`) para ver
+   ideas, tareas y estado de los vídeos.
 
 ## Dónde está cada cosa
 
@@ -61,7 +67,7 @@ choca con aquella, gana la de `mag-industries`.
 | Vídeo desde HTML (Hyperframes) | `.claude/skills/hyperframes*`, `media-use`, etc. |
 | Collage con material de archivo abierto | `.claude/skills/collage-design` |
 | Piezas en curso | `contenido/<pieza>/` (brief, fuentes, script, salida) |
-| Bandeja de ideas y notas de voz | Notion, base **Asistente MAG** |
+| Ideas, tareas, tiempo y vídeos | Panel «Sala del Tiempo» (artifact) |
 | Vídeos, figuras y plantilla 3D de MAG | repo `mag-industries`: `video/`, `figuras/`, `sim/` |
 
 ## Conexiones
@@ -70,14 +76,14 @@ choca con aquella, gana la de `mag-industries`.
 |---|---|---|
 | GitHub `AntiAdminRed` | Activa, con escritura | Este repo |
 | GitHub `mag-industries` | Se añade por sesión | Marca, reglas, vídeos, simulaciones |
-| Notion | Activa (crear, buscar, leer) | Asistente MAG, notas, memoria |
+| Notion | Activa, en desuso desde el 13-dic | Sustituida por el panel |
 | Google Drive, Gmail | Activas | Leer archivos y correo |
 | Canva | Activa | Diseños y plantillas |
 | Supabase, Vercel | Activas | Web y leads de MAG |
 | vidIQ | Requiere autorizar el plugin | Analítica de Instagram/YouTube, publicar reels |
 | Instagram directo | No conectado | Se haría con vidIQ, Buzzfy o Windsor.ai |
 | Google Calendar, Slack | Conectadas en claude.ai, no cargadas aquí | Activarlas en los permisos del conector |
-| WhatsApp | Descartado por ahora (coste de API) | Sustituido por app de Claude + Notion |
+| WhatsApp | Descartado por ahora (coste de API) | Sustituido por el chat con Claude + panel |
 
 ## Reglas de trabajo
 
