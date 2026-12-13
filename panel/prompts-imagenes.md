@@ -1,6 +1,6 @@
 # Imágenes y animaciones del panel «Sala del Tiempo»
 
-Prompts para las nueve láminas del panel: las tres tarjetas de proyectos del carrusel y los seis mosaicos de secciones. Ya no hay personaje ni lámina de nueve: todas salen de tus dos referencias, el boceto **Aero CNC** y el **guerrero de tinta**, usadas solo como estilo. El panel entero está pintado con esa misma paleta (papel crema, tinta azul noche, acuarela), así que cada imagen se funde con él.
+Prompts para las nueve imágenes del panel: las tres tarjetas de proyectos del carrusel y los seis mosaicos de secciones. Ya no hay personaje ni lámina de nueve: todas salen de tus dos referencias, el boceto **Aero CNC** y el **guerrero de tinta**, usadas solo como estilo. Los colores del panel salen de esas dos imágenes (crema, índigo de la chaqueta, dorado del pelo, rojo de la hebilla y el azul acuarela del motor). En MAG y en Deporte y cuidado ya están puestas tus dos imágenes tal cual; estos prompts sirven para las demás secciones o para cambiarlas.
 
 Los prompts están en inglés porque los generadores responden mejor así; las explicaciones van en español. Son una base para que tú los afines. Si alguna imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
 
@@ -11,37 +11,37 @@ Sin personaje ni lámina: cada imagen sale de tus dos referencias, usadas solo c
 1. Abre el generador de imágenes y adjunta tus dos referencias: el boceto Aero CNC y el guerrero de tinta. Son referencias de estilo: se copia el trazo, la acuarela y el papel, no los personajes.
 2. Copia el prompt de imagen del recuadro que quieras (en Personalizar, «Cambiar imagen») y saca tres o cuatro variantes. Quédate con la que mejor se funda con el papel crema.
 3. Si quieres movimiento, lleva la imagen elegida al generador de vídeo con el prompt de animación: 5 segundos en bucle y sin sonido.
-4. Súbela en el recuadro. El panel la mezcla con su papel (fusión «multiplicar»), así que el fondo crema de la imagen desaparece y solo queda el dibujo.
-5. En MAG manda la referencia Aero CNC y en Deporte y cuidado, el guerrero. El resto usa las dos por igual.
+4. Súbela en el recuadro con «Subir imagen o vídeo». El panel la recorta al tamaño del mosaico y centra la parte de arriba, donde suelen ir la cara o la pieza.
+5. En MAG manda la referencia Aero CNC y en Deporte y cuidado, el guerrero. Esas dos ya están puestas tal cual; el resto usa las dos por igual.
 
 ## Medidas
 
-- **Imagen:** 16:9, 1920×1080 o más, en PNG, JPG o WebP, con fondo de papel crema (`#F4EEE2`) o blanco. El panel la mezcla con su papel, así que el fondo desaparece.
-- **Encuadre:** el panel recorta según el tamaño del mosaico, desde casi cuadrada hasta 2:1. Lo importante, en el 55 % central del ancho y el 75 % central del alto.
+- **Imagen:** 16:9, 1920×1080 o más, en PNG, JPG o WebP, con fondo crema o blanco.
+- **Encuadre:** el panel recorta según el tamaño del mosaico, desde casi cuadrada hasta 2:1. Lo importante, en el 55 % central del ancho y algo por encima del centro: el panel enfoca un poco hacia arriba, donde suelen ir la cara o la pieza.
 - **Vídeo:** MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB. Si no subes nada, el mosaico conserva su boceto animado.
 
 ## La paleta del panel
 
 | Uso | Color |
 |---|---|
-| Papel | `#F1EADD` (fondo) · `#F4EEE2` (láminas) · noche `#0E1220` |
-| Tinta | azul noche `#1B2340` |
-| Acento | ultramar `#3460C0` → índigo `#4B3A9E` |
-| Detalle | ocre `#C99412` · óxido `#B5332E` |
+| Fondo | crema `#F6EBDD` · tarjetas `#FFFBF5` · noche `#12111F` |
+| Texto | casi negro `#1E1C2B` |
+| Acento | índigo de la chaqueta `#4B46A0` → violeta `#6E5BBF` |
+| Detalle | dorado del pelo `#D8B56A` · rojo de la hebilla `#B8322A` |
 
-Cada sección tiene su acuarela:
+Cada sección tiene su color:
 
-| Sección | Mancha clara | Mancha intensa |
+| Sección | Claro | Intenso |
 |---|---|---|
-| MAG Industries | azul claro `#BFD3F2` | ultramar `#3460C0` |
-| Deporte y cuidado | lavanda `#D5CCF2` | índigo `#4B3A9E` |
-| Leadec | agua `#B7E3E3` | cerúleo turquesa `#0E9AA0` |
-| Contenido | paja `#F1DFA8` | ocre `#C99412` |
-| Love Moon | rosa pálido `#F0C6DC` | magenta `#C2408F` |
-| Música y entretenimiento | melocotón `#F6D2B0` | siena `#E07A1A` |
-| Con mi novia | rosa viejo `#EFC2BB` | carmín `#B5332E` |
-| Metas | verde pálido `#CDE6C2` | verde savia `#4FA03A` |
-| Mi tiempo | gris azulado `#D6DEEA` | pizarra `#4A5A7A` |
+| MAG Industries | azul cielo `#BCD6EE` | azul acuarela `#4A86C5` |
+| Deporte y cuidado | lavanda `#CFC8F0` | índigo `#5B4FB0` |
+| Leadec | arena `#EBC6A8` | cuero `#A9592C` |
+| Contenido | paja `#F3DFA2` | ocre `#C99412` |
+| Love Moon | rosa pálido `#F3C4DE` | magenta `#C2408F` |
+| Música y entretenimiento | melocotón `#F8D2AA` | ámbar `#E07A1A` |
+| Con mi novia | rosa viejo `#F2C0B8` | rojo hebilla `#B8322A` |
+| Metas | verde pálido `#CDE8BF` | verde savia `#4FA03A` |
+| Mi tiempo | lila `#DCD6F0` | violeta `#6E5BBF` |
 
 ## Bloques comunes
 
@@ -50,7 +50,7 @@ El prompt de imagen se forma así: **estilo + referencias + escena + formato**. 
 ### Estilo
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 ```
 
 ### Referencias
@@ -71,13 +71,13 @@ Format: 16:9, 1920x1080 or larger. Keep the main subject inside the central area
 Animate the attached image as a seamless 5-second loop for a dashboard tile. Locked-off camera: no zoom, no pan, no cuts. The paper, its grain and the composition stay perfectly still and identical to the image; the last frame matches the first. No new objects and no text. Only subtle, continuous motion:
 ```
 
-## Las nueve láminas, listas para pegar
+## Las nueve imágenes, listas para pegar
 
 ### 1. MAG Industries
 
 **Qué muestra:** Boceto técnico de un motor a reacción en corte, con un blisk (disco de álabes de una pieza) en detalle y su trayectoria de cinco ejes. Todo diseño y programación: sin máquinas ni taller.
 
-**Dónde va:** tarjeta del carrusel. Acuarela de azul claro `#BFD3F2` a ultramar `#3460C0`.
+**Dónde va:** tarjeta del carrusel. Colores: de azul cielo `#BCD6EE` a azul acuarela `#4A86C5`.
 
 **Adjunta, en este orden:**
 
@@ -87,7 +87,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -106,7 +106,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Un luchador original en tinta de manga, en plena acción, con salpicaduras de acuarela lavanda y añil. No eres tú ni ningún personaje conocido: solo el mismo estilo de tu referencia.
 
-**Dónde va:** mosaico de la pantalla de inicio. Acuarela de lavanda `#D5CCF2` a índigo `#4B3A9E`.
+**Dónde va:** mosaico de la pantalla de inicio. Colores: de lavanda `#CFC8F0` a índigo `#5B4FB0`.
 
 **Adjunta, en este orden:**
 
@@ -116,7 +116,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -135,7 +135,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Vista explosionada de un conjunto industrial genérico: carcasa, eje, rodamientos, engranaje y tapa. Nada de la empresa ni de tu puesto.
 
-**Dónde va:** mosaico de la pantalla de inicio. Acuarela de agua `#B7E3E3` a cerúleo turquesa `#0E9AA0`.
+**Dónde va:** mosaico de la pantalla de inicio. Colores: de arena `#EBC6A8` a cuero `#A9592C`.
 
 **Adjunta, en este orden:**
 
@@ -145,7 +145,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -164,7 +164,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Un móvil en trípode grabando un cigüeñal dibujado como estudio técnico, y arriba seis fotogramas en arco: uno lleno (el vídeo hecho) y cinco por hacer.
 
-**Dónde va:** tarjeta del carrusel. Acuarela de paja `#F1DFA8` a ocre `#C99412`.
+**Dónde va:** tarjeta del carrusel. Colores: de paja `#F3DFA2` a ocre `#C99412`.
 
 **Adjunta, en este orden:**
 
@@ -174,7 +174,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -193,7 +193,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Una luna creciente en tinta y acuarela magenta y violeta, con dos zorros sentados en su curva.
 
-**Dónde va:** tarjeta del carrusel. Acuarela de rosa pálido `#F0C6DC` a magenta `#C2408F`.
+**Dónde va:** tarjeta del carrusel. Colores: de rosa pálido `#F3C4DE` a magenta `#C2408F`.
 
 **Adjunta, en este orden:**
 
@@ -203,7 +203,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -222,7 +222,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Bodegón en tinta: guitarra eléctrica, cascos y una bobina de película con la tira suelta. Música, series y cine en una sola lámina.
 
-**Dónde va:** mosaico de la pantalla de inicio. Acuarela de melocotón `#F6D2B0` a siena `#E07A1A`.
+**Dónde va:** mosaico de la pantalla de inicio. Colores: de melocotón `#F8D2AA` a ámbar `#E07A1A`.
 
 **Adjunta, en este orden:**
 
@@ -232,7 +232,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -251,7 +251,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Solo objetos, sin personas: dos tazas en una mesa de café, dos entradas de cine cruzadas y un atardecer en acuarela.
 
-**Dónde va:** mosaico de la pantalla de inicio. Acuarela de rosa viejo `#EFC2BB` a carmín `#B5332E`.
+**Dónde va:** mosaico de la pantalla de inicio. Colores: de rosa viejo `#F2C0B8` a rojo hebilla `#B8322A`.
 
 **Adjunta, en este orden:**
 
@@ -261,7 +261,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -280,7 +280,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Plano técnico de siete esferas en arco sobre el perfil de una montaña, con un camino discontinuo hasta la bandera.
 
-**Dónde va:** mosaico de la pantalla de inicio. Acuarela de verde pálido `#CDE6C2` a verde savia `#4FA03A`.
+**Dónde va:** mosaico de la pantalla de inicio. Colores: de verde pálido `#CDE8BF` a verde savia `#4FA03A`.
 
 **Adjunta, en este orden:**
 
@@ -290,7 +290,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -309,7 +309,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 
 **Qué muestra:** Una esfera de 24 horas dibujada como un astrolabio, con arcos de acuarela: trabajo en turquesa, comida en lavanda, horas libres en verde y la noche en añil.
 
-**Dónde va:** mosaico de la pantalla de inicio. Acuarela de gris azulado `#D6DEEA` a pizarra `#4A5A7A`.
+**Dónde va:** mosaico de la pantalla de inicio. Colores: de lila `#DCD6F0` a violeta `#6E5BBF`.
 
 **Adjunta, en este orden:**
 
@@ -319,7 +319,7 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 **Prompt de imagen:**
 
 ```text
-Hand-drawn illustration on warm cream sketchbook paper, colour #F4EEE2, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: ultramarine and cerulean blue, soft lavender and indigo, warm ochre, one small accent of rust red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
+Hand-drawn illustration on warm cream paper, colour #F6EBDD, in the visual language of the two attached style references: confident dark navy ink linework of varying weight, loose technical construction lines left visible (guide circles, centre lines, faint perspective and dimension lines), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Limited palette: jacket indigo and soft lavender, warm golden blond and amber, a touch of watercolour sky blue, one small accent of buckle red, plus this scene's own wash colour; large areas of untouched paper. The ink and the washes fade out into bare paper towards every edge, with no frame, no border and no filled background, so the picture melts into a cream paper panel. Even, flat light, as if the sheet had been scanned. Everything is original: no existing characters, no logos, no brand names, no software interfaces.
 
 The two attached images are STYLE references only. Copy their ink line, watercolour, splatter and paper; do not copy their subjects, their characters or their composition.
 
@@ -339,7 +339,6 @@ Animate the attached image as a seamless 5-second loop for a dashboard tile. Loc
 - **Más técnico:** añade *"orthographic side view with a section cut, hatched cut faces, centre marks on every hole"*.
 - **Más manga:** añade *"dramatic brush-pen strokes, heavy black spotting in the shadows, dry-brush streaks following the motion"*.
 - **Menos color:** cambia la paleta por *"monochrome ink with a single wash colour"*. Queda muy limpio en los mosaicos pequeños.
-- **Fusión perfecta:** si el fondo de la imagen sale gris o amarillento, pide *"pure cream paper background, evenly lit, no vignette"*. El panel lo absorbe mejor.
 
 ## Qué no debe salir
 

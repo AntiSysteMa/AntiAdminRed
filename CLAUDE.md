@@ -41,15 +41,17 @@ choca con aquella, gana la de `mag-industries`.
   «para pensar» y tiempo dedicado, o la escalera de los seis vídeos en Contenido); y al final
   las otras seis secciones como mosaicos grandes que se abren al tocarlos. No hay pestañas
   arriba. «Personalizar» cambia tamaño (normal, ancho, grande), orden, color e imagen de
-  cada mosaico. **Diseño v8 (13-dic-2026): cuaderno de tinta y acuarela** (no lleva la marca
-  MAG ni copia Love Moon, y no hay avatar). Sale de dos referencias de Alex: el boceto «Aero CNC»
-  (manda en MAG) y un guerrero en tinta de manga (manda en Deporte y cuidado). Papel crema
-  `#F1EADD` (noche `#0E1220`), tinta `#1B2340`, acento ultramar `#3460C0`→índigo `#4B3A9E`,
-  ocre y óxido; Bebas Neue + Manrope. Colores de sección validados (leadec `#0E9AA0`, mag
-  `#3460C0`, musica `#E07A1A`, lovemoon `#C2408F`, contenido `#C99412`, pareja `#B5332E`, metas
-  `#4FA03A`, deporte `#7A4FD0`). Las láminas son bocetos SVG en papel; las imágenes que sube
-  Alex se funden con el papel (multiplicar). Prompts en `panel/prompts-imagenes.md` y en el
-  «Taller de imagen»: estilo + referencias + escena + formato, sin personaje.
+  cada mosaico. **Diseño v9 (13-dic-2026):** el estilo de la v7 (Bungee + Rubik,
+  ilustraciones animadas, carrusel) con colores sacados de las dos referencias de Alex.
+  Alex rechazó el cuaderno de tinta de la v8: solo quería cambiar colores. Fondo crema
+  `#F6EBDD` (noche `#12111F`), texto `#1E1C2B`, acento índigo de la chaqueta `#4B46A0`→`#6E5BBF`
+  (elegido por Alex en lugar del azul), dorado del pelo y rojo de la hebilla de detalle.
+  Colores de sección validados: leadec `#A9592C`, mag `#4A86C5`, musica `#E07A1A`, lovemoon
+  `#C2408F`, contenido `#C99412`, pareja `#B8322A`, metas `#4FA03A`, deporte `#5B4FB0`.
+  **Sus imágenes van tal cual:** Aero CNC en MAG y el guerrero en Deporte y cuidado
+  (`config/imagenes`). No hay avatar ni se copia Love Moon. Prompts en
+  `panel/prompts-imagenes.md` y en el «Taller de imagen»: estilo + referencias + escena +
+  formato, sin personaje.
   Base de datos: `items/*` (area: leadec, mag, lovemoon, contenido, deporte, musica, pareja,
   metas; titulo, fecha, estado, creado y, según tipo: tarea; trabajo `entrega`, `entregado`,
   `h_est`, `h_real`; rutina `dia` 0-6; proyecto `fase` 0-4, `clase`, `con`; serie `clase`,
