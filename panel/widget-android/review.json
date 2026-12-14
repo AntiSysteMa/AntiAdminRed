@@ -1,98 +1,18 @@
 {
- "small": {
-  "code": "VHL",
-  "sees": "Night sky with canyons, hero 'Todo al día', '12 en marcha' and one blue card with the MAG title",
-  "worst": "only one card fits before scrolling",
-  "fault": "none"
- },
- "wide": {
-  "code": "RPS",
-  "sees": "Label, hero and meta at left; a small traveller with spiky black hair inside the golden clock on the canyons; two cards at right",
-  "worst": "the traveller is small in that corner",
-  "fault": "none"
- },
- "tall": {
-  "code": "ZWV",
-  "sees": "Hero 'Al día', '12 en marcha', the traveller in the clock at top right, three tinted cards",
-  "worst": "the meta breaks over two lines",
-  "fault": "none"
- },
- "large": {
-  "code": "CGE",
-  "sees": "Label, hero, meta, large traveller with spiky hair and serious eyes in the clock ring, four cards",
-  "worst": "the cards hide the section name",
-  "fault": "none"
- },
- "small-later": {
-  "code": "UMA",
-  "sees": "Hero, 'Hace 2 d · 12 en marcha' on two lines, one MAG card",
-  "worst": "the meta takes two lines here",
-  "fault": "none"
- },
- "wide-later": {
-  "code": "ZGF",
-  "sees": "Label, hero, age meta on two lines, canyons with no clock, two cards",
-  "worst": "the traveller drops out with long meta",
-  "fault": "none"
- },
- "tall-later": {
-  "code": "LFU",
-  "sees": "'Al día', 'Hace 2 d', traveller in the clock, three cards with full titles",
-  "worst": "the hero is shortened to Al día",
-  "fault": "none"
- },
- "large-later": {
-  "code": "UYA",
-  "sees": "Label, hero, 'Hace 2 d · 12 en marcha', traveller in the clock, four cards",
-  "worst": "the age is small soft text",
-  "fault": "none"
- },
- "small-least": {
-  "code": "WXM",
-  "sees": "Plain sky gradient with 'Al día' and '12 en marcha', no cards",
-  "worst": "the lower half is empty sky",
-  "fault": "none"
- },
- "wide-least": {
-  "code": "YXB",
-  "sees": "Hero on two lines, meta, sun and canyons, one MAG card at right",
-  "worst": "only one item fits beside the hero",
-  "fault": "none"
- },
- "wide-flat": {
-  "code": "WPG",
-  "sees": "Sky gradient with 'Todo al día' and '12 en marcha' at left",
-  "worst": "the right side stays empty",
-  "fault": "none"
- },
- "tall-least": {
-  "code": "KZT",
-  "sees": "Label on two lines, 'Al día', meta, one title in white on the sky",
-  "worst": "the bare row has no card colour",
-  "fault": "none"
- },
- "large-least": {
-  "code": "CLE",
-  "sees": "Label, hero on two lines, meta, traveller in the clock, one MAG card",
-  "worst": "only one item visible here",
-  "fault": "none"
- },
- "large-high": {
-  "code": "PVT",
-  "sees": "Label, hero, meta, traveller in clock, five cards with 'Sección · Ahora/Solo tú' lines",
-  "worst": "each card is taller than its text",
-  "fault": "none"
- },
- "small-dark": {
-  "code": "ZVL",
-  "sees": "Same sky with a dark navy card and light title, light hero and meta",
-  "worst": "the card blends a bit with the sky",
-  "fault": "none"
- },
- "large-dark": {
-  "code": "XJX",
-  "sees": "Sky, traveller in clock, four dark tinted cards navy, plum, olive and navy",
-  "worst": "the olive card looks murky",
-  "fault": "none"
- }
+ "small": {"code": "CUJ", "sees": "Bold 'Al día' over three tinted cards reading MAG, Love Moon and Contenido, the list scrolls on", "worst": "cards show only the project names, no measure in this size", "fault": "none"},
+ "wide": {"code": "VKB", "sees": "'Al día · 9 tareas tuyas' over a 2x2 grid; MAG and Love Moon cards add their metrics, Contenido and Leadec show names only", "worst": "lower two cards hold only a name while the upper ones carry metrics", "fault": "none"},
+ "tall": {"code": "ECF", "sees": "Label Proyectos, 'Al día', four cards: MAG and Love Moon with metrics, Contenido with a 28% gold bar, Leadec name only", "worst": "Leadec card is a short single line at the foot", "fault": "none"},
+ "large": {"code": "WXM", "sees": "Four cards with phase and metric; MAG and Love Moon add an 'Ahora' step, Contenido has a gold bar at 28%", "worst": "Contenido and Leadec cards carry no next step while the top two do", "fault": "none"},
+ "small-later": {"code": "AYA", "sees": "Red 'Hace 2 d' over 'Al día' and three name-only cards MAG, Love Moon, Contenido", "worst": "only names, the age warning is the only detail", "fault": "none"},
+ "wide-later": {"code": "LCV", "sees": "Red 'Proyectos · datos de hace 2 d', count line, 2x2 cards with two metrics shown", "worst": "lower cards hold only names", "fault": "none"},
+ "tall-later": {"code": "NGH", "sees": "Red 'Hace 2 d', 'Al día', four cards with metrics and a 28% bar on Contenido", "worst": "Leadec card at the foot shows only its name", "fault": "none"},
+ "large-later": {"code": "YQE", "sees": "Red age label, count line, four project cards with metrics, two Ahora steps and a 28% bar", "worst": "the lower two cards are thinner than the upper two", "fault": "none"},
+ "small-least": {"code": "NLE", "sees": "Bold 'Al día' and two names MAG and Love Moon, each with a blue or pink side stripe", "worst": "no metric fits, only the names", "fault": "none"},
+ "wide-least": {"code": "ATP", "sees": "'Al día · 9 tareas tuyas' over one blue card 'MAG · Tiempo libre / Web en producción · 0 clientes'", "worst": "blue card has some empty room under its two lines", "fault": "none"},
+ "wide-flat": {"code": "WHB", "sees": "Count line over a single blue card reading 'MAG · Tiempo libre'", "worst": "only one project visible before scrolling", "fault": "none"},
+ "tall-least": {"code": "QPS", "sees": "Proyectos, 'Al día' and four striped names MAG, Love Moon, Contenido, Leadec", "worst": "names only, no measures in this narrow cell", "fault": "none"},
+ "large-least": {"code": "QMS", "sees": "Proyectos, count line and three cards MAG · Tiempo libre, Love Moon · En producción, Contenido · Preparando stock", "worst": "Love Moon card has empty room around its single line", "fault": "none"},
+ "large-high": {"code": "RLC", "sees": "Four full cards: metrics, Ahora steps, '3 tuyas · último hace 37 d' lines and a 28% bar with 'Guiones: 10 de 36 peldaños hechos'", "worst": "Contenido and Leadec lack the tuyas/último line the top two have", "fault": "none"},
+ "small-dark": {"code": "JCQ", "sees": "White 'Al día' on night ground over dark blue, plum and olive cards MAG, Love Moon, Contenido", "worst": "names only in this size", "fault": "none"},
+ "large-dark": {"code": "EQK", "sees": "Night version of large: four dark tinted cards with metrics, two Ahora steps and a yellow 28% bar", "worst": "bar track is dark but still visible", "fault": "none"}
 }
