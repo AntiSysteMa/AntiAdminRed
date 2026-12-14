@@ -49,11 +49,12 @@ choca con aquella, gana la de `mag-industries`.
   Colores de sección validados: leadec `#A9592C`, mag `#4A86C5`, musica `#E07A1A`, lovemoon
   `#C2408F`, contenido `#C99412`, pareja `#B8322A`, metas `#4FA03A`, deporte `#5B4FB0`.
   **Imágenes (14-dic-2026):** las de Alex van tal cual en `config/imagenes` (MAG, Deporte,
-  Leadec, Love Moon, Música, Con mi novia, Metas); faltan Mi tiempo y Contenido. Se
+  Leadec, Love Moon, Música, Con mi novia, Metas, Mi tiempo); falta Contenido. Se
   muestran enteras en recuadros altos. Prompts en `panel/prompts-imagenes.md` y en el
   «Taller de imagen»: cada uno completo, listo para pegar, y con su animación.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
-  gustaron):** vertical 3:4 sobre papel crema de acuarela; tinta + acuarela con salpicaduras
+  gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
+  Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras
   y anotaciones de plano (cotas, ejes, globos vacíos) incluso en temas no técnicos; el motivo
   dentro de su mundo (planta de coches, montaña, avión), no suelto en el vacío; imágenes
   densas y ricas, cada una en el color de su sección; anime de acción y rock como referencias

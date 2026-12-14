@@ -1,6 +1,6 @@
 # Imágenes del panel «Sala del Tiempo»: tu sistema y los prompts
 
-Este documento sale de las nueve imágenes que elegiste. Antes los prompts eran míos y no te gustaron; ahora cada uno describe **tu** imagen final, para poder sacar variantes o rehacerla, y los dos que faltan (**Mi tiempo** y **Contenido**) están escritos con tus reglas. Cada prompt está completo: se copia entero y se pega tal cual.
+Este documento sale de las nueve imágenes que elegiste. Antes los prompts eran míos y no te gustaron; ahora cada uno describe **tu** imagen final, para poder sacar variantes o rehacerla, y el que falta (**Contenido**) está escrito con tus reglas. Cada prompt está completo: se copia entero y se pega tal cual.
 
 Si una imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
 
@@ -8,8 +8,8 @@ Si una imagen se publica fuera del panel (Instagram, la web), hay que decir que 
 
 | Sección | Imagen |
 |---|---|
-| Mi tiempo | Falta |
 | Contenido | Falta |
+| Mi tiempo | Puesta (tu imagen) |
 | MAG Industries | Puesta (tu imagen) |
 | Deporte y cuidado | Puesta (tu imagen) |
 | Leadec | Puesta (tu imagen) |
@@ -22,7 +22,7 @@ Si una imagen se publica fuera del panel (Instagram, la web), hay que decir que 
 
 Sacado de las nueve imágenes que elegiste. Cada prompt de abajo ya lo sigue: se copia entero y se pega tal cual.
 
-1. Formato: vertical 3:4 sobre papel crema de acuarela. Nunca fondos de color plano: el papel siempre se ve.
+1. Formato: vertical 3:4. Dos familias: lámina de tinta y acuarela sobre papel crema (MAG, Leadec, Metas, Música, Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte y cuidado, Mi tiempo).
 2. Técnica: tinta a mano más acuarela que se sale de la línea, con salpicaduras. Y anotaciones de plano (cotas, ejes, círculos de construcción, globos vacíos con línea guía) incluso en temas que no son técnicos, como Metas o Love Moon.
 3. El mundo del tema detrás del motivo: la planta de coches en Leadec, la montaña y el dragón en Metas, el avión en MAG. Un objeto suelto en el vacío se queda corto; la excepción es Love Moon, que es íntima y limpia.
 4. Personajes y cultura pop que te importan (anime de acción, rock). Si un personaje concreto tiene derechos, el prompt describe la escena y tú adjuntas tu imagen como referencia para conseguir el tuyo.
@@ -46,36 +46,7 @@ Lo que sí sobrevivió de mis ideas: el despiece de Leadec, la luna con los dos 
 
 ## Los prompts, sección por sección
 
-### 1. Mi tiempo
-
-**Qué es:** Propuesta en tu sistema: un viajero del tiempo original junto a su cápsula, dibujada como despiece técnico, con tu jornada de 24 horas como anillo en el cielo, un reloj de arena detenido y tus tareas ordenándose en globos.
-
-**Nota:** Mezcla tu viajero a todo color con tus reglas (papel crema, anotaciones de plano, el mundo detrás). Si quieres al personaje de tu referencia, adjunta esa imagen: el prompt no lo nombra.
-
-**Adjunta:**
-
-1. Tu imagen del viajero del tiempo: manda en personaje y energía
-2. Tu imagen de Leadec: para el despiece y los globos
-
-**Prompt de imagen:**
-
-```text
-Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
-
-A dramatic ink and watercolour anime illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture, in the style of a manga cover sketched over an engineering drawing. In the lower left foreground, an original young time traveller from the waist up, in a dynamic three-quarter pose: windswept short black hair, a long deep-violet coat, a leather strap with a small red buckle, one hand raised with the palm open as if he had just stopped time, the other gripping a brass pocket chronometer on a chain. On the right, his time-travel capsule drawn as an exploded technical study: a teardrop-shaped brass and teal pod with a hinged porthole hatch lifted open, standing on a single curved support arm, with dashed explosion axes, dimension arrows and empty balloon callouts pointing to its parts. Across the sky behind them, a huge 24-hour dial of thin ink circles and tick marks, its ring washed in coloured bands (brown for work, soft lavender for lunch, fresh green for free time, deep indigo for night) with a single red hand frozen mid-sweep. Floating in front of his chest, a neat column of small task cards with tick boxes, the top ones checked in green, linked by a dashed arrow that reorders them. The sand of a cracked hourglass hangs in the air like golden dust, brass gears spin out of the dial, and behind everything a canyon landscape fades into the paper under a sky that runs from sunrise on the left to a starry violet night on the right. Indigo, violet, golden amber and teal washes with ink splatter and speed lines. No readable text, no logos.
-```
-
-**Prompt de animación** (adjunta la imagen final):
-
-```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
-
-Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
-
-Only these subtle, continuous movements: the dial turns a few degrees and back while the red hand stays frozen, the task cards slide into their new order and the next one pulses, the suspended sand drifts and sparkles, the gears turn, the hair and the coat ripple, the pod's hatch swings by a few millimetres.
-```
-
-### 2. Contenido
+### 1. Contenido
 
 **Qué es:** Propuesta en tu sistema: el cigüeñal en despiece técnico mientras un móvil en trípode lo graba, con los seis vídeos del stock como fotogramas en una tira de película.
 
@@ -102,6 +73,34 @@ Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly l
 Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
 Only these subtle, continuous movements: the crankshaft turns slowly a quarter turn and back, the red dot on the phone blinks, the film strip curls a little, the first frame glows warmly, the ochre stains breathe.
+```
+
+### 2. Mi tiempo
+
+**Qué es:** Tu imagen: un viajero del tiempo detiene el tiempo con la mano y sujeta un reloj de bolsillo; detrás, un gran reloj dorado con tu jornada en colores, engranajes, tareas en papeles que vuelan, su cápsula del tiempo y un cielo que pasa del amanecer a la noche.
+
+**Nota:** De mi prompt quedaron el reloj de 24 horas por colores, la mano que detiene el tiempo, el reloj de bolsillo, las tareas, los engranajes, el observatorio y el cielo de día a noche. Tú lo pasaste a anime a todo color con el paisaje épico y tu personaje. El prompt describe un viajero y una cápsula originales; para los tuyos, adjunta tu imagen.
+
+**Adjunta:**
+
+1. Tu imagen de Mi tiempo: manda en personaje, cápsula y composición
+
+**Prompt de imagen:**
+
+```text
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
+
+Full-colour anime illustration in the style of a hand-inked manga cover: confident black outlines, cel shading in two or three tones, crisp highlights, speed lines, flying sparks and dust, and a richly painted epic landscape with real depth. In the foreground, an original young time traveller from the waist up, windswept short black hair, a long deep-violet coat over a dark shirt, a leather strap with a small red buckle, one hand thrust toward the viewer with the palm open as if stopping time in a burst of golden light, the other holding an open brass pocket watch on a chain. Behind him, a huge golden clock ring fills the sky, its face divided into translucent coloured wedges that tint the landscape seen through them: warm brown for work, soft lavender for lunch, fresh green for free time and deep blue for the night, with a single red hand. Brass gears turn along the ring's edge, and a ribbon of small paper task cards with tick boxes and check marks flies out of the clock in a neat arc, the finished ones ticked green. Golden sand drifts down through the air. On the right, his time-travel pod: a teardrop-shaped brass and teal pod with a porthole hatch swung open, standing on a single curved support arm on the dusty ground. Far behind, canyons, a winding river and an observatory with a brass orrery on a cliff, under a sky that runs from sunrise on the left to a starry night with a crescent moon on the right. Dust clouds at his feet. No readable text, no logos, no watermark.
+```
+
+**Prompt de animación** (adjunta la imagen final):
+
+```text
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
+
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+
+Only these subtle, continuous movements: the golden light around the open hand pulses, the clock's red hand stays frozen while the gears turn, the paper task cards flutter along their arc and one new card ticks itself green, the golden sand drifts down, the hair and the coat whip in the wind, the dust clouds roll, the stars twinkle on the night side.
 ```
 
 ### 3. MAG Industries
@@ -134,20 +133,20 @@ Only these subtle, continuous movements: the fan blades turn slowly, the blue wa
 
 ### 4. Deporte y cuidado
 
-**Qué es:** Tu imagen: guerrero de anime a todo color, entintado como portada de manga, pelo dorado al viento, chaqueta índigo, salpicaduras.
+**Qué es:** Tu imagen: página de manga a todo color en tres viñetas. Arriba, un guerrero de brazos cruzados con aura violeta sobre un acantilado con cascadas e islas flotantes; abajo, flexiones junto a las pesas y un puñetazo en primer plano.
 
-**Nota:** Es tu referencia del guerrero, puesta tal cual. El personaje tiene derechos, así que el prompt describe un guerrero original del mismo estilo; para el tuyo, adjunta tu imagen.
+**Nota:** Cambió el enfoque: de un retrato pasaste a una historia de entreno en tres viñetas, con pesas, cuerdas y cadenas, y el paisaje épico al atardecer. Es la otra familia de tu sistema: anime a todo color, no lámina de acuarela. El personaje tiene derechos: el prompt describe uno original; para el tuyo, adjunta tu imagen.
 
 **Adjunta:**
 
-1. Tu imagen del guerrero: manda en personaje, estilo y color
+1. Tu imagen de Deporte y cuidado: manda en personaje, viñetas y color
 
 **Prompt de imagen:**
 
 ```text
 Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-A full-colour anime warrior illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture, inked like a dramatic manga cover: an original young fighter, from the waist up, in a three-quarter pose with one fist pulled back and the other arm guarding, intense eyes under a wild mane of spiky dark hair with violet highlights blown upward. Original design: a sleeveless indigo training vest, wrapped forearms, a wooden staff slung across his back, a leather belt with a small red knot. Bold brush-pen outlines, cel shading in two or three tones, cross-hatching in the shadows, torn fabric edges, and indigo and lavender ink splatter bursting outward like energy, with flying debris. The figure fills most of the sheet, the splatter fading into bare cream paper at the edges. No text, no logos, no watermark.
+Full-colour anime illustration in the style of a hand-inked manga cover: confident black outlines, cel shading in two or three tones, crisp highlights, speed lines, flying sparks and dust, and a richly painted epic landscape with real depth. A vertical manga page split into three dynamic panels by slanted white gutters. Top panel, the largest: an original muscular martial artist with short dark hair tied back, in a deep blue training gi with a crimson sash and wrapped hands, stands on a cliff edge with his arms crossed and a calm, fierce look, wrapped in a crackling violet aura, beside a kettlebell, a dumbbell and a coiled rope. Behind him, an epic sunset landscape of tall waterfalls pouring from mesas into mist, floating rock islands and a ringed planet with a thin crescent moon in a violet and gold sky. Bottom left panel: the same warrior doing push-ups on the rock, sweat flying, gritting his teeth, with a barbell and a chain beside him and waterfalls behind. Bottom right panel: an extreme close-up of him throwing a punch straight at the viewer with huge foreshortening on the wrapped fist, radial speed lines and sweat droplets. Palette: deep blue, crimson, violet aura, warm sunset gold and rock browns. No text, no logos, no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen final):
@@ -157,7 +156,7 @@ Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly l
 
 Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
-Only these subtle, continuous movements: the hair and the jacket ripple in a strong wind, the ink splatter and the debris drift slowly outward and fade back, a faint golden glow pulses around him; the face and the hands stay still.
+Only these subtle, continuous movements: the violet aura crackles and flickers around the warrior in the top panel, the waterfalls flow and their mist rolls, the floating islands bob slowly, the clouds drift; in the push-up panel the arms bend and straighten once per loop; in the punch panel the speed lines pulse and the sweat droplets fly outward. The panel borders stay fixed.
 ```
 
 ### 5. Leadec
