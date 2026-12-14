@@ -70,7 +70,7 @@ An ink and watercolour engineering illustration on warm cream watercolour paper 
 ```text
 Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Add no new objects.
 
 Only these subtle, continuous movements: the crankshaft turns slowly a quarter turn and back, the red dot on the phone blinks, the film strip curls a little, the first frame glows warmly, the ochre stains breathe.
 ```
@@ -98,7 +98,7 @@ Full-colour anime illustration in the style of a hand-inked manga cover: confide
 ```text
 Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+Locked camera: no zoom, no pan, no cuts. The characters, the landscape, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Add no new objects.
 
 Only these subtle, continuous movements: the golden light around the open hand pulses, the clock's red hand stays frozen while the gears turn, the paper task cards flutter along their arc and one new card ticks itself green, the golden sand drifts down, the hair and the coat whip in the wind, the dust clouds roll, the stars twinkle on the night side.
 ```
@@ -154,7 +154,7 @@ Full-colour anime illustration in the style of a hand-inked manga cover: confide
 ```text
 Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+Locked camera: no zoom, no pan, no cuts. The characters, the landscape, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Add no new objects.
 
 Only these subtle, continuous movements: the violet aura crackles and flickers around the warrior in the top panel, the waterfalls flow and their mist rolls, the floating islands bob slowly, the clouds drift; in the push-up panel the arms bend and straighten once per loop; in the punch panel the speed lines pulse and the sweat droplets fly outward. The panel borders stay fixed.
 ```
@@ -211,7 +211,7 @@ A delicate ink and watercolour illustration on warm cream watercolour paper (#F6
 ```text
 Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Add no new objects.
 
 Only these subtle, continuous movements: the stars twinkle one after another, the foxes' tails sway gently, the magenta and violet watercolour slowly blooms and settles, a few tiny splatter dots shimmer.
 ```
@@ -296,7 +296,7 @@ A lively ink and watercolour anime illustration on warm cream watercolour paper 
 ```text
 Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Add no new objects.
 
 Only these subtle, continuous movements: the dragon's body undulates slowly through the clouds, its whiskers sway, the orbs glow one after another from the bottom to the top, the dashed path draws itself upward and the flag ripples.
 ```
