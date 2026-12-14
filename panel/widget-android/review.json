@@ -1,98 +1,98 @@
 {
  "small": {
-  "code": "EDZ",
-  "sees": "Big 'Todo al día', '12 en marcha' and four coloured blocks of different widths",
-  "worst": "blocks carry no words, a stranger cannot tell which project each colour is",
+  "code": "SYG",
+  "sees": "Night sky with canyons, hero 'Todo al día', '12 en marcha', one blue card 'Decidir si fusionar la rama de espacios'",
+  "worst": "only one card shows before scrolling",
   "fault": "none"
  },
  "wide": {
-  "code": "PFS",
-  "sees": "Label, hero 'Todo al día' on two lines, '12 cosas en marcha', colour strip, two tinted rows MAG and Love Moon",
-  "worst": "hero breaks 'Todo al / día' over two lines",
+  "code": "NDR",
+  "sees": "Label, hero, meta at left over sky, small golden clock on the canyons, two cards MAG blue and Love Moon pink at right",
+  "worst": "the clock is small in the corner",
   "fault": "none"
  },
  "tall": {
-  "code": "NHK",
-  "sees": "Label, hero, meta, two tall tinted rows with titles and 'Sección · Ahora'",
-  "worst": "rows have large empty space below the text",
+  "code": "HET",
+  "sees": "Label, hero, meta, three tinted cards MAG, Love Moon, Contenido with full titles over the canyon sky",
+  "worst": "cards differ in empty space under short titles",
   "fault": "none"
  },
  "large": {
-  "code": "AXB",
-  "sees": "Label, hero, meta, colour strip, three rows MAG, Love Moon, Contenido",
-  "worst": "only three of twelve items before scrolling",
+  "code": "VFE",
+  "sees": "Label, hero 'Todo al día', meta, big golden clock with day wedges at top right, four tinted cards",
+  "worst": "cards no longer show the section name, only its colour",
   "fault": "none"
  },
  "small-later": {
-  "code": "JCK",
-  "sees": "'Todo al día', 'Hace 2 d' and the four colour blocks",
-  "worst": "the count disappears when the age is shown",
+  "code": "GWZ",
+  "sees": "Hero, 'Hace 2 d · 12 en marcha' on two lines, one card with the MAG title",
+  "worst": "meta takes two lines",
   "fault": "none"
  },
  "wide-later": {
-  "code": "MAY",
-  "sees": "Same as wide with 'Hace 2 d · 12 cosas en marcha' in the meta",
-  "worst": "meta wraps to two lines",
+  "code": "KJE",
+  "sees": "Label, hero, 'Hace 2 d · 12 en marcha', canyons without clock, two cards at right",
+  "worst": "clock drops out when meta is longer",
   "fault": "none"
  },
  "tall-later": {
-  "code": "JTZ",
-  "sees": "Same as tall, meta 'Hace 2 d · 12 cosas en marcha' wraps to two lines",
-  "worst": "rows uneven in height",
+  "code": "YGN",
+  "sees": "Label, hero, age meta on two lines, three cards with smaller titles",
+  "worst": "titles wrap to three lines",
   "fault": "none"
  },
  "large-later": {
-  "code": "AHN",
-  "sees": "Same as large with age in the meta line, three rows",
-  "worst": "age is in small grey text, easy to miss",
+  "code": "EYF",
+  "sees": "Label, hero, 'Hace 2 d · 12 en marcha', big clock, four cards",
+  "worst": "age is small grey text",
   "fault": "none"
  },
  "small-least": {
-  "code": "VTF",
-  "sees": "Short hero 'Al día', '12 en marcha', four colour blocks",
-  "worst": "blocks are abstract without labels",
+  "code": "JWV",
+  "sees": "Gradient sky only, 'Al día' and '12 en marcha', no cards",
+  "worst": "lower half empty sky",
   "fault": "none"
  },
  "wide-least": {
-  "code": "DCD",
-  "sees": "Hero on two lines, meta, small dots strip, one MAG row",
-  "worst": "only one item visible",
+  "code": "CTC",
+  "sees": "Hero on two lines, meta, canyons and sun, one blue card with the MAG title",
+  "worst": "only one item fits beside the hero",
   "fault": "none"
  },
  "wide-flat": {
-  "code": "WWC",
-  "sees": "Only 'Todo al día' and '12 cosas en marcha' centred left",
-  "worst": "large empty right half",
+  "code": "YNZ",
+  "sees": "Gradient sky with 'Todo al día' and '12 en marcha' at left, nothing else",
+  "worst": "right side empty",
   "fault": "none"
  },
  "tall-least": {
-  "code": "EFU",
-  "sees": "'Al día', meta, one MAG row with title only",
-  "worst": "row title wraps to four lines",
+  "code": "DBD",
+  "sees": "Label on two lines, 'Al día', meta, one title in white straight on the sky",
+  "worst": "the bare row has no card colour",
   "fault": "none"
  },
  "large-least": {
-  "code": "SZL",
-  "sees": "Label 'Sala del Tiempo', hero 'Todo al día', meta '12 cosas en marcha', a four-colour strip and one MAG row",
+  "code": "CGM",
+  "sees": "Label, hero on two lines, meta, small clock top right, one blue card",
   "worst": "only one item visible",
   "fault": "none"
  },
  "large-high": {
-  "code": "BHT",
-  "sees": "Label, hero, meta, strip, five rows incl. Ejecutar el SQL and Pegar los secretos",
-  "worst": "rows differ slightly in height",
+  "code": "PGH",
+  "sees": "Label, hero, meta, clock, five cards with title and 'Sección · Ahora/Solo tú' lines",
+  "worst": "each card is taller than its text needs",
   "fault": "none"
  },
  "small-dark": {
-  "code": "ZQU",
-  "sees": "Dark ground, light hero and meta, four light colour blocks",
-  "worst": "blocks unlabeled",
+  "code": "AQR",
+  "sees": "Same sky, dark navy card with light title, hero and meta in light ink",
+  "worst": "card blends a bit with sky",
   "fault": "none"
  },
  "large-dark": {
-  "code": "ASA",
-  "sees": "Dark ground, light label, hero, strip, three dark tinted rows readable",
-  "worst": "Contenido row tint is murky olive",
+  "code": "WMK",
+  "sees": "Sky, clock, four dark tinted cards navy, plum, olive, navy with light titles",
+  "worst": "olive card is murky",
   "fault": "none"
  }
 }
