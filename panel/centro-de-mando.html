@@ -175,6 +175,7 @@ a.tile:hover .go-ar{background:linear-gradient(135deg,var(--g1),var(--g2));color
 .art.pic{background:var(--soft)}
 .art.pic img.bg{inset:-28px;width:calc(100% + 56px);height:calc(100% + 56px);object-fit:cover;filter:blur(22px) saturate(1.1);opacity:.55}
 .art.pic img.fg,.art.pic video{object-fit:contain}
+.art.pic video{z-index:1}
 .tile.pic .art,.tile.pic.w .art{flex:none;aspect-ratio:3/4;min-height:0;height:auto}
 .tile.pic.w .art{flex:0 0 auto;width:auto;aspect-ratio:3/4;min-height:440px;max-width:58%}
 .track:has(.art.pic) .pcard .art{height:clamp(340px,40vw,440px)}
@@ -603,7 +604,7 @@ const size=k=>(S.home.tam&&S.home.tam[k])||DEFSIZE[k]||"s";
 const grad=k=>{const c=S.home.color&&S.home.color[k];return (c&&SW[c])||A[k].g};
 const hasPic=k=>{const im=S.imgs[k];return !!imgId(typeof im==="string"?im:im&&im.id)};
 function art(k,cls="",vt=""){const g=grad(k),im=S.imgs[k],id=imgId(typeof im==="string"?im:im&&im.id),vid=!!(im&&typeof im==="object"&&im.tipo==="video");
- const inner=id?(vid?'<video src="/_blob/'+id+'" '+(reduce?"":"autoplay ")+'muted loop playsinline preload="metadata"></video>':'<img class="bg" src="/_blob/'+id+'" alt="" aria-hidden="true" loading="lazy"><img class="fg" src="/_blob/'+id+'" alt="" loading="lazy">'):'<svg class="scene" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">'+SC[k]()+'</svg>';
+ const inner=id?(vid?(()=>{const pz=imgId(im.poster);return (pz?'<img class="bg" src="/_blob/'+pz+'" alt="" aria-hidden="true" loading="lazy">':'')+'<video src="/_blob/'+id+'"'+(pz?' poster="/_blob/'+pz+'"':'')+' '+(reduce?"":"autoplay ")+'muted loop playsinline preload="metadata"></video>'})():'<img class="bg" src="/_blob/'+id+'" alt="" aria-hidden="true" loading="lazy"><img class="fg" src="/_blob/'+id+'" alt="" loading="lazy">'):'<svg class="scene" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">'+SC[k]()+'</svg>';
  return '<div class="art '+cls+(id?" pic":"")+'" style="--g1:'+g[0]+';--g2:'+g[1]+(vt?';view-transition-name:'+vt:"")+'">'+inner+'</div>'}
 
 /* ---------- piezas ---------- */

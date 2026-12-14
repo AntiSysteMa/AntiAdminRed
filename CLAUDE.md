@@ -49,8 +49,10 @@ choca con aquella, gana la de `mag-industries`.
   Colores de sección validados: leadec `#A9592C`, mag `#4A86C5`, musica `#E07A1A`, lovemoon
   `#C2408F`, contenido `#C99412`, pareja `#B8322A`, metas `#4FA03A`, deporte `#5B4FB0`.
   **Imágenes (14-dic-2026):** las de Alex van tal cual en `config/imagenes` (MAG, Deporte,
-  Leadec, Love Moon, Música, Con mi novia, Metas, Mi tiempo); falta Contenido. Se
-  muestran enteras en recuadros altos. Prompts en `panel/prompts-imagenes.md` y en el
+  Leadec, Love Moon, Música, Con mi novia, Metas, Mi tiempo, Contenido). Se
+  muestran enteras en recuadros altos. Desde el 14-dic cada una es un vídeo en bucle de 5 s
+  hecho con HyperFrames (`{id, tipo:"video", poster}`; código en `panel/animaciones/`, sin
+  medios en git). Prompts en `panel/prompts-imagenes.md` y en el
   «Taller de imagen»: cada uno completo, listo para pegar, y con su animación.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,

@@ -1,22 +1,41 @@
 # Imágenes del panel «Sala del Tiempo»: tu sistema y los prompts
 
-Este documento sale de las nueve imágenes que elegiste. Antes los prompts eran míos y no te gustaron; ahora cada uno describe **tu** imagen final, para poder sacar variantes o rehacerla, y el que falta (**Contenido**) está escrito con tus reglas. Cada prompt está completo: se copia entero y se pega tal cual.
+Este documento sale de las nueve imágenes que elegiste. Antes los prompts eran míos y no te gustaron; ahora cada uno describe **tu** imagen final, para poder sacar variantes o rehacerla, y el de **Contenido** está escrito con tus reglas. Cada prompt está completo: se copia entero y se pega tal cual.
 
 Si una imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
 
 ## Estado
 
-| Sección | Imagen |
+| Sección | Imagen | Animación |
+|---|---|---|
+| Contenido | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| Mi tiempo | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| MAG Industries | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| Deporte y cuidado | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| Leadec | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| Love Moon | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| Música y entretenimiento | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+| Con mi novia | Puesta (tus fotos) | Puesta (HyperFrames, bucle de 5 s) |
+| Metas | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
+
+
+## Animaciones hechas (14-dic-2026)
+
+Las nueve imágenes del panel se animan con HyperFrames: bucles de 5 s, cámara quieta, sin tocar texto ni caras de fotos reales. El código está en `panel/animaciones/` (`engine.js` y `build.py`; las imágenes y los vídeos no se suben a GitHub, viven solo en el panel). En `config/imagenes` cada sección guarda `{id del vídeo, tipo: "video", poster: id de la imagen}`; para volver a la imagen quieta basta con subirla otra vez desde el panel.
+
+Son animaciones 2.5D sobre tu dibujo (giros, brillos, partículas, barridos de luz). Lo que pide un modelo de vídeo generativo (el dragón ondulando, flexiones, el cigüeñal girando, piezas separándose) no se puede hacer así: para eso están los prompts de animación de cada sección.
+
+| Sección | Qué se mueve |
 |---|---|
-| Contenido | Falta |
-| Mi tiempo | Puesta (tu imagen) |
-| MAG Industries | Puesta (tu imagen) |
-| Deporte y cuidado | Puesta (tu imagen) |
-| Leadec | Puesta (tu imagen) |
-| Love Moon | Puesta (tu imagen) |
-| Música y entretenimiento | Puesta (tu imagen) |
-| Con mi novia | Puesta (tus fotos) |
-| Metas | Puesta (tu imagen) |
+| MAG Industries | Destellos de luz giran sobre los álabes del motor (girar el dibujo entero lo deformaba por la perspectiva), motas azules de acuarela se desplazan y pasa un barrido de luz |
+| Leadec | El engranaje gira; dos chispas naranjas parpadean, polvo de luz sube y pasa un barrido de luz |
+| Deporte y cuidado | El aura violeta late, caen gotas de sudor, rayas de velocidad junto al puño, chispas, polvo y nubes |
+| Música y entretenimiento | La bobina de cine gira, tres destellos amarillos laten y suben motas naranjas |
+| Metas | Las siete esferas se encienden una tras otra mientras una luz recorre el camino; nubes y polvo dorado |
+| Love Moon | Luz rosa y violeta que respira, estrellas que titilan y motas flotando |
+| Con mi novia | Luz cálida arriba, vapor suave y pétalos cayendo por los bordes; las fotos quedan quietas |
+| Mi tiempo | Arena dorada cae, el reloj brilla, nubes y estrellas |
+| Contenido | Punto rojo de grabación, aro de luz, vapor del café y barrido |
 
 ## Tu sistema de imágenes
 
