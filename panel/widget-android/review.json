@@ -1,98 +1,98 @@
 {
  "small": {
-  "code": "SYG",
-  "sees": "Night sky with canyons, hero 'Todo al día', '12 en marcha', one blue card 'Decidir si fusionar la rama de espacios'",
-  "worst": "only one card shows before scrolling",
+  "code": "VHL",
+  "sees": "Night sky with canyons, hero 'Todo al día', '12 en marcha' and one blue card with the MAG title",
+  "worst": "only one card fits before scrolling",
   "fault": "none"
  },
  "wide": {
-  "code": "NDR",
-  "sees": "Label, hero, meta at left over sky, small golden clock on the canyons, two cards MAG blue and Love Moon pink at right",
-  "worst": "the clock is small in the corner",
+  "code": "RPS",
+  "sees": "Label, hero and meta at left; a small traveller with spiky black hair inside the golden clock on the canyons; two cards at right",
+  "worst": "the traveller is small in that corner",
   "fault": "none"
  },
  "tall": {
-  "code": "HET",
-  "sees": "Label, hero, meta, three tinted cards MAG, Love Moon, Contenido with full titles over the canyon sky",
-  "worst": "cards differ in empty space under short titles",
+  "code": "ZWV",
+  "sees": "Hero 'Al día', '12 en marcha', the traveller in the clock at top right, three tinted cards",
+  "worst": "the meta breaks over two lines",
   "fault": "none"
  },
  "large": {
-  "code": "VFE",
-  "sees": "Label, hero 'Todo al día', meta, big golden clock with day wedges at top right, four tinted cards",
-  "worst": "cards no longer show the section name, only its colour",
+  "code": "CGE",
+  "sees": "Label, hero, meta, large traveller with spiky hair and serious eyes in the clock ring, four cards",
+  "worst": "the cards hide the section name",
   "fault": "none"
  },
  "small-later": {
-  "code": "GWZ",
-  "sees": "Hero, 'Hace 2 d · 12 en marcha' on two lines, one card with the MAG title",
-  "worst": "meta takes two lines",
+  "code": "UMA",
+  "sees": "Hero, 'Hace 2 d · 12 en marcha' on two lines, one MAG card",
+  "worst": "the meta takes two lines here",
   "fault": "none"
  },
  "wide-later": {
-  "code": "KJE",
-  "sees": "Label, hero, 'Hace 2 d · 12 en marcha', canyons without clock, two cards at right",
-  "worst": "clock drops out when meta is longer",
+  "code": "ZGF",
+  "sees": "Label, hero, age meta on two lines, canyons with no clock, two cards",
+  "worst": "the traveller drops out with long meta",
   "fault": "none"
  },
  "tall-later": {
-  "code": "YGN",
-  "sees": "Label, hero, age meta on two lines, three cards with smaller titles",
-  "worst": "titles wrap to three lines",
+  "code": "LFU",
+  "sees": "'Al día', 'Hace 2 d', traveller in the clock, three cards with full titles",
+  "worst": "the hero is shortened to Al día",
   "fault": "none"
  },
  "large-later": {
-  "code": "EYF",
-  "sees": "Label, hero, 'Hace 2 d · 12 en marcha', big clock, four cards",
-  "worst": "age is small grey text",
+  "code": "UYA",
+  "sees": "Label, hero, 'Hace 2 d · 12 en marcha', traveller in the clock, four cards",
+  "worst": "the age is small soft text",
   "fault": "none"
  },
  "small-least": {
-  "code": "JWV",
-  "sees": "Gradient sky only, 'Al día' and '12 en marcha', no cards",
-  "worst": "lower half empty sky",
+  "code": "WXM",
+  "sees": "Plain sky gradient with 'Al día' and '12 en marcha', no cards",
+  "worst": "the lower half is empty sky",
   "fault": "none"
  },
  "wide-least": {
-  "code": "CTC",
-  "sees": "Hero on two lines, meta, canyons and sun, one blue card with the MAG title",
+  "code": "YXB",
+  "sees": "Hero on two lines, meta, sun and canyons, one MAG card at right",
   "worst": "only one item fits beside the hero",
   "fault": "none"
  },
  "wide-flat": {
-  "code": "YNZ",
-  "sees": "Gradient sky with 'Todo al día' and '12 en marcha' at left, nothing else",
-  "worst": "right side empty",
+  "code": "WPG",
+  "sees": "Sky gradient with 'Todo al día' and '12 en marcha' at left",
+  "worst": "the right side stays empty",
   "fault": "none"
  },
  "tall-least": {
-  "code": "DBD",
-  "sees": "Label on two lines, 'Al día', meta, one title in white straight on the sky",
+  "code": "KZT",
+  "sees": "Label on two lines, 'Al día', meta, one title in white on the sky",
   "worst": "the bare row has no card colour",
   "fault": "none"
  },
  "large-least": {
-  "code": "CGM",
-  "sees": "Label, hero on two lines, meta, small clock top right, one blue card",
-  "worst": "only one item visible",
+  "code": "CLE",
+  "sees": "Label, hero on two lines, meta, traveller in the clock, one MAG card",
+  "worst": "only one item visible here",
   "fault": "none"
  },
  "large-high": {
-  "code": "PGH",
-  "sees": "Label, hero, meta, clock, five cards with title and 'Sección · Ahora/Solo tú' lines",
-  "worst": "each card is taller than its text needs",
+  "code": "PVT",
+  "sees": "Label, hero, meta, traveller in clock, five cards with 'Sección · Ahora/Solo tú' lines",
+  "worst": "each card is taller than its text",
   "fault": "none"
  },
  "small-dark": {
-  "code": "AQR",
-  "sees": "Same sky, dark navy card with light title, hero and meta in light ink",
-  "worst": "card blends a bit with sky",
+  "code": "ZVL",
+  "sees": "Same sky with a dark navy card and light title, light hero and meta",
+  "worst": "the card blends a bit with the sky",
   "fault": "none"
  },
  "large-dark": {
-  "code": "WMK",
-  "sees": "Sky, clock, four dark tinted cards navy, plum, olive, navy with light titles",
-  "worst": "olive card is murky",
+  "code": "XJX",
+  "sees": "Sky, traveller in clock, four dark tinted cards navy, plum, olive and navy",
+  "worst": "the olive card looks murky",
   "fault": "none"
  }
 }
