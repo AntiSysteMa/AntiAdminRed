@@ -327,27 +327,30 @@ Only these subtle, continuous movements: the spheres glow softly one after anoth
 
 ### 9. Mi tiempo
 
-**Qué muestra:** Una esfera de 24 horas dibujada como un astrolabio, con arcos de acuarela: trabajo, comida, horas libres y noche. El sol arriba y la luna abajo.
+**Qué muestra:** Ilustración anime a todo color, como tu referencia: un estratega original que detiene el tiempo, con un anillo de reloj de 24 horas en el cielo, sus tareas ordenándose en el aire y el paisaje pasando del amanecer a la noche.
 
 **Dónde va:** mosaico de la pantalla de inicio. Colores: de lila `#DCD6F0` a violeta `#6E5BBF`.
 
 **Adjunta, en este orden:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Tu imagen de referencia del guerrero a todo color: manda en estilo, color y energía
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+A vertical 3:4 full-colour anime illustration, 1536 × 2048 pixels or larger, drawn like a dramatic hand-inked manga cover: confident black brush-pen outlines, cel shading with two or three tones per colour, crisp highlights, speed lines, flying sparks and dust, and a richly painted landscape with real depth behind the figure.
 
-Subject: a large 24-hour dial drawn like an astrolabe in technical ink in the middle of the sheet: concentric circles, 24 tick marks, a single red hand, and watercolour arcs laid on the ring: a brown arc for working hours, a muted lavender arc for lunch, a green arc for free hours and an indigo arc for the night. A small sun sits above the dial and a crescent moon below it, linked by construction lines and a compass mark.
+Subject: an original young engineer and strategist who has taken control of his own time. He stands in the lower left foreground, shown from the thighs up in a dynamic three-quarter pose, one arm raised with the open hand pushing forward as if he had just stopped time, the other hand gripping a glowing brass pocket chronometer on a chain. Original design, not based on any existing character: short black hair swept back by the wind, calm and determined eyes, a deep violet work jacket with rolled sleeves over a dark shirt, a leather tool belt with a small red buckle, and a pencil tucked behind one ear.
 
-Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: violet and indigo washes, soft lavender, leather brown, green and golden amber on the arcs, and one small accent of buckle red on the hand, with large areas of untouched cream paper.
+Time under control, all around him: a huge translucent 24-hour clock ring of golden light arcs across the sky behind him, marked only with tick marks, its hours split into coloured bands (warm brown for work, soft lavender for lunch, fresh green for free time, deep indigo for the night), with one red hand frozen mid-sweep. In front of his chest, a fan of small glowing task cards floats in the air and slides into a neat, optimised order, the finished ones marked with green ticks, the next one glowing brighter. Grains of sand from a broken hourglass hang motionless in the air like golden dust, and polished brass gears turn out of the edge of the clock ring.
 
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
+Background: a vast landscape of layered mesas, green plateaus and a winding river, under a sky that runs as one continuous day from a golden sunrise on the left, through bright midday clouds, to a violet night with stars and a crescent moon on the right. A distant observatory tower with a large brass orrery stands on the far cliff.
 
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+Light and colour: warm golden rim light from the clock ring on his hair and shoulders, violet and indigo shadows, cream highlights. Palette led by deep violet #6E5BBF and indigo #4B46A0, golden amber #D8B56A and cream #F6EBDD, with one sharp accent of red #B8322A on the clock hand and the buckle, plus earthy browns and greens in the landscape.
+
+Composition: the figure and the clock ring dominate the frame, his whole head, both hands and the chronometer fully inside the picture, with nothing important cut by the edges.
+
+Original artwork: no existing characters, no logos, no brand names, no readable letters, words or numbers anywhere (the clock and the task cards use only marks and symbols), no watermark.
 ```
 
 **Prompt de animación** (adjunta la imagen elegida):
@@ -355,9 +358,9 @@ If two reference images are attached, use them only for the drawing style (ink l
 ```text
 Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+The camera is locked: no zoom, no pan, no cuts. The character, the landscape and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
 
-Only these subtle, continuous movements: the hand moves smoothly a few degrees and back, the sun and the moon drift slightly, the washes shimmer.
+Only these continuous movements: the golden clock ring turns slowly by a few degrees and back, the floating task cards glide gently into their order and the next one pulses brighter, the suspended sand grains drift and sparkle, the brass gears rotate, the hair and the jacket ripple in the wind, and the clouds in the sky move slightly. The red clock hand stays frozen.
 ```
 
 ## Para llevarlos más lejos
