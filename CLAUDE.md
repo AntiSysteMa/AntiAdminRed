@@ -86,6 +86,14 @@ choca con aquella, gana la de `mag-industries`.
   20:47 de Madrid): lanza los pendientes, cierra los terminados, convierte `siguiente` en
   propuestas y escribe `config/claude.director`. Ramas sí, PR nunca sin Alex. Detalle en
   `panel/estudio-claude-code.md` §10.
+  **Versión 20 (14-dic-2026), contenido diario:** en Contenido, tarjeta «Hoy, para el
+  contenido» (misión de `estado/contenido.hoy`, botón «Hecho»), racha de días con avance
+  (`estado/contenido.dias` + tiempo de contenido + respuestas), «Responder» en cada pregunta
+  de los guiones (por voz o texto, a `guiones/vN.respuestas[{p,t,f,integrada}]`) y «Lo que
+  vamos aprendiendo» (`estado/contenido.aprendido[{f,t}]`). La tarea «Contenido: paso del
+  día» (6:23 de Madrid, cada día) integra las respuestas en los guiones (rama
+  `claude/guiones-stock-2-6`), sube peldaños, deja la misión y los domingos hace la revisión
+  semanal. Límites y proceso para Alex: `contenido/LIMITES-Y-PROCESO.md`.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
   Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras

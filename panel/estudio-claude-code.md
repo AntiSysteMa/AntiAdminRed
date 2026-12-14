@@ -188,3 +188,19 @@ en el panel con ArtifactData.
   el encargo pendiente más antiguo (uno por pasada) con `add_repo`, en una rama y sin PR, y lo
   cierra en el panel. Las sesiones que abre el panel directamente siguen siendo en paralelo, y
   cada una escribe su propio resultado.
+
+## 11. Contenido diario (v20, 14-dic-2026)
+
+El detalle para Alex está en `contenido/LIMITES-Y-PROCESO.md`. Tareas programadas relacionadas:
+
+- «Contenido: paso del día» (`trig_0129PMhpg45aovSgCCgf64Vf`): cada día a las 6:23, antes del
+  widget de las 6:52.
+- «Director: Sala del Tiempo»: 8:47, 13:47 y 20:47.
+- «MAG · Lote semanal de contenido» (domingos a las 8:00) y «MAG · Autoanálisis mensual»:
+  anteriores al cambio de diciembre. El lote semanal produce piezas para publicar cada semana,
+  lo que choca con «no se publica nada hasta tener los seis». Pendiente de que Alex decida si
+  se reconvierte.
+
+Los conectores de una tarea no se pueden adjuntar desde una sesión en esta organización. Para
+que el director abra sesiones en paralelo, Alex tiene que añadir el conector «Claude Code
+Remote» a la rutina en claude.ai/code → Rutinas.

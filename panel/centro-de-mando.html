@@ -545,6 +545,25 @@ button.danger{color:var(--warn)}
 .qk-h{margin:14px 0 0;font-size:13px;font-weight:800;color:var(--ink3)}
 .dir{margin-top:10px;padding:10px 12px;border-radius:14px;background:color-mix(in srgb,#5B4FB0 10%,var(--card));font-size:13px;color:var(--ink2);overflow-wrap:anywhere}
 .dir b{color:var(--ink)}
+.hoyc{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
+.hoy-m{font-size:clamp(19px,2.6vw,24px);font-weight:800;line-height:1.25;margin:6px 0 4px;overflow-wrap:anywhere}
+.hoy-why{color:var(--ink2);font-size:14px;margin:0 0 10px}
+.hoy-tag{display:inline-block;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,#C99412 25%,var(--card));color:light-dark(#6E5006,#F3DFA2)}
+.hoy-tag.ok{background:color-mix(in srgb,#4FA03A 22%,var(--card));color:light-dark(#2B5E1F,#CDE8BF)}
+.racha{display:grid;gap:8px;padding:12px 14px;border-radius:16px;background:var(--soft)}
+.racha .rn{display:flex;align-items:baseline;gap:8px}
+.racha .rn b{font-family:Bungee,Rubik,sans-serif;font-weight:400;font-size:clamp(34px,5vw,44px);line-height:1;color:#C99412}
+.racha small{color:var(--ink3)}
+.r14{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.r14 i{aspect-ratio:1;border-radius:6px;background:var(--soft2)}
+.r14 i.on{background:#C99412}
+.r14 i.hoy{outline:2px solid var(--ink3);outline-offset:1px}
+.apr{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px;font-size:14px}
+.apr li{padding:8px 10px;border-radius:12px;background:var(--soft);overflow-wrap:anywhere}
+.apr small{color:var(--ink3);display:block}
+.hq{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin:6px 0}
+.hq .ok{color:light-dark(#2B5E1F,#CDE8BF);font-size:13px;font-weight:700}
+@media(max-width:720px){.hoyc{grid-template-columns:minmax(0,1fr)}}
 .ccb svg{color:var(--gold,#C99412)}
 .cc-mode{padding:10px 12px;border-radius:14px;background:var(--soft)}
 .cc-mode.m-directo{background:color-mix(in srgb,#4FA03A 12%,var(--card))}
@@ -777,7 +796,7 @@ function weeksChart(cats,col){const W=catWeeks(cats);if(!W.some(w=>w.h))return e
 function ladder(full){const G=[...S.guiones].sort((a,b)=>(a.num||0)-(b.num||0));if(!G.length)return empty("Sin guiones todavía.");
  return '<div class="lad"><div class="lad-h"><span></span>'+STEPS.map((s,i)=>'<span data-tip="'+i+' · '+s+'">'+(full?'<em class="lg2">'+s+'</em><em class="sm">'+i+'</em>':i)+'</span>').join("")+'</div>'+G.map(g=>{const p=Math.max(0,Math.min(6,+g.peldano||0)),open=full&&S.openG===g._id;
   return '<div class="lad-r">'+(full?'<button class="lad-t" data-act="g-open" data-id="'+esc(g._id)+'" aria-expanded="'+open+'"><b>'+esc(g.num)+'</b>'+esc(g.titulo)+'</button>':'<span class="lad-t"><b>'+esc(g.num)+'</b>'+esc(g.titulo)+'</span>')+STEPS.map((s,i)=>'<span class="cell '+(i<p||p===6?"done":i===p?"now":"")+'" data-tip="'+esc(g.titulo)+' · '+s+(i===p&&p<6?" (ahora)":"")+'"></span>').join("")+(open?gDetail(g,p):"")+'</div>'}).join("")+'</div>'+(full?"":'<p class="lad-cap">0 Pregunta · 1 Guion · 2 Referencia · 3 Fotos · 4 Previa · 5 Render · 6 Publicado</p>')}
-function gDetail(g,p){return '<div class="gdet"><p><b>Gancho:</b> '+esc(g.gancho||"—")+'</p>'+((g.huecos||[]).length?'<div><b>Lo que te pregunto:</b><ol>'+g.huecos.map(h=>'<li>'+esc(h)+'</li>').join("")+'</ol></div>':"")+'<p>'+(String(g.archivo||"").startsWith("https://")?'<a href="'+esc(g.archivo)+'">Guion completo</a> · ':"")+(g.eval?"Evaluado":"Sin evaluar")+'</p><div class="acts"><button class="mini" data-act="g-step" data-id="'+esc(g._id)+'" data-d="-1"'+(p<=0?" disabled":"")+'>Bajar peldaño</button><button class="mini" data-act="g-step" data-id="'+esc(g._id)+'" data-d="1"'+(p>=6?" disabled":"")+'>Subir a '+esc(STEPS[Math.min(6,p+1)])+'</button></div></div>'}
+function gDetail(g,p){return '<div class="gdet"><p><b>Gancho:</b> '+esc(g.gancho||"—")+'</p>'+((g.huecos||[]).length?'<div><b>Lo que te pregunto:</b><ol>'+g.huecos.map((h,i)=>{const r=(g.respuestas||[]).find(x=>x&&x.p===h);return '<li><div class="hq"><span>'+esc(h)+(r?'<br><span class="ok">Respondida el '+esc(fmtD(r.f))+': se integra mañana</span>':"")+'</span><button class="mini" data-act="g-resp" data-id="'+esc(g._id)+'" data-i="'+i+'">'+(r?"Cambiar":"Responder")+'</button></div></li>'}).join("")+'</ol></div>':"")+'<p>'+(String(g.archivo||"").startsWith("https://")?'<a href="'+esc(g.archivo)+'">Guion completo</a> · ':"")+(g.eval?"Evaluado":"Sin evaluar")+'</p><div class="acts"><button class="mini" data-act="g-step" data-id="'+esc(g._id)+'" data-d="-1"'+(p<=0?" disabled":"")+'>Bajar peldaño</button><button class="mini" data-act="g-step" data-id="'+esc(g._id)+'" data-d="1"'+(p>=6?" disabled":"")+'>Subir a '+esc(STEPS[Math.min(6,p+1)])+'</button></div></div>'}
 function timeline(f,{mini=false}={}){const P=dayPlan(f),a=P.wake,b=P.bed,span=b-a||1,x=h=>((Math.max(a,Math.min(b,h))-a)/span*100).toFixed(2)+"%",w=(h1,h2)=>(Math.max(0,Math.min(b,h2)-Math.max(a,h1))/span*100).toFixed(2)+"%";
  let s="";for(const r of P.free)s+='<i class="free" style="left:'+x(r.a)+';width:'+w(r.a,r.b)+'" data-tip="Libre de '+hhmm(r.a)+' a '+hhmm(r.b)+' · '+fmtH(r.b-r.a)+'"></i>';
  for(const r of P.busy)s+='<i class="'+(r.k==="leadec"?"work":"lunch")+'" style="left:'+x(r.a)+';width:'+w(r.a,r.b)+'" data-tip="'+esc(r.t)+' de '+hhmm(r.a)+' a '+hhmm(r.b)+'"></i>';
@@ -838,9 +857,26 @@ const roadCard=(k,cls,title="Próximos pasos")=>'<article class="card fl-col '+c
 const soloCard=(k,cls)=>'<article class="card fl-col '+cls+'"><header><h3>Solo puedes hacerlo tú</h3></header>'+soloHTML(k,true)+addForm("solo",k,"Algo que solo haces tú","Añadir")+'</article>';
 const thinkCard=(k,cls)=>'<article class="card fl-col '+cls+'"><header><h3>Para pensar</h3></header>'+thinkHTML(k,true)+addForm("think",k,"Una pregunta para pensar","Añadir")+'</article>';
 function extraEst(k,skipThink){const s=(est(k).de_ti||[]).length>0,t=!skipThink&&(est(k).pensar||[]).length>0,c=s&&t?"c6":"c12";return (s?soloCard(k,c):"")+(t?thinkCard(k,c):"")}
+/* ---------- contenido: hoy, racha y respuestas (v20) ---------- */
+function contDays(){const C=A.contenido.cats,D=new Set((est("contenido").dias||[]).filter(Boolean));for(const t of S.tiempo)if(C.includes(t.cat)&&t.tipo!=="Plan"&&t.fecha)D.add(t.fecha);for(const g of S.guiones)for(const r of (g.respuestas||[]))if(r&&r.f)D.add(r.f);return D}
+function rachaOf(D){const d=new Date();if(!D.has(ymd(d)))d.setDate(d.getDate()-1);let n=0;while(D.has(ymd(d))){n++;d.setDate(d.getDate()-1)}
+ const L=[...D].sort();let best=0,run=0,prev=null;for(const f of L){const t=parseD(f);if(!t)continue;run=prev&&Math.round((t-prev)/864e5)===1?run+1:1;best=Math.max(best,run);prev=t}return {n,best:Math.max(best,n)}}
+function hoyCard(){const e=est("contenido"),h=e.hoy||null,D=contDays(),R=rachaOf(D),T=today(),done=h&&h.hecho&&h.hecho>=String(h.fecha||"");
+ const days=Array.from({length:14},(_,i)=>{const d=new Date();d.setDate(d.getDate()-13+i);return ymd(d)});
+ const open=h&&h.mision&&!done,late=open&&h.fecha&&h.fecha<T;
+ const mis=!h||!h.mision?'<p class="hoy-m">Aún no hay misión para hoy.</p><p class="hoy-why">La rutina de contenido la deja cada mañana a las 6:23. Mientras, responde una de las preguntas de los vídeos de abajo.</p>'
+  :'<span class="hoy-tag'+(done?" ok":"")+'">'+(done?"Hecho":late?"Pendiente desde el "+esc(fmtD(h.fecha)):"Hoy toca")+(+h.min?" · "+(+h.min)+" min":"")+'</span><p class="hoy-m">'+esc(h.mision)+'</p>'+(h.porque?'<p class="hoy-why">'+esc(h.porque)+'</p>':"")
+  +(done?"":'<div class="row-btns">'+(h.g&&h.i!=null&&S.guiones.some(g=>g._id===h.g)?'<button data-act="g-resp" data-id="'+esc(h.g)+'" data-i="'+(+h.i)+'">Responder'+(dict?" por voz":"")+'</button>':"")+'<button class="'+(h.g?"ghost":"")+'" data-act="hoy-done">'+I.check+'<span>Hecho</span></button></div>');
+ const ap=(e.aprendido||[]).slice(-4).reverse();
+ return '<article class="card c12" id="hoy-c"><header><h3>Hoy, para el contenido</h3><small>Un paso al día, aunque sea pequeño</small></header><div class="hoyc"><div>'+mis+'</div><div class="racha"><div class="rn"><b>'+R.n+'</b><span>'+(R.n===1?"día seguido":"días seguidos")+'</span></div><div class="r14" aria-label="Últimos 14 días">'+days.map(f=>'<i class="'+(D.has(f)?"on":"")+(f===T?" hoy":"")+'" data-tip="'+esc(fmtD(f))+(D.has(f)?": avance":"")+'"></i>').join("")+'</div><small>Mejor racha: '+R.best+' · cuenta responder, marcar «Hecho» o apuntar tiempo de contenido</small></div></div>'
+ +(ap.length?'<h3 class="h3s">Lo que vamos aprendiendo</h3><ul class="apr">'+ap.map(a=>'<li>'+esc(a.t)+(a.f?'<small>'+esc(fmtD(a.f))+'</small>':"")+'</li>').join("")+'</ul>':"")+'</article>'}
+function gRespHTML(){const R=S.gResp||{},g=S.guiones.find(x=>x._id===R.id);if(!g)return '<p class="note">Este vídeo ya no está.</p>';const q=(g.huecos||[])[R.i];if(!q)return '<p class="note">Esta pregunta ya se integró en el guion.</p>';const prev=(g.respuestas||[]).find(r=>r&&r.p===q);
+ return '<p class="note"><b>Vídeo '+esc(g.num)+' · '+esc(g.titulo)+'</b></p><p class="hoy-m" style="font-size:18px">'+esc(q)+'</p><form class="form-grid" data-form="g-resp"><label class="wide">Tu respuesta, con tus palabras<textarea id="gr-t" name="t" required placeholder="Habla como se lo contarías a un amigo del oficio. Claude no la reescribe: la ordena.">'+esc(prev?prev.t:"")+'</textarea></label>'+dictLive("gr-t")+(!dict?kbMic:"")
+ +'<p class="note wide">Mañana a las 6:23 la rutina la integra en el guion y, si era la última pregunta, sube el vídeo de peldaño. Lo que no sea del vídeo no se guarda en el repositorio.</p><div class="wide row-btns">'+micBtn("gr-t")+'<button type="submit">Guardar respuesta</button></div></form>'}
+async function markDay(){const e=est("contenido"),T=today(),d=(e.dias||[]).filter(Boolean);if(d.includes(T))return true;return estSave("contenido",{dias:[...d,T].slice(-400)})}
 function vProyecto(k){const a=A[k],e=est(k),p=pstats(k);
  return backBar()+hero(k,{lead:esc(e.resumen||a.d),stats:hstat(p.sig,"pasos")+hstat(p.ti,"solo tú")+(k==="contenido"?hstat(listos()+"/6","con render"):hstat(p.open,"tareas"))+hstat(fmtH(p.mh),"este mes"),extra:resBlock(k)})
- +'<div class="grid">'+roadCard(k,"c7","La ruta")+'<div class="stack c5">'+soloCard(k,"")+thinkCard(k,"")+'</div>'
+ +'<div class="grid">'+(k==="contenido"?hoyCard():"")+roadCard(k,"c7","La ruta")+'<div class="stack c5">'+soloCard(k,"")+thinkCard(k,"")+'</div>'
  +(k==="contenido"?'<article class="card c12"><header><h3>Los seis vídeos</h3><small>Toca uno para ver su gancho y lo que falta</small></header>'+ladder(true)+'</article>':"")
  +tasksCard(k,"c7")+'<article class="card c5 fillc"><header><h3>Tiempo dedicado</h3><small>'+esc((a.cats||[]).join(", "))+' · últimas 8 semanas</small></header>'+weeksChart(a.cats,KC(k))+'</article>'
  +ccCard(k,"c12")+notesCard(k,"Notas e ideas","c12")+'</div>'}
@@ -981,6 +1017,7 @@ function capHTML(){const T=S.capT,ar=capArea(),n=new Date(),nowR=hhmm(Math.floor
 function overHTML(){if(!S.sheet)return "";if(S.sheet==="cap")return sheetWrap("Apuntar algo","Apuntar algo",capHTML(),true);if(S.sheet==="edit")return editSheet();
  if(S.sheet==="cc-new"){const k=(S.ccNew||{}).k;return sheetWrap("Encargo a Claude","Encargo a Claude"+(A[k]?" · "+A[k].n:""),ccNewHTML(),true)}
  if(S.sheet==="cc-chat")return sheetWrap("Conversación con Claude","Conversación con Claude",ccChatHTML(),true);
+ if(S.sheet==="g-resp")return sheetWrap("Responder a Claude","Responder",gRespHTML(),true);
  if(S.sheet==="cc-all")return sheetWrap("Claude Code","Claude Code",ccAllHTML(),true);
  const k=S.sheet,P=PROMPTS;let body="";
  if(k==="_metodo"){const p=P.metodo;body='<h2 class="h2s">'+esc(p.titulo)+'</h2><p>'+esc(p.es)+'</p><ol class="steps">'+p.pasos.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol>'}
@@ -1108,7 +1145,7 @@ function edPatch(coll,it,v){const num=n=>{const x=v(n);return x===""?0:+x||0};
 function saveHome(p){if(!S.loaded.inicio){toast("Espera un momento a que carguen tus datos.");return}const next={orden:order(),tam:{...(S.home.tam||{})},color:{...(S.home.color||{})}};p(next);S.home=next;render();W(()=>db.doc("config/inicio").set(next))}
 async function copyFrom(b){const src=$(b.dataset.src);if(!src)return;try{await navigator.clipboard.writeText(src.textContent);b.textContent="Copiado"}catch(e){const r=document.createRange();r.selectNodeContents(src);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Seleccionado: cópialo"}setTimeout(()=>{if(b.isConnected)b.textContent=b.dataset.label},1800)}
 
-const LOCK=new Set(),LOCKA=new Set(["step-done","solo-done","step-del","think-del","think-step","step-first","del","idea-del","rec-del","blk-del","img-del","edit-del","cc-ok","cc-no"]);
+const LOCK=new Set(),LOCKA=new Set(["step-done","solo-done","step-del","think-del","think-step","step-first","del","idea-del","rec-del","blk-del","img-del","edit-del","cc-ok","cc-no","hoy-done"]);
 document.addEventListener("click",async e=>{
  if(S.pop&&!e.target.closest("#pop")&&!e.target.closest("[data-act=pop]")){S.pop=null;paintHeader()}
  const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,k=t.dataset.k,i=+t.dataset.i,id=t.dataset.id;
@@ -1149,6 +1186,8 @@ document.addEventListener("click",async e=>{
   if(E.coll==="est"){const prev=[...(est(it.k)[it.f]||[])];listEdit(it.k,it.f,L=>L.splice(it.i,1)).then(ok=>{if(ok)undo("Quitado.",()=>estSave(it.k,{[it.f]:prev}))});return}
   rm(E.coll,it._id,null,"Borrado: «"+cut(it.titulo||it.texto||it.nombre||it.act)+"».");return}
  case "g-open":S.openG=S.openG===id?null:id;render();return;
+ case "g-resp":S.gResp={id,i};S.sheet="g-resp";S.pop=null;lastOpener=t;S.focus="gr-t";render();return;
+ case "hoy-done":{const h=est("contenido").hoy;if(!h)return;const T=today(),d=(est("contenido").dias||[]).filter(Boolean);const ok=await estSave("contenido",{hoy:{...h,hecho:T},dias:d.includes(T)?d:[...d,T].slice(-400)});if(ok)toast("Hecho. Un día más en la racha.");return}
  case "g-step":{const g=S.guiones.find(x=>x._id===id);if(!g)return;const p=Math.max(0,Math.min(6,(+g.peldano||0)+(+t.dataset.d)));if(+t.dataset.d>0)await snap(t,{to:$("chip"),keep:true});W(()=>db.doc("guiones/"+g._id).update({peldano:p}));return}
  case "step-done":await snap(t.closest(".node,.hn-step"),{to:$("chip"),keep:true});doneStep(k,i,"siguiente");return;
  case "solo-done":await snap(t.closest("li"),{to:$("chip"),keep:true});doneStep(k,i,"de_ti");return;
@@ -1417,6 +1456,11 @@ async function ccClick(a,t){const id=t.dataset.id,k=t.dataset.k;
  if(a==="cc-connect"){if(perm){const r=await perm.request(["mcp:"+CC]).catch(()=>({}));CCS.perm=r["mcp:"+CC]||CCS.perm}else{try{await ccCall("list_sessions",{limit:1,mine:true});CCS.perm="granted"}catch(x){toast(ccErr(x))}}
   await ccProbe();if(CCS.perm==="granted"){toast("Claude Code conectado.");ccAuto("all")}else if(CCS.perm==="denied")toast("Sin permiso: los encargos irán a la cola.");return}
  if(a==="cc-sessions"){try{const p=await ccCall("list_sessions",{mine:true,limit:12}),o=(p&&p.ccr)||p||{};CCS.list={items:(o.data||[]).map(x=>({id:String(x.id||""),title:String(x.title||""),bucket:bucketOf(x.status_bucket||x.session_status),sum:String((x.post_turn_summary||{}).needs_action||(x.post_turn_summary||{}).recent_action||"")})).filter(x=>x.id)}}catch(x){CCS.list={err:ccErr(x)}}render();return}}
+document.addEventListener("submit",async e=>{const f=e.target.closest&&e.target.closest("form[data-form=g-resp]");if(!f)return;e.preventDefault();e.stopImmediatePropagation();
+ const R=S.gResp||{},g=S.guiones.find(x=>x._id===R.id),q=g&&(g.huecos||[])[R.i],el=f.elements.namedItem("t"),txt=el?String(el.value).trim():"";if(!g||!q||!txt||!db)return;if(dict&&dict.active())await dict.stop().catch(()=>{});
+ const L=(g.respuestas||[]).filter(r=>r&&r.p!==q),ok=await W(()=>db.doc("guiones/"+g._id).update({respuestas:[...L,{p:q,t:txt,f:today()}]}));if(!ok)return;await markDay();
+ const h=est("contenido").hoy;if(h&&h.g===g._id&&+h.i===+R.i&&!h.hecho)await estSave("contenido",{hoy:{...h,hecho:today()}});
+ S.gResp=null;closeSheet();toast("Respuesta guardada. Mañana entra en el guion.")},true);
 document.addEventListener("submit",async e=>{const f=e.target.closest&&e.target.closest("form[data-form]");if(!f)return;const F=f.dataset.form;
  if(F!=="cc-new"&&F!=="cc-reply"&&!(F==="cap"&&S.capT==="claude"))return;e.preventDefault();e.stopImmediatePropagation();
  const v=n=>{const el=f.elements.namedItem(n);return el?String(el.value).trim():""};
