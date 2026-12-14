@@ -145,7 +145,10 @@ simulado y emulación táctil:
 - Cola (sin conector), «Para Claude» desde Apuntar, y Leadec sin ningún control de Claude.
 - Sin errores de consola; sin desbordamiento a 390, 720 y 1280 px.
 
-Primera prueba real pendiente: abrir el panel, «Conectar», y mandar un encargo pequeño.
+Primera prueba real (14-dic-2026, 23:15): encargo `prueba-mag-1` a mag-industries. La sesión creó la
+rama `claude/situacion-diciembre-2026`, escribió en el panel `estado: hecho`, el resumen y la rama
+en unos 30 s, y sugirió un siguiente paso. Queda comprobado que una sesión hija puede escribir
+en el panel con ArtifactData.
 
 ## 9. Móvil y escritorio (v18.1, 14-dic-2026)
 
@@ -158,3 +161,25 @@ Primera prueba real pendiente: abrir el panel, «Conectar», y mandar un encargo
   cualquier programa. Sin esos permisos la app funciona igual que en el navegador. Los avisos
   de encargos solo saltan con la app abierta (el panel comprueba los encargos cada 20 s).
 - **Widget de Android:** https://claude.ai/artifact/GEjbXevJakriTf3CVQdwqZ (código en `panel/widget-android/`). Muestra lo vencido y lo de hoy, los encargos abiertos, el siguiente paso de MAG, Love Moon y Contenido y lo que solo puede hacer Alex. Lo rellena cada día a las 6:52 (hora de Madrid) la tarea programada «Widget: Sala del Tiempo», que solo lee el panel.
+
+## 10. Gestión directa y director (v19, 14-dic-2026)
+
+- **Voz:** botón redondo con micrófono encima de «+ Apuntar». Abre «Apuntar» y empieza a
+  dictar en el mismo toque; lo que vas diciendo se ve en vivo y lo confirmado se añade al
+  texto. «Parar» en la hoja lo termina. El dictado del panel funciona en Chrome/Edge y en la
+  app de escritorio. En la app de Claude para Android no está disponible: el botón abre
+  «Apuntar» y recuerda usar el micrófono del teclado (Gboard).
+- **Atajos:** cada sección con Claude muestra botones de un toque (el siguiente paso de la ruta
+  y, en MAG, Love Moon y Contenido, «Resumen y 3 pasos», «Revisar ramas abiertas» y «Poner al
+  día el estado»). El primer toque arma («¿Enviar? Toca otra vez», 4 s) y el segundo lanza la
+  sesión. En «Ver todos» están los atajos de los tres proyectos.
+- **Propuestas:** estado nuevo `propuesto` en `encargos/*`. Se ven primero, con «Aprobar» (pasa a
+  `pendiente` y se envía si el panel puede; si no, lo lanza el director) y «Descartar».
+- **Prompt:** cada encargo pide ahora también el campo `siguiente` (una frase con verbo).
+- **Director:** tarea programada «Director: Sala del Tiempo» (`trig_01CQnw1v28JyAS9JTT8ewDo1`),
+  a las 8:47, 13:47 y 20:47 (hora de Madrid). Cada ejecución abre una sesión nueva que lanza los
+  encargos pendientes (más de 10 min, máximo 3), cierra los terminados con resumen y rama,
+  convierte los `siguiente` en propuestas (máximo 3) y deja `config/claude.director`
+  {ultima, resumen, proxima}, que el panel muestra. Nunca Leadec, nunca PR ni publicar. Envía
+  un aviso al móvil cuando hay algo que contar. Se pausa o borra en claude.ai/code → Rutinas.
+  Gasta uso del plan en cada pasada (poco si no hay nada que hacer).

@@ -80,6 +80,12 @@ choca con aquella, gana la de `mag-industries`.
     escritorio (bandeja, avisos, atajo Alt+Shift+N); widget de Android
     https://claude.ai/artifact/GEjbXevJakriTf3CVQdwqZ (código en `panel/widget-android/`),
     rellenado cada día a las 6:52 por la tarea programada «Widget: Sala del Tiempo».
+  **Versión 19 (14-dic-2026), gestión directa:** botón de voz (dictado en vivo; en Android, el
+  micrófono del teclado), atajos de dos toques por sección, encargos `propuesto` con
+  Aprobar/Descartar y el **director** (tarea «Director: Sala del Tiempo», 8:47, 13:47 y
+  20:47 de Madrid): lanza los pendientes, cierra los terminados, convierte `siguiente` en
+  propuestas y escribe `config/claude.director`. Ramas sí, PR nunca sin Alex. Detalle en
+  `panel/estudio-claude-code.md` §10.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
   Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras
@@ -101,7 +107,7 @@ choca con aquella, gana la de `mag-industries`.
   `inspiracion/*` (lo que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
   minutos, cat, act, momento, tipo Hecho/Plan), `ideas/*` (texto, area o frente, estado,
-  origen, creado) `encargos/*` (area, texto, detalles, repo, prompt, origen, estado pendiente/enviado/en central/error/hecho, sesion, via, resumen, rama), `config/claude` (repos por sección, envs, env_default, central) y `config/general` (jornada, `dormir` —si falta, el panel supone las
+  origen, creado) `encargos/*` (area, texto, detalles, repo, prompt, origen, estado propuesto/pendiente/enviado/en central/esperando/error/hecho, sesion, via, resumen, rama, siguiente, propuesta_creada), `config/claude` (repos por sección, envs, env_default, central) y `config/general` (jornada, `dormir` —si falta, el panel supone las
   23:00—, sueno_obj, objetivos semanales; `kcal_obj` solo si Alex lo pone). Cuando Alex
   dicte tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
   (sus bases siguen existiendo pero no se actualizan).
