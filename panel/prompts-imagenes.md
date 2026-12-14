@@ -72,7 +72,7 @@ Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly l
 
 Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
-Only these subtle, continuous movements: the dial turns a few degrees and back while the red hand stays frozen, the task cards slide into their new order and the next one pulses, the suspended sand drifts and sparkles, the gears turn, the hair and the jacket ripple, the pod's hatch swings by a few millimetres.
+Only these subtle, continuous movements: the dial turns a few degrees and back while the red hand stays frozen, the task cards slide into their new order and the next one pulses, the suspended sand drifts and sparkles, the gears turn, the hair and the coat ripple, the pod's hatch swings by a few millimetres.
 ```
 
 ### 2. Contenido
