@@ -54,6 +54,20 @@ choca con aquella, gana la de `mag-industries`.
   hecho con HyperFrames (`{id, tipo:"video", poster}`; código en `panel/animaciones/`, sin
   medios en git). Prompts en `panel/prompts-imagenes.md` y en el
   «Taller de imagen»: cada uno completo, listo para pegar, y con su animación.
+  **Versión 17 (14-dic-2026), tras la crítica completa; el detalle está en
+  `panel/analisis-calidad.md`:**
+  - En la cabecera: «Para hoy» (lo que vence hoy, lo vencido y lo de mañana) y el menú …
+    (apuntar, copia de seguridad en JSON, pausar animaciones, personalizar, atajos).
+  - Botón flotante «+ Apuntar» (tecla N) para notas, tareas o tiempo.
+  - Cada registro se edita en su propia hoja. Cualquier borrado o cambio se puede deshacer
+    (aviso de 8 s o Ctrl/Cmd+Z). Protección contra el doble toque.
+  - Mi tiempo navega por semanas y Deporte por días. A las series se les puede quitar un
+    episodio (−1).
+  - Los vídeos son de la segunda versión del motor y solo se reproducen cuando están a la
+    vista.
+  - Preferencias guardadas en el navegador: `st-cap` (borrador), `st-anim` (pausa) y
+    `st-sel` (proyecto elegido).
+  - Para regenerar una animación: `panel/animaciones/LEEME.md`.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
   Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras
@@ -71,7 +85,7 @@ choca con aquella, gana la de `mag-industries`.
   `progreso`), `salud/<fecha>` (sueno, kcal, peso, entreno, nota), `recetas/*` (nombre, kcal,
   nota), `estado/<sección>` (resumen, siguiente[], de_ti[], pensar[], ultimo, fecha_ultimo,
   historial[{t,f}], actualizado, fuente), `config/inicio` (orden, tam, color de los
-  mosaicos), `config/imagenes` ({sección: id del archivo, o {id, tipo:"video"}}) e
+  mosaicos), `config/imagenes` ({sección: id del archivo, o {id, tipo:"video", poster}}) e
   `inspiracion/*` (lo que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
   minutos, cat, act, momento, tipo Hecho/Plan), `ideas/*` (texto, area o frente, estado,
@@ -116,6 +130,8 @@ choca con aquella, gana la de `mag-industries`.
 | Piezas en curso | `contenido/<pieza>/` (brief, fuentes, script, salida) |
 | Ideas, tareas, tiempo y vídeos | Panel «Sala del Tiempo» (artifact) |
 | Prompts de imagen y animación del panel | `panel/prompts-imagenes.md` |
+| Análisis de calidad del panel (v17) | `panel/analisis-calidad.md` |
+| Código de las animaciones del panel | `panel/animaciones/` (guía en `LEEME.md`) |
 | Estado de cada proyecto (copia) | `ESTADO-PROYECTOS.md` |
 | Vídeos, figuras y plantilla 3D de MAG | repo `mag-industries`: `video/`, `figuras/`, `sim/` |
 

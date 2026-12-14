@@ -19,23 +19,25 @@ Si una imagen se publica fuera del panel (Instagram, la web), hay que decir que 
 | Metas | Puesta (tu imagen) | Puesta (HyperFrames, bucle de 5 s) |
 
 
-## Animaciones hechas (14-dic-2026)
+## Animaciones hechas (14-dic-2026, segunda versión)
 
 Las nueve imágenes del panel se animan con HyperFrames: bucles de 5 s, cámara quieta, sin tocar texto ni caras de fotos reales. El código está en `panel/animaciones/` (`engine.js` y `build.py`; las imágenes y los vídeos no se suben a GitHub, viven solo en el panel). En `config/imagenes` cada sección guarda `{id del vídeo, tipo: "video", poster: id de la imagen}`; para volver a la imagen quieta basta con subirla otra vez desde el panel.
 
-Son animaciones 2.5D sobre tu dibujo (giros, brillos, partículas, barridos de luz). Lo que pide un modelo de vídeo generativo (el dragón ondulando, flexiones, el cigüeñal girando, piezas separándose) no se puede hacer así: para eso están los prompts de animación de cada sección.
+La segunda versión del motor mueve también lo dibujado, no solo la luz de encima: ondas, agua que corre, aire caliente, islas que flotan y acuarela que respira, calculadas píxel a píxel sobre tu dibujo. El salto al cerrar el bucle es entre 1,7 y 5,2 veces más pequeño que en la primera versión, el póster es exactamente el primer fotograma (no salta al empezar) y los vídeos solo se reproducen cuando se ven en pantalla. Las medidas, una por una, están en `panel/analisis-calidad.md`.
+
+Lo que pide un modelo de vídeo generativo (el dragón volando, flexiones, el cigüeñal girando en 3D, piezas separándose) no se puede hacer así: para eso están los prompts de animación de cada sección.
 
 | Sección | Qué se mueve |
 |---|---|
-| MAG Industries | Destellos de luz giran sobre los álabes del motor (girar el dibujo entero lo deformaba por la perspectiva), motas azules de acuarela se desplazan y pasa un barrido de luz |
-| Leadec | El engranaje gira; dos chispas naranjas parpadean, polvo de luz sube y pasa un barrido de luz |
-| Deporte y cuidado | El aura violeta late, caen gotas de sudor, rayas de velocidad junto al puño, chispas, polvo y nubes |
-| Música y entretenimiento | La bobina de cine gira, tres destellos amarillos laten y suben motas naranjas |
-| Metas | Las siete esferas se encienden una tras otra mientras una luz recorre el camino; nubes y polvo dorado |
-| Love Moon | Luz rosa y violeta que respira, estrellas que titilan y motas flotando |
-| Con mi novia | Luz cálida arriba, vapor suave y pétalos cayendo por los bordes; las fotos quedan quietas |
-| Mi tiempo | Arena dorada cae, el reloj brilla, nubes y estrellas |
-| Contenido | Punto rojo de grabación, aro de luz, vapor del café y barrido |
+| MAG Industries | La luz gira sobre los álabes, el aire caliente tiembla en la salida del motor, la mancha de tinta de abajo respira, un brillo recorre la carcasa, las motas azules se desplazan y parpadean las luces de las alas |
+| Leadec | El engranaje gira, una luz da la vuelta a la brida y baja por el eje, el robot suelda a ráfagas, sube polvo y la aguada marrón se intensifica y se relaja |
+| Deporte y cuidado | Las cascadas corren, las islas flotan, el aura chisporrotea y tiembla, salta el sudor, salen rayas de velocidad del puño y las nubes se desplazan |
+| Música y entretenimiento | Las cuerdas se pulsan dos veces y vibran, la bobina gira, los dos rayos destellan en su amarillo, la mancha naranja respira y suben notas de la guitarra |
+| Metas | Las siete esferas se encienden una tras otra, una luz sube por el camino, el cuerpo del dragón ondula, la bandera de la cima ondea, nubes y motas doradas |
+| Love Moon | La acuarela se intensifica y se relaja, las colas de los dos zorros se mecen a destiempo, una luz recorre el borde de la luna y las estrellas titilan por turnos |
+| Con mi novia | El cielo pintado se desplaza, el sol respira, caen pétalos por los bordes y sube vapor del corazón; las fotos quedan quietas |
+| Mi tiempo | El pelo y la chaqueta se mueven con el viento, la luz recorre los engranajes y el borde de la esfera, la cúpula brilla, la mano y el reloj resplandecen, arena, polvo y estrellas |
+| Contenido | La tira de película ondula como una cinta, un brillo recorre el cigüeñal, parpadea el punto rojo de grabación, las luces respiran y sube vapor del café |
 
 ## Tu sistema de imágenes
 
@@ -67,21 +69,20 @@ Lo que sí sobrevivió de mis ideas: el despiece de Leadec, la luna con los dos 
 
 ### 1. Contenido
 
-**Qué es:** Propuesta en tu sistema: el cigüeñal en despiece técnico mientras un móvil en trípode lo graba, con los seis vídeos del stock como fotogramas en una tira de película.
+**Qué es:** Tu imagen: el cigüeñal en diagonal con sus cotas, una tira de película arriba con los vídeos del stock en fotogramas y, abajo, tu mesa de grabación: móvil en trípode con aro de luz y micrófono, claqueta, cuadernos y café.
 
-**Nota:** Aún no tienes imagen aquí. Está escrita con tus reglas: papel crema, anotaciones de plano, el mundo del tema detrás y globos vacíos.
+**Nota:** Seguiste el prompt y le diste la mesa de grabación: así se entiende que es tu canal y que tú grabas, no una fábrica. Es la lámina con más objetos del sistema. El prompt de abajo ya describe tu imagen final, para sacar variantes.
 
 **Adjunta:**
 
-1. Tu imagen Aero CNC: manda en estilo
-2. Tu imagen de Leadec: para el despiece y las anotaciones
+1. Tu imagen de Contenido: manda en composición y objetos (para variantes)
 
 **Prompt de imagen:**
 
 ```text
 Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-An ink and watercolour engineering illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture. In the centre, a crankshaft standing diagonally, drawn as a precise technical study with its main journals, crank pins, webs and counterweights, a dash-dot centre line and a dashed rotation arrow, with warm ochre and brass washes. In the lower right, a smartphone on a small tripod films it, a tiny red recording dot glowing, a soft ring light beside it. Curling from the top left across the sheet, a strip of film with six frames: the first frame holds a tiny sketch of an impeller washed in colour, the other five show only faint pencil outlines of the next pieces (an electrode, a crankshaft, a mould, a medical implant and a bladed disc). Around everything, technical-drawing annotations woven through the picture: dashed centre lines, dimension arrows, thin construction circles and empty balloon callouts with leader lines. Behind, lightly sketched, a creator's desk with a notebook and a coffee cup fading into the paper. Golden ochre and warm yellow watercolour stains with indigo in the shadows. No logos, no software screens, no readable text.
+An ink and watercolour engineering illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled edge. Across the top, a strip of film curls from left to right, held by small binder clips, with six frames drawn in ink and light wash: the first holds a small impeller washed in warm colour, the next ones show an electrode, a crankshaft, a mould, a medical implant and a bladed disc. In the centre, a crankshaft lies diagonally from lower left to upper right, drawn as a precise technical study with its main journals, crank pins, webs and counterweights in brass and ochre washes, wrapped in technical-drawing annotations: a dash-dot centre line, dimension arrows, a dashed rotation arrow at the top end, thin construction circles and empty balloon callouts with leader lines. Along the bottom, a creator's recording desk in warm wood seen in perspective: a smartphone on a small tripod with a short shotgun microphone on top, its screen showing the crankshaft and a tiny red recording dot; a ring light and a small LED panel on an arm; headphones, a clapperboard, a compact audio recorder and a camera lens; on the left, a storyboard notebook with thumbnail frames, a pencil, a ruler and a cup of coffee with a wisp of steam. Golden ochre, brass and warm grey watercolour with indigo in the shadows and small paint splashes. No logos, no software screens, no readable text.
 ```
 
 **Prompt de animación** (adjunta la imagen final):
