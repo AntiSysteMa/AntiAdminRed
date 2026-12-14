@@ -41,12 +41,12 @@ widget = {
     const tuyas = s.proy.reduce((a, p) => a + p.ti, 0) || mine.length;
     // Head: label and one line that counts what is due and what only you can do.
     const narrow = W < 200, low = H < 170;
-    const head = !s.at ? "Sin datos aún" : (s.hoy ? s.hoy + " para hoy" : "Al día") + (narrow ? "" : " · " + tuyas + (tuyas === 1 ? " tarea tuya" : " tareas tuyas")) + (s.enc && !narrow ? " · " + s.enc + " encargos" : "");
+    const head = !s.at ? "Sin datos aún" : (old ? "Hace " + age + " d · " : "") + (s.hoy ? s.hoy + " para hoy" : "Al día") + (narrow ? "" : " · " + tuyas + (tuyas === 1 ? " tarea tuya" : " tareas tuyas")) + (s.enc && !narrow ? " · " + s.enc + " encargos" : "");
     const lab = old ? (narrow ? "Hace " + age + " d" : "Proyectos · datos de hace " + age + " d") : "Proyectos";
-    const hz = narrow ? 20 : 17, hw = W - 2 * E, showLab = old || H >= 220;
+    const hz = narrow ? 20 : 17, hw = W - 2 * E, showLab = false;
     const headH = E + (showLab ? lh(15) * lines(lab, 15, hw, 2) + 2 : 0) + lh(hz) * lines(head, hz, hw, 2) + 8;
     // Cells: 2 columns in a wide, low cell; else 1.
-    const cols = W >= 300 && W > H * 1.25 ? 2 : 1, gap = 12, cw = (W - 2 * E - (cols - 1) * gap) / cols, bare = cw < 120, tw = cw - (bare ? 9 : 20);
+    const cols = W >= 300 && W > H * 1.25 ? 2 : 1, gap = 8, LP = W < 150 ? E : 12, cw = (W - 2 * LP - (cols - 1) * gap) / cols, bare = cw < 120, tw = cw - (bare ? 9 : 16);
     const thin = cw < 170, ttl = p => p.n + (p.c && !thin ? " · " + p.c : "");
     const meta = p => [p.ti ? p.ti + (p.ti === 1 ? " tuya" : " tuyas") : "", p.ud && !isNaN(dayOf(p.ud)) ? "último " + ago(today - dayOf(p.ud)) : ""].filter(Boolean).join(" · ");
     // What a project card says at each level of detail, and its height.
@@ -61,12 +61,12 @@ widget = {
       lv >= 4 && p.u ? ["Último: " + p.u, 13, Normal, K.soft, 4] : null,
       lv >= 4 && p.r ? [p.r, 13, Normal, K.soft, 8] : null,
     ].filter(Boolean);
-    const hOf = list => 18 + list.reduce((a, q, i) => a + (i ? 4 : 0) + (q[0] === "bar" ? 16 : lh(q[1]) * lines(q[0], q[1], tw, q[4])), 0) * fs;
+    const hOf = list => 16 + list.reduce((a, q, i) => a + (i ? 4 : 0) + 2 + (q[0] === "bar" ? 16 : lh(q[1]) * lines(q[0], q[1], tw, q[4])), 0) * fs;
     const fila = f => [[f.t, thin ? 13 : 15, SemiBold, K.ink, 5], [f.w + (f.s ? " · " + f.s : ""), 13, Normal, /Vencida|Revisa/.test(f.w) ? K.late : K.soft, 3]];
     // Rows: dated things first, then the projects, then what only you can do.
     const cells = lv => [...urg.map(f => ({ k: "f", f, q: fila(f) })), ...s.proy.map(p => ({ k: "p", p, q: parts(p, lv) })), ...mine.map(f => ({ k: "m", f, q: fila(f) }))];
     const rowsOf = lv => { const c = cells(lv), r = []; for (let i = 0; i < c.length; i += cols) { const g = c.slice(i, i + cols); r.push({ g, lv, h: Math.max(...g.map(x => hOf(x.q))) }); } return r; };
-    const room = H - headH - E / 2, core = Math.ceil((urg.length + s.proy.length) / cols);
+    const room = H - headH - 12, core = Math.ceil((urg.length + s.proy.length) / cols);
     const sum = r => r.reduce((a, x) => a + x.h, 0), fitN = r => { let n = 0, t = 0; while (n < r.length && t + r[n].h <= room) t += r[n++].h; return Math.max(1, n); };
     // Detail: the most that lets every project show whole.
     let lv = 4; while (lv > 0 && fitN(rowsOf(lv)) < core) lv--;
@@ -86,8 +86,8 @@ widget = {
       const body = Column(bare ? M.weight(1) : M.fillMaxWidth(), { verticalArrangement: Arrangement.spacedBy(4) },
         ...x.q.map(q => q[0] === "bar" ? bar(x.p, color) : say(q[0], q[1], q[2], q[3], M, { maxLines: q[4] })));
       return bare
-        ? Row(M.weight(1).fillMaxHeight().padding({ vertical: 3 }), { verticalAlignment: Alignment.CenterVertically }, Box(M.width(3).fillMaxHeight().background(color, RoundedCornerShape(2))), Spacer(M.width(6)), body)
-        : Box(M.weight(1).fillMaxHeight().padding({ vertical: 3 }).background(x.k === "p" ? TINT[id] ?? K.mate : K.mate, RoundedCornerShape(12)).padding({ horizontal: 10, vertical: 6 }), { contentAlignment: Alignment.CenterStart }, body);
+        ? Row(M.weight(1).fillMaxHeight().padding({ vertical: 2 }), { verticalAlignment: Alignment.CenterVertically }, Box(M.width(3).fillMaxHeight().background(color, RoundedCornerShape(2))), Spacer(M.width(6)), body)
+        : Box(M.weight(1).fillMaxHeight().padding({ vertical: 2 }).background(x.k === "p" ? TINT[id] ?? K.mate : K.mate, RoundedCornerShape(12)).padding({ horizontal: 8, vertical: 6 }), { contentAlignment: Alignment.CenterStart }, body);
     };
     const row = (i, r) => Row(M.fillMaxWidth().fillParentMaxHeight(r.h / share), { horizontalArrangement: Arrangement.spacedBy(gap) },
       ...r.g.map(cell), ...(r.g.length < cols ? [Spacer(M.weight(cols - r.g.length))] : []));
@@ -95,7 +95,7 @@ widget = {
       showLab ? say(lab, 15, Normal, old ? K.late : K.soft, M.padding({ bottom: 2 }), { maxLines: 2 }) : null,
       say(head, hz, FontWeight.Bold, K.ink, M, { maxLines: 2 }));
     const list = rows.length
-      ? LazyColumn(M.weight(1).fillMaxWidth().padding({ horizontal: E, bottom: E / 2 }), itemsIndexed(rows, { key: i => "r" + i }, row))
+      ? LazyColumn(M.weight(1).fillMaxWidth().padding({ horizontal: LP, bottom: 12 }), itemsIndexed(rows, { key: i => "r" + i }, row))
       : Box(M.weight(1).fillMaxWidth().padding({ horizontal: E, bottom: E }), { contentAlignment: Alignment.CenterStart }, say(s.at ? "Nada pendiente" : "Llega mañana a las 6:52", 15, Normal, K.soft, M, { maxLines: 2 }));
     return Surface({ color: K.ground, contentColor: K.ink }, Column(M.fillMaxSize(), lead, list));
   },

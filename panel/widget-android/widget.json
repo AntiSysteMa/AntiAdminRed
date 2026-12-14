@@ -1,4 +1,28 @@
-{"harness": "2.0", "platform": "android", "name": "Sala del Tiempo", "prompt": "Un widget de Android de mi panel Sala del Tiempo: lo que vence hoy, lo vencido y lo de mañana, los encargos a Claude Code abiertos, el siguiente paso de cada proyecto y lo que solo puedo hacer yo, con los colores del panel. Actualizado una vez al día por la mañana, hora de Madrid. Change: solo el tamaño alto funcionó bien; mejorar su visualización en todos los tamaños y agregarle al menos un fondo como el de la animación «Mi tiempo». Change: añadir un viajero del tiempo original con el cabello puntiagudo y mirada seria. Change: no me gustó; que sea solo texto y colores, con más detalles y texto sobre los proyectos que diseño. Más funcional que vistoso: ampliar lo que se redacta, aprovechar todo el espacio sin relleno de color vacío, y poder medir y saber en qué punto están mis proyectos.",
- "look": {"level": 2, "style": "Parte de proyectos", "move": "colors", "idea": "En qué punto está cada proyecto", "hero": "Lo de hoy y la cuenta de tareas tuyas, en una línea", "archetype": "color-coded list", "palette": "crema del panel con índigo; una franja en el color de cada sección", "type": "default; etiqueta 15, cabecera 17, nombre 15, detalle 13"},
- "hosts": [], "connector": null, "feed": true,
- "updates": [{"kind": "routine", "origin": "asked", "words": "una vez al día por la mañana, hora de Madrid", "cron": "CRON_TZ=Europe/Madrid 52 6 * * *", "reads": []}]}
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Sala del Tiempo",
+ "prompt": "Un widget de Android de mi panel Sala del Tiempo: lo que vence hoy, lo vencido y lo de mañana, los encargos a Claude Code abiertos, el siguiente paso de cada proyecto y lo que solo puedo hacer yo, con los colores del panel. Actualizado una vez al día por la mañana, hora de Madrid. Change: solo el tamaño alto funcionó bien; mejorar su visualización en todos los tamaños y agregarle al menos un fondo como el de la animación «Mi tiempo». Change: añadir un viajero del tiempo original con el cabello puntiagudo y mirada seria. Change: no me gustó; que sea solo texto y colores, con más detalles y texto sobre los proyectos que diseño. Más funcional que vistoso: ampliar lo que se redacta, aprovechar todo el espacio sin relleno de color vacío, y poder medir y saber en qué punto están mis proyectos. Change: en el tamaño alto ampliado no está optimizado; aprovechar mucho más el espacio, sobre todo a lo ancho y en los laterales, y forzar el diseño para usar todo el espacio.",
+ "look": {
+  "level": 2,
+  "style": "Parte de proyectos",
+  "move": "colors",
+  "idea": "En qué punto está cada proyecto",
+  "hero": "Lo de hoy y la cuenta de tareas tuyas, en una línea",
+  "archetype": "color-coded list",
+  "palette": "crema del panel con índigo; una franja en el color de cada sección",
+  "type": "default; etiqueta 15, cabecera 17, nombre 15, detalle 13"
+ },
+ "hosts": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "una vez al día por la mañana, hora de Madrid",
+   "cron": "CRON_TZ=Europe/Madrid 52 6 * * *",
+   "reads": []
+  }
+ ]
+}
