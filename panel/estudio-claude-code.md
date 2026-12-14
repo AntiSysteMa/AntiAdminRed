@@ -146,3 +146,15 @@ simulado y emulación táctil:
 - Sin errores de consola; sin desbordamiento a 390, 720 y 1280 px.
 
 Primera prueba real pendiente: abrir el panel, «Conectar», y mandar un encargo pequeño.
+
+## 9. Móvil y escritorio (v18.1, 14-dic-2026)
+
+- **Fijado** en la barra lateral de claude.ai.
+- **App de escritorio:** en la app de escritorio de Claude, «… → Instalar como app de
+  escritorio» (o «Instalar como app» en el menú del artefacto). Dentro de la app, «… →
+  Activar avisos, bandeja y atajo» pide tres permisos: avisos (cuando un encargo te espera,
+  termina o falla, y un resumen de «Para hoy» una vez al día), icono en la bandeja de Windows
+  (Apuntar, Para hoy, Encargos, Abrir) y el atajo global **Alt+Shift+N** para apuntar desde
+  cualquier programa. Sin esos permisos la app funciona igual que en el navegador. Los avisos
+  de encargos solo saltan con la app abierta (el panel comprueba los encargos cada 20 s).
+- **Widget de Android:** ver `panel/widget-android/` cuando esté hecho.

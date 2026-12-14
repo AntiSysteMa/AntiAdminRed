@@ -1,5 +1,5 @@
 <title>Sala del Tiempo</title>
-<meta name="claude:search" content="Panel personal de proyectos y vida diaria en crema, índigo y ámbar. Arriba, una ventana deslizante con tres proyectos y la ruta del elegido; debajo, recuadros grandes y personalizables que abren cada sección: trabajo, deporte y cuidado, música, series y películas por ver, pareja, metas y una semana dibujada con la jornada y las horas libres. Tarjetas con ilustraciones animadas o imágenes propias y polvo brillante al completar tareas. Un botón flotante apunta notas, tareas o tiempo en segundos, y todo se puede editar o deshacer. Se maneja deslizando: el carrusel con el dedo o el ratón, las secciones a izquierda y derecha, las filas para marcar o borrar y las hojas hacia abajo para cerrarlas. Cada proyecto puede mandar encargos a Claude Code en su repositorio y seguir la conversación desde el panel.">
+<meta name="claude:search" content="Panel personal de proyectos y vida diaria en crema, índigo y ámbar. Arriba, una ventana deslizante con tres proyectos y la ruta del elegido; debajo, recuadros grandes y personalizables que abren cada sección: trabajo, deporte y cuidado, música, series y películas por ver, pareja, metas y una semana dibujada con la jornada y las horas libres. Tarjetas con ilustraciones animadas o imágenes propias y polvo brillante al completar tareas. Un botón flotante apunta notas, tareas o tiempo en segundos, y todo se puede editar o deshacer. Se maneja deslizando: el carrusel con el dedo o el ratón, las secciones a izquierda y derecha, las filas para marcar o borrar y las hojas hacia abajo para cerrarlas. Cada proyecto puede mandar encargos a Claude Code en su repositorio y seguir la conversación desde el panel. Se puede instalar como app de escritorio con avisos, icono en la bandeja y un atajo para apuntar."><script type="application/json" id="claude-artifacts-manifest">{"permissions":["notifications","shortcuts","menu-bar"]}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -1020,7 +1020,7 @@ function paintHeader(){const d=new Date(),dia=DIA[d.getDay()];$("today").innerHT
  let h="";
  if(S.pop==="poder"){const p=powerParts();h='<p><b>Tu nivel de poder</b> sube con lo que haces esta semana.</p><ul><li>Horas de tus objetivos semanales: <b>'+p.g+' %</b> cumplido (pesa un '+(p.hasM?"60":"90")+' %).</li><li>Avance medio de tus metas: <b>'+(p.hasM?p.m+" %":"aún sin metas")+'</b>'+(p.hasM?" (pesa un 30 %)":"")+'.</li><li>Tareas hechas: <b>+'+p.h+'</b>, una por tarea, hasta 10.</li></ul>'}
  else if(S.pop==="hoy")h='<div class="pop-h"><b>Para hoy</b><small>'+(n?"Lo que vence hoy o ya venció, y lo de mañana":"Nada pendiente")+'</small></div>'+(n?'<ul class="list">'+D.map(x=>dueRow(x,true)).join("")+'</ul>':'<p class="note" style="margin-top:8px">Nada vence hoy ni mañana. Aquí salen las tareas y los planes con fecha, las entregas de Leadec, las fechas importantes y las metas con fecha.</p>');
- else h='<div class="menu"><button data-act="cap-open">'+I.plus+'<span>Apuntar algo</span><kbd>N</kbd></button>'+(dl?'<button data-act="export">'+I.down+'<span>Descargar copia de seguridad</span></button>':"")+'<button data-act="anim"'+(reduce?" disabled":"")+'>'+(animOn()?I.pause:I.play)+'<span>'+(reduce?"Animaciones apagadas por tu sistema":animOn()?"Pausar las animaciones":"Activar las animaciones")+'</span></button><button data-act="cc-all">'+I.spark+'<span>Claude Code: encargos y sesiones</span></button><button data-act="custom">'+I.grid+'<span>Personalizar el inicio</span></button></div><p class="note" style="margin-top:10px">Atajos: <b>N</b> apunta algo, <b>Esc</b> cierra o vuelve al inicio, <b>Ctrl+Z</b> deshace lo último y <b>← →</b> cambian de proyecto en el inicio o de sección dentro de una. En el móvil, desliza: las tarjetas, las secciones, las tareas (derecha, hecha; izquierda, borrar) y las hojas hacia abajo para cerrarlas.</p>';
+ else h='<div class="menu"><button data-act="cap-open">'+I.plus+'<span>Apuntar algo</span><kbd>N</kbd></button>'+(dl?'<button data-act="export">'+I.down+'<span>Descargar copia de seguridad</span></button>':"")+'<button data-act="anim"'+(reduce?" disabled":"")+'>'+(animOn()?I.pause:I.play)+'<span>'+(reduce?"Animaciones apagadas por tu sistema":animOn()?"Pausar las animaciones":"Activar las animaciones")+'</span></button><button data-act="cc-all">'+I.spark+'<span>Claude Code: encargos y sesiones</span></button>'+dkMenu()+'<button data-act="custom">'+I.grid+'<span>Personalizar el inicio</span></button></div><p class="note" style="margin-top:10px">Atajos: <b>N</b> apunta algo, <b>Esc</b> cierra o vuelve al inicio, <b>Ctrl+Z</b> deshace lo último y <b>← →</b> cambian de proyecto en el inicio o de sección dentro de una. En el móvil, desliza: las tarjetas, las secciones, las tareas (derecha, hecha; izquierda, borrar) y las hojas hacia abajo para cerrarlas.</p>';
  patch(pop,h)}
 let toastT=0,lastUndo=null;
 function toast(msg,o={}){const t=$("toast");t.textContent="";const sp=document.createElement("span");sp.textContent=msg;t.appendChild(sp);
@@ -1095,7 +1095,7 @@ document.addEventListener("click",async e=>{
  if(S.pop&&!e.target.closest("#pop")&&!e.target.closest("[data-act=pop]")){S.pop=null;paintHeader()}
  const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,k=t.dataset.k,i=+t.dataset.i,id=t.dataset.id;
  if(LOCKA.has(a)){const key=a+"|"+(id||"")+"|"+(k||"")+"|"+(t.dataset.i||"");if(LOCK.has(key))return;LOCK.add(key);setTimeout(()=>LOCK.delete(key),1400)}
- if(a.startsWith("cc-")){ccClick(a,t);return}
+ if(a.startsWith("cc-")){ccClick(a,t);return}if(a.startsWith("dk-")){dkClick(a);return}
  switch(a){
  case "nav":return;
  case "popnav":S.pop=null;paintHeader();return;
@@ -1300,7 +1300,7 @@ const sidOf=p=>{const m=JSON.stringify(p==null?"":p).match(/session_[A-Za-z0-9]{
 const bucketOf=s=>{s=String(s||"").toLowerCase();return /working|running/.test(s)?"working":/blocked|requires_action|waiting/.test(s)?"blocked":/review/.test(s)?"review":/fail|error/.test(s)?"failed":/complet|archiv/.test(s)?"done":/idle/.test(s)?"review":""};
 const BK={working:["Trabajando","bk-w"],blocked:["Te espera","bk-b"],review:["Para revisar","bk-r"],done:["Terminado","bk-d"],failed:["Falló","bk-f"]};
 async function ccStatus(sid,force){if(!sid||!ccHas("get_session"))return;const c=CCS.sess[sid];if(c&&c.loading)return;if(!force&&c&&performance.now()-c.at<45000)return;CCS.sess[sid]={...(c||{}),loading:true,at:performance.now()};
- try{const p=await ccCall("get_session",{session_id:sid}),o=(p&&p.ccr)||p||{},pt=o.post_turn_summary||{};CCS.sess[sid]={at:performance.now(),title:String(o.title||""),bucket:bucketOf(o.status_bucket||o.session_status),needs:String(pt.needs_action||""),recent:String(pt.recent_action||"")}}
+ try{const p=await ccCall("get_session",{session_id:sid}),o=(p&&p.ccr)||p||{},pt=o.post_turn_summary||{};CCS.sess[sid]={at:performance.now(),title:String(o.title||""),bucket:bucketOf(o.status_bucket||o.session_status),needs:String(pt.needs_action||""),recent:String(pt.recent_action||"")};dkWatch(sid,c&&c.bucket,CCS.sess[sid])}
  catch(x){CCS.sess[sid]={...(c||{}),loading:false,at:performance.now(),err:ccErr(x)}}render()}
 function ccAuto(v){if(CCS.perm!=="granted"||ccMode()==="cola"||document.hidden)return;const L=S.enc.filter(e=>e.sesion&&e.estado!=="hecho"&&(v==="all"||e.area===v)).slice(0,6);for(const e of L){const s=CCS.sess[e.sesion];if(!s||!["done","failed"].includes(s.bucket))ccStatus(e.sesion)}}
 const ccList=k=>S.enc.filter(e=>!k||e.area===k).sort((a,b)=>String(b.creado||"").localeCompare(String(a.creado||"")));
@@ -1403,6 +1403,35 @@ async function ccProbe(){if(!mcp)return;try{const r=await mcp.listTools(CC),s=(r
  d.doc("config/claude").onSnapshot(s=>{S.ccCfg=s.exists?{...s.data()}:{};render()},()=>{})})();
 document.addEventListener("change",e=>{const el=e.target;if(el&&el.id==="cc-r"&&S.ccNew){S.ccNew.repo=el.value;render()}});
 
+/* ---------- app de escritorio (v18.1) ---------- */
+let DK=null,dkInst="unavailable",dkPerm={},dkLive=false;const DK_P=["notifications","shortcuts","menu-bar"],DK_KEY="Alt+Shift+N";
+const dkApp=()=>!!(DK&&DK.notification&&DK.window);
+function dkIcon(){try{const c=document.createElement("canvas");c.width=c.height=256;const g=c.getContext("2d");const r=56;g.fillStyle="#4B46A0";g.beginPath();g.moveTo(r,0);g.arcTo(256,0,256,256,r);g.arcTo(256,256,0,256,r);g.arcTo(0,256,0,0,r);g.arcTo(0,0,256,0,r);g.fill();
+ g.fillStyle="#F6EBDD";g.beginPath();g.moveTo(70,56);g.lineTo(186,56);g.lineTo(136,128);g.lineTo(186,200);g.lineTo(70,200);g.lineTo(120,128);g.closePath();g.fill();
+ g.fillStyle="#C99412";g.beginPath();g.moveTo(98,200);g.lineTo(158,200);g.lineTo(128,160);g.closePath();g.fill();g.fillStyle="#B8322A";g.beginPath();g.arc(196,60,22,0,7);g.fill();return c.toDataURL("image/png")}catch(e){return ""}}
+function dkTrayIcon(){try{const c=document.createElement("canvas");c.width=c.height=64;const g=c.getContext("2d");g.fillStyle="#4B46A0";g.beginPath();g.moveTo(14,8);g.lineTo(50,8);g.lineTo(36,32);g.lineTo(50,56);g.lineTo(14,56);g.lineTo(28,32);g.closePath();g.fill();return c.toDataURL("image/png")}catch(e){return ""}}
+const dkShow=f=>{DK.window.show().catch(()=>{});setTimeout(f,120)};
+const dkCap=()=>dkShow(()=>{const b=$("fab");if(b)b.click()}),dkHoy=()=>dkShow(()=>{location.hash="#inicio";setTimeout(()=>{const b=$("hoy");if(b)b.click()},150)}),dkEnc=()=>dkShow(()=>ccClick("cc-all",{dataset:{}}));
+async function dkWire(){if(!dkApp()||dkLive)return;try{dkPerm=await DK.permissions.state()}catch(e){dkPerm={}}
+ if(dkPerm["menu-bar"]==="granted"){const ic=dkTrayIcon();DK.tray.set({icon:ic||undefined,iconIsTemplate:false,title:"Sala del Tiempo",toolTip:"Apuntar, Para hoy y encargos a Claude",menu:[{label:"Apuntar algo",click:dkCap},{label:"Para hoy",click:dkHoy},{label:"Encargos a Claude Code",click:dkEnc},{type:"separator"},{label:"Abrir el panel",click:()=>dkShow(()=>{})}]}).catch(()=>{})}
+ if(dkPerm.shortcuts==="granted")DK.globalShortcut.register(DK_KEY,dkCap).catch(()=>{});
+ dkLive=dkPerm["menu-bar"]==="granted"||dkPerm.shortcuts==="granted"||dkPerm.notifications==="granted";dkBadge();dkMorning();render()}
+function dkBadge(){if(!dkApp())return;let n=0;try{n=dueAll().length}catch(e){}DK.app.dock.setBadge(n?String(n):"").catch(()=>{})}
+function dkNote(t){if(!dkApp()||dkPerm.notifications!=="granted")return;DK.notification.show({body:String(t).slice(0,300)}).catch(()=>{})}
+function dkMorning(){if(dkPerm.notifications!=="granted")return;const d=new Date(),k=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();if(ls.get("st-dk-dia")===k)return;let n=0;try{n=dueAll().length}catch(e){return}if(!S.ready&&!S.items.length)return;ls.set("st-dk-dia",k);if(n)dkNote("Para hoy: "+(n===1?"1 pendiente":n+" pendientes")+". Ábrelo con "+DK_KEY.replace(/\+/g," + ")+" para apuntar algo.")}
+function dkWatch(sid,before,now){if(!now||!now.bucket||now.bucket===before||!before)return;const e=S.enc.find(x=>x.sesion===sid),t=e?cut(e.texto,80):"un encargo";
+ if(now.bucket==="blocked")dkNote("Claude te espera en «"+t+"»"+(now.needs?": "+cut(now.needs,160):"."));else if(now.bucket==="review")dkNote("Claude terminó un turno en «"+t+"». Revísalo en el panel.");else if(now.bucket==="failed")dkNote("Falló la sesión de «"+t+"».");else if(now.bucket==="done")dkNote("Terminado: «"+t+"».")}
+function dkMenu(){if(dkApp()){const off=DK_P.some(p=>dkPerm[p]!=="granted");return off?'<button data-act="dk-perm">'+I.spark+'<span>Activar avisos, bandeja y atajo '+esc(DK_KEY)+'</span></button>':""}
+ if(dkInst==="available")return '<button data-act="dk-install">'+I.down+'<span>Instalar como app de escritorio</span></button>';
+ if(dkInst==="installed"&&DK&&DK.install&&DK.install.open)return '<button data-act="dk-open">'+I.go+'<span>Abrir la app de escritorio</span></button>';return ""}
+async function dkClick(a){try{
+ if(a==="dk-install"){const r=await DK.install.request();if(r==="installed"){dkInst="installed";toast("Instalando la Sala del Tiempo como app. Ábrela desde tus aplicaciones.")}else if(r==="failed"||r==="unavailable")toast("No se pudo instalar desde aquí. Usa «Instalar como app» en el menú del artefacto, en la app de escritorio de Claude.");render();return}
+ if(a==="dk-open"){await DK.install.open();return}
+ if(a==="dk-perm"){const st=await DK.permissions.request(DK_P);dkPerm=st;if(DK_P.some(p=>st[p]==="denied"))DK.permissions.manage().catch(()=>{});dkLive=false;await dkWire();toast(DK_P.every(p=>st[p]==="granted")?"Listo: avisos, icono en la bandeja y "+DK_KEY+" para apuntar.":"Activado lo que permitiste. Puedes cambiarlo en Permisos de la app.")}}
+ catch(x){toast("No se pudo: "+String((x&&x.message)||x).slice(0,120))}}
+(async()=>{try{DK=await window.claude.use("desktop")}catch(e){DK=null}if(!DK)return;
+ if(dkApp()){if(DK.app&&DK.app.dock){const ic=dkIcon();if(ic)DK.app.dock.setIcon(ic).catch(()=>{})}await dkWire();setInterval(()=>{if(dkApp()){dkBadge();dkMorning()}},60000);return}
+ try{dkInst=await DK.install.state()}catch(e){dkInst="unavailable"}render()})();
 /* ---------- datos ---------- */
 paint();
 setInterval(()=>{if(!document.hidden)render()},60000);
