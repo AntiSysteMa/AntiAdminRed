@@ -1,5 +1,5 @@
 <title>Sala del Tiempo</title>
-<meta name="claude:search" content="Panel personal de proyectos y vida diaria en crema, índigo y ámbar. Arriba, una ventana deslizante con tres proyectos y la ruta del elegido; debajo, recuadros grandes y personalizables que abren cada sección: trabajo, deporte y cuidado, música, series y películas por ver, pareja, metas y una semana dibujada con la jornada y las horas libres. Tarjetas con ilustraciones animadas o imágenes propias y polvo brillante al completar tareas. Un botón flotante apunta notas, tareas o tiempo en segundos, y todo se puede editar o deshacer.">
+<meta name="claude:search" content="Panel personal de proyectos y vida diaria en crema, índigo y ámbar. Arriba, una ventana deslizante con tres proyectos y la ruta del elegido; debajo, recuadros grandes y personalizables que abren cada sección: trabajo, deporte y cuidado, música, series y películas por ver, pareja, metas y una semana dibujada con la jornada y las horas libres. Tarjetas con ilustraciones animadas o imágenes propias y polvo brillante al completar tareas. Un botón flotante apunta notas, tareas o tiempo en segundos, y todo se puede editar o deshacer. Se maneja deslizando: el carrusel con el dedo o el ratón, las secciones a izquierda y derecha, las filas para marcar o borrar y las hojas hacia abajo para cerrarlas. Cada proyecto puede mandar encargos a Claude Code en su repositorio y seguir la conversación desde el panel.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -494,6 +494,68 @@ button.danger{color:var(--warn)}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero-art{order:-1;min-height:190px;width:auto}.hero-art.pic{width:min(100%,calc(64svh*.75));height:auto;justify-self:center}.board{grid-template-columns:minmax(0,1fr)}.c6,.c4{grid-column:span 12}.rut{grid-template-columns:repeat(2,minmax(0,1fr))}.sh-head{grid-template-columns:minmax(0,1fr)}.lad-h .lg2{display:none}.lad-h .sm{display:inline}.dbr{grid-template-columns:minmax(5em,8em) minmax(0,1fr) 4em}}
 @media(max-width:640px){.s-solo,.s-think{grid-column:span 12}.tiles{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.tile.w,.tile.l{grid-column:span 1;grid-row:span 1}.tile.w{flex-direction:column}.tile .art,.tile.w .art,.tile.l .art{flex:none;height:180px}.orbs.big{grid-template-columns:repeat(4,minmax(0,1fr))}.lad-h,.lad-r{grid-template-columns:minmax(7em,1.4fr) repeat(7,minmax(0,1fr))}.hb{grid-template-columns:minmax(6em,8em) minmax(0,1fr) auto}.tiles .tile.pic .art,.tiles .tile.pic.w .art{flex:none;width:100%;max-width:none;height:auto;min-height:0;aspect-ratio:3/4}.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.toast{bottom:calc(90px + env(safe-area-inset-bottom,0px))}.fab span{display:none}.fab{width:60px;min-height:60px;padding:0;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* v18: gestos y Claude Code */
+#view.secv{touch-action:pan-y pinch-zoom}
+.list>.row,.road>.node,.tickets>li,.bubbles>.bubble,.cc-list>.cc-row{touch-action:pan-y;position:relative}
+.track{cursor:grab;touch-action:pan-x pan-y}
+.track.dragging{cursor:grabbing;user-select:none}
+.track.dragging .pcard{transition:none}
+.track img,.track video{-webkit-user-drag:none;user-select:none}
+.swiping{z-index:2;box-shadow:0 10px 24px -14px rgba(20,16,40,.5)}
+[data-sw]::after{content:attr(data-swl);position:absolute;top:50%;transform:translateY(-50%);font-weight:800;font-size:14px;white-space:nowrap;padding:6px 12px;border-radius:999px;color:#fff;opacity:.55;transition:opacity .15s}
+[data-sw=r]::after{right:calc(100% + 10px);background:#3E8E4A}
+[data-sw=l]::after{left:calc(100% + 10px);background:#B8322A}
+[data-sw].armed::after{opacity:1}
+.peek{position:fixed;top:50%;z-index:36;transform:translateY(-50%);padding:10px 16px;border-radius:999px;background:var(--card);color:var(--ink);font-weight:800;font-size:15px;box-shadow:0 10px 30px -12px rgba(14,12,26,.5);pointer-events:none;opacity:.7;transition:opacity .15s,background .15s}
+.peek.r{right:max(10px,env(safe-area-inset-right,0px))}
+.peek.l{left:max(10px,env(safe-area-inset-left,0px))}
+.peek.armed{opacity:1;background:var(--cta);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sibs{display:flex;gap:6px;flex-wrap:wrap}
+.sib{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 12px;border-radius:999px;background:var(--soft);color:var(--ink2);font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}
+.sib svg{width:16px;height:16px}
+.sib:hover{background:var(--soft2);color:var(--ink)}
+.grab{width:44px;height:5px;border-radius:9px;background:color-mix(in srgb,var(--ink) 22%,transparent);margin:-6px auto 8px;touch-action:none;cursor:grab}
+.sh-top{touch-action:none}
+.cc .row-btns,.cc-head{margin-top:12px}
+.cc-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cc-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--soft);border-left:4px solid var(--c,var(--cta))}
+.cc-main{display:grid;gap:3px;min-width:0}
+.cc-main b{font-size:15px;overflow-wrap:anywhere}
+.cc-sub{color:var(--ink2);font-size:13px;overflow-wrap:anywhere}
+.cc-meta{color:var(--ink3);font-size:13px}
+.cc-acts{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.mini.lk{text-decoration:none;display:inline-flex;align-items:center}
+.bk{justify-self:start;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--soft2);color:var(--ink2);white-space:nowrap}
+.bk-w{background:color-mix(in srgb,#4A86C5 22%,var(--card));color:light-dark(#1F4E80,#BCD6EE)}
+.bk-b{background:color-mix(in srgb,#E07A1A 25%,var(--card));color:light-dark(#8A4207,#F8D2AA)}
+.bk-r{background:color-mix(in srgb,#C99412 25%,var(--card));color:light-dark(#6E5006,#F3DFA2)}
+.bk-d{background:color-mix(in srgb,#4FA03A 22%,var(--card));color:light-dark(#2B5E1F,#CDE8BF)}
+.bk-f{background:color-mix(in srgb,#B8322A 22%,var(--card));color:light-dark(#7E1D17,#F2C0B8)}
+.bk-q{background:var(--soft2);color:var(--ink2)}
+.ccb svg{color:var(--gold,#C99412)}
+.cc-mode{padding:10px 12px;border-radius:14px;background:var(--soft)}
+.cc-mode.m-directo{background:color-mix(in srgb,#4FA03A 12%,var(--card))}
+.cc-mode.m-cola{background:color-mix(in srgb,#E07A1A 12%,var(--card))}
+.cc-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--soft);padding:12px;border-radius:12px;max-height:260px;overflow:auto;margin:8px 0 0}
+.chk{display:flex;align-items:center;gap:10px;font-weight:600}
+.chk input{width:22px;height:22px;flex:none}
+.cc-head{display:grid;gap:4px}
+.cc-head small{color:var(--ink3)}
+.cc-msgs{display:grid;gap:10px;max-height:min(52vh,520px);overflow:auto;padding:4px 2px;margin-top:12px}
+.msg{max-width:88%;padding:10px 14px;border-radius:18px;background:var(--soft)}
+.msg p{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.45}
+.msg .who{font-size:12px;font-weight:800;color:var(--ink3)}
+.msg.user{justify-self:end;background:color-mix(in srgb,var(--cta) 16%,var(--card))}
+.msg.res{justify-self:center;background:transparent;border:1px dashed color-mix(in srgb,var(--ink) 20%,transparent)}
+.cc-diag{list-style:none;padding:0;margin:10px 0;display:grid;gap:4px;font-size:13px}
+.cc-diag li::before{content:"● ";color:var(--ink3)}
+.cc-diag li.ok::before{color:#4FA03A}
+.cc-diag li.no::before{color:#B8322A}
+.h3s{margin:18px 0 8px;font-size:17px}
+.cc-wrap{margin-top:16px}
+@media(max-width:600px){.cc-row{grid-template-columns:minmax(0,1fr)}.cc-acts{justify-content:flex-start}.sib span{max-width:9em;overflow:hidden;text-overflow:ellipsis}}
+@media(prefers-reduced-motion:reduce){.peek,[data-sw]::after{transition:none}}
 </style>
 
 <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
@@ -690,7 +752,7 @@ const addForm=(F,k,ph,btn)=>'<form class="add" data-form="'+F+'" data-k="'+k+'">
 function road(k,{full=false}={}){const e=est(k),hist=(e.historial&&e.historial.length?e.historial:(e.ultimo?[{t:e.ultimo,f:e.fecha_ultimo}]:[])).slice(0,full?4:2).reverse(),all=e.siguiente||[],sig=full?all:all.slice(0,4);
  const nodes=[...hist.map(h=>({type:"past",t:h.t,f:h.f})),...sig.map((t,i)=>({type:i===0?"now":"next",t,i}))];
  if(!nodes.length)return empty(full?"Sin pasos todavía. Apunta el primero aquí debajo.":'Sin pasos todavía. <a href="#'+k+'">Apunta el primero</a>.');
- return '<ol class="road" style="--c:'+KC(k)+'">'+nodes.map((n,j)=>'<li class="node '+n.type+(j===nodes.length-1?" last":"")+'"><span class="dot" aria-hidden="true">'+(n.type==="past"?I.check:"")+'</span>'+(n.type==="now"?'<span class="tag-now">Ahora</span>':"")+'<p class="lab">'+esc(n.t)+'</p><p class="when">'+(n.type==="past"?(n.f?"Hecho · "+esc(n.f):"Hecho"):n.type==="now"?"Siguiente paso":"Después")+'</p>'+(n.type!=="past"&&(full||n.type==="now")?'<div class="acts"><button class="mini" data-act="step-done" data-k="'+k+'" data-i="'+n.i+'">Hecho</button>'+(full?(n.i>0?'<button class="mini" data-act="step-first" data-k="'+k+'" data-i="'+n.i+'">Hacer ahora</button>':"")+eds("est",k+":siguiente:"+n.i,'<button class="del" data-act="step-del" data-k="'+k+'" data-i="'+n.i+'" aria-label="Quitar paso" data-tip="Quitar">'+I.x+'</button>'):"")+'</div>':"")+'</li>').join("")+'</ol>'+(all.length>sig.length?'<p class="more">Y '+(all.length-sig.length)+' pasos más en <a href="#'+k+'">su página</a>.</p>':"")}
+ return '<ol class="road" style="--c:'+KC(k)+'">'+nodes.map((n,j)=>'<li class="node '+n.type+(j===nodes.length-1?" last":"")+'"><span class="dot" aria-hidden="true">'+(n.type==="past"?I.check:"")+'</span>'+(n.type==="now"?'<span class="tag-now">Ahora</span>':"")+'<p class="lab">'+esc(n.t)+'</p><p class="when">'+(n.type==="past"?(n.f?"Hecho · "+esc(n.f):"Hecho"):n.type==="now"?"Siguiente paso":"Después")+'</p>'+(n.type!=="past"&&(full||n.type==="now")?'<div class="acts"><button class="mini" data-act="step-done" data-k="'+k+'" data-i="'+n.i+'">Hecho</button>'+(full?ccStepBtn(k,n.i):"")+(full?(n.i>0?'<button class="mini" data-act="step-first" data-k="'+k+'" data-i="'+n.i+'">Hacer ahora</button>':"")+eds("est",k+":siguiente:"+n.i,'<button class="del" data-act="step-del" data-k="'+k+'" data-i="'+n.i+'" aria-label="Quitar paso" data-tip="Quitar">'+I.x+'</button>'):"")+'</div>':"")+'</li>').join("")+'</ol>'+(all.length>sig.length?'<p class="more">Y '+(all.length-sig.length)+' pasos más en <a href="#'+k+'">su página</a>.</p>':"")}
 function soloHTML(k,full){const L=est(k).de_ti||[];return L.length?'<ul class="tickets">'+L.map((t,i)=>'<li><span class="key" aria-hidden="true">'+I.key+'</span><p>'+esc(t)+'</p><span class="r-end">'+(full?edBtn("est",k+":de_ti:"+i):"")+'<button class="tick" style="--c:#A8740A" data-act="solo-done" data-k="'+k+'" data-i="'+i+'" aria-label="Hecho">'+I.check+'</button></span></li>').join("")+'</ul>':empty("Nada depende solo de ti ahora mismo.")}
 function thinkHTML(k,full){const L=est(k).pensar||[];return L.length?'<div class="bubbles">'+L.map((t,i)=>'<div class="bubble"><p>'+esc(t)+'</p>'+(full?'<div class="acts"><button class="mini" data-act="think-step" data-k="'+k+'" data-i="'+i+'">Convertir en paso</button>'+eds("est",k+":pensar:"+i,'<button class="del" data-act="think-del" data-k="'+k+'" data-i="'+i+'" aria-label="Quitar" data-tip="Quitar">'+I.x+'</button>')+'</div>':"")+'</div>').join("")+'</div>':empty("Nada pendiente de pensar.")}
 function weeksChart(cats,col){const W=catWeeks(cats);if(!W.some(w=>w.h))return empty('Aún no has apuntado tiempo aquí. Hazlo en <a href="#tiempo">Mi tiempo</a>.');const mx=Math.max(...W.map(w=>w.h))*1.18;
@@ -742,7 +804,7 @@ function vInicio(){const n=PROJ.length,cur=Math.min(Math.max(S.sel,0),n-1),k=PRO
  +'<div class="tiles">'+order().map(tileHTML).join("")+'</div></section>'}
 
 /* ---------- páginas ---------- */
-const backBar=()=>'<nav class="bar" aria-label="Volver"><a class="back" href="#inicio">'+I.back+'<span>Inicio</span></a></nav>';
+const backBar=()=>{const p=sib(-1),n=sib(1);return '<nav class="bar" aria-label="Navegación"><a class="back" href="#inicio">'+I.back+'<span>Inicio</span></a><span class="sibs">'+(p==="inicio"?"":'<a class="sib" href="#'+p+'" aria-label="Sección anterior: '+esc(secName(p))+'">'+I.back+'<span>'+esc(secName(p))+'</span></a>')+(n==="inicio"?"":'<a class="sib" href="#'+n+'" aria-label="Sección siguiente: '+esc(secName(n))+'"><span>'+esc(secName(n))+'</span>'+I.next+'</a>')+'</span></nav>'};
 function hero(k,{title="",lead="",stats="",extra=""}={}){const a=A[k];return '<section class="hero"><div class="txt"><h2>'+esc(title||a.n)+'</h2>'+(lead?'<p class="lead">'+lead+'</p>':"")+(stats?'<div class="hstats">'+stats+'</div>':"")+extra+(k==="tiempo"?todayNow():heroNow(k))+'</div>'+art(k,"hero-art","vt-"+k)+'</section>'}
 function dueRow({i,f,kind},sec){const k=i.area,n=until(f),when=kind==="date"?(n===0?"Hoy":"Mañana")+" · cada año":kind==="job"?(n<0?"Entrega: venció "+untilTxt(n):"Entrega "+untilTxt(n)):kind==="meta"?(n<0?"Meta con fecha pasada · "+fmtD(f):"Meta para hoy"):(n<0?"Venció "+untilTxt(n):"Para hoy");
  return '<li class="row" style="--c:'+KC(k)+'">'+(kind==="tick"?'<button class="tick" data-act="toggle" data-id="'+esc(i._id)+'" aria-label="Marcar como hecha" aria-pressed="false">'+I.check+'</button>':'<span class="bdot" aria-hidden="true"></span>')+'<div><span class="t">'+esc(i.titulo)+'</span><small>'+esc(when)+(sec&&A[k]?" · "+esc(A[k].n):"")+'</small></div><div class="r-end">'+(sec?'<a class="sec" href="#'+esc(k)+'" data-act="popnav">Abrir</a>':edBtn("items",i._id))+'</div></li>'}
@@ -751,7 +813,7 @@ function heroNow(k){const s=(est(k).siguiente||[])[0],D=dueAll().filter(x=>x.i.a
 function todayNow(){const L=S.tiempo.filter(b=>b.fecha===today()).sort((a,b)=>String(a.inicio||"").localeCompare(String(b.inicio||""))),h=L.filter(isDone).reduce((s2,b)=>s2+hoursOf(b),0);
  return '<div class="hnow" style="--c:var(--violet)"><div class="pop-h"><b>Hoy</b><small>'+(L.length?fmtH(h)+" apuntadas"+(L.some(b=>!isDone(b))?" y algo planeado":""):"Nada apuntado todavía")+'</small></div>'+(L.length?'<ul class="list">'+L.slice(0,4).map(b=>'<li class="row" style="--c:'+KC(CAT2[b.cat]||"otros")+'"><span class="bdot" aria-hidden="true"></span><div><span class="t">'+esc(b.act)+'</span><small>'+(b.inicio?esc(b.inicio)+" · ":"")+fmtH(hoursOf(b))+" · "+esc(b.cat)+(b.tipo==="Plan"?" · plan":"")+'</small></div><div class="r-end">'+edBtn("tiempo",b._id)+'</div></li>').join("")+'</ul>'+(L.length>4?'<p class="more">Y '+(L.length-4)+' más en tu semana.</p>':""):"")+'<div class="row-btns"><button class="mini" data-act="goform">Apuntar un bloque</button></div></div>'}
 function resBlock(k){const e=est(k);return '<div class="hfoot">'+freshChip(e)+(e.fuente?'<span>Fuente: '+esc(e.fuente)+'</span>':"")+(S.inline==="res-"+k?"":'<button class="mini" data-act="inline" data-v="res-'+k+'" data-focus="res-'+k+'">Editar resumen</button>')+'</div>'+(S.inline==="res-"+k?'<form class="add" data-form="res" data-k="'+k+'"><textarea id="res-'+k+'" name="t" class="wide" required>'+esc(e.resumen||"")+'</textarea><button type="submit">Guardar</button><button type="button" class="ghost" data-act="inline-off">Cancelar</button></form>':"")}
-function rowItem(i,k){const due=i.fecha?until(i.fecha):null,late=due!==null&&due<0&&i.estado!=="hecho";return '<li class="row'+(i.estado==="hecho"?" done":"")+'" style="--c:'+KC(k)+'"><button class="tick" data-act="toggle" data-id="'+esc(i._id)+'" aria-label="'+(i.estado==="hecho"?"Marcar pendiente":"Marcar hecha")+'" aria-pressed="'+(i.estado==="hecho")+'">'+I.check+'</button><div><span class="t">'+esc(i.titulo)+'</span>'+(i.nota?'<small>'+esc(i.nota)+'</small>':"")+'</div><div class="r-end">'+(i.fecha?'<span class="due'+(late?" late":"")+'">'+esc(fmtD(i.fecha))+'</span>':"")+eds("items",i._id)+'</div></li>'}
+function rowItem(i,k){const due=i.fecha?until(i.fecha):null,late=due!==null&&due<0&&i.estado!=="hecho";return '<li class="row'+(i.estado==="hecho"?" done":"")+'" style="--c:'+KC(k)+'"><button class="tick" data-act="toggle" data-id="'+esc(i._id)+'" aria-label="'+(i.estado==="hecho"?"Marcar pendiente":"Marcar hecha")+'" aria-pressed="'+(i.estado==="hecho")+'">'+I.check+'</button><div><span class="t">'+esc(i.titulo)+'</span>'+(i.nota?'<small>'+esc(i.nota)+'</small>':"")+'</div><div class="r-end">'+(i.fecha?'<span class="due'+(late?" late":"")+'">'+esc(fmtD(i.fecha))+'</span>':"")+ccBtn(k,"items",i._id)+eds("items",i._id)+'</div></li>'}
 function tasksCard(k,cls){const L=its(k,"tarea").sort((a,b)=>(a.estado==="hecho")-(b.estado==="hecho")||String(a.fecha||"9").localeCompare(String(b.fecha||"9")));
  return '<article class="card fl-col '+cls+'"><header><h3>Tareas</h3><small>'+L.filter(i=>i.estado!=="hecho").length+' abiertas</small></header>'+(L.length?'<ul class="list">'+L.map(i=>rowItem(i,k)).join("")+'</ul>':empty("Nada apuntado todavía."))+'<form class="add" data-form="task" data-k="'+k+'" data-tipo="tarea"><input id="task-'+k+'" name="t" required class="grow" placeholder="Siguiente tarea concreta" autocomplete="off"><input id="task-'+k+'-f" name="f" type="date" aria-label="Fecha"><button type="submit">Añadir</button></form></article>'}
 function notesCard(k,title,cls){const L=notesOf(k);return '<article class="card fl-col '+cls+'"><header><h3>'+esc(title)+'</h3></header>'+(L.length?'<ul class="list">'+L.map(i=>'<li class="row'+(i.estado==="Hecha"?" done":"")+'" style="--c:'+KC(k)+'"><button class="tick" data-act="idea-done" data-id="'+esc(i._id)+'" aria-label="Hecha" aria-pressed="'+(i.estado==="Hecha")+'">'+I.check+'</button><div><span class="t">'+esc(i.texto)+'</span><small>'+esc(fmtIso(i.creado))+'</small></div><div class="r-end">'+edBtn("ideas",i._id)+'<button class="del" data-act="idea-del" data-id="'+esc(i._id)+'" aria-label="Borrar">'+I.x+'</button></div></li>').join("")+'</ul>':empty("Sin notas todavía."))+'<form class="add" data-form="note" data-k="'+k+'"><input id="note-'+k+'" name="t" required class="grow" placeholder="Lo que se te ocurra" autocomplete="off">'+(dict?'<button type="button" class="ghost" data-act="mic" data-for="note-'+k+'">Dictar</button>':"")+'<button type="submit">Guardar</button></form></article>'}
@@ -764,7 +826,7 @@ function vProyecto(k){const a=A[k],e=est(k),p=pstats(k);
  +'<div class="grid">'+roadCard(k,"c7","La ruta")+'<div class="stack c5">'+soloCard(k,"")+thinkCard(k,"")+'</div>'
  +(k==="contenido"?'<article class="card c12"><header><h3>Los seis vídeos</h3><small>Toca uno para ver su gancho y lo que falta</small></header>'+ladder(true)+'</article>':"")
  +tasksCard(k,"c7")+'<article class="card c5 fillc"><header><h3>Tiempo dedicado</h3><small>'+esc((a.cats||[]).join(", "))+' · últimas 8 semanas</small></header>'+weeksChart(a.cats,KC(k))+'</article>'
- +notesCard(k,"Notas e ideas","c12")+'</div>'}
+ +ccCard(k,"c12")+notesCard(k,"Notas e ideas","c12")+'</div>'}
 const COLS=[["pendiente","Por hacer"],["curso","En curso"],["hecho","Entregado"]];
 function jobCard(j,st){const n=j.entrega?until(j.entrega):null,late=n!==null&&n<0&&st!=="hecho";
  return '<div class="job'+(late?" late":"")+'"><div class="job-h"><b>'+esc(j.titulo)+'</b>'+eds("items",j._id)+'</div><div class="meta">'+(st==="hecho"?'<span class="due">Entregado '+esc(fmtD(j.entregado||j.entrega))+'</span>':j.entrega?'<span class="due'+(late?" late":"")+'">Entrega '+esc(fmtD(j.entrega))+' · '+esc(untilTxt(n))+'</span>':'<span class="due">Sin fecha</span>')+(+j.h_est?'<span>'+nf(j.h_est)+' h est.</span>':"")+(+j.h_real?'<span>'+nf(j.h_real)+' h reales</span>':"")+'</div>'
@@ -863,13 +925,13 @@ const AREAS=["mag","lovemoon","contenido","leadec","deporte","musica","pareja","
 const TIPO={tarea:"Tarea",plan:"Plan",fecha:"Fecha importante",trabajo:"Trabajo",rutina:"Rutina",proyecto:"Canción o proyecto",serie:"Serie, anime o juego",pelicula:"Película",meta:"Meta"};
 const ESTF={siguiente:"Paso de la ruta",de_ti:"Solo puedes hacerlo tú",pensar:"Para pensar"};
 const TAREA_AREAS={mag:"tarea",lovemoon:"tarea",contenido:"tarea",leadec:"trabajo",pareja:"plan"};
-const CAPT=[["nota","Nota"],["tarea","Tarea"],["paso","Siguiente paso"],["tiempo","Tiempo"]];
+const CAPT=[["nota","Nota"],["tarea","Tarea"],["paso","Siguiente paso"],["tiempo","Tiempo"],["claude","Para Claude"]];
 const fld=(lab,name,val,o={})=>'<label'+(o.wide?' class="wide"':"")+'>'+esc(lab)+'<input id="ed-'+name+'" name="'+name+'" type="'+(o.type||"text")+'" value="'+esc(val??"")+'"'+(o.req?" required":"")+(o.min!=null?' min="'+o.min+'"':"")+(o.max!=null?' max="'+o.max+'"':"")+(o.step?' step="'+o.step+'"':"")+(o.im?' inputmode="'+o.im+'"':"")+(o.ph?' placeholder="'+esc(o.ph)+'"':"")+' autocomplete="off" data-sync></label>';
 const sel=(lab,name,opts,val,o={})=>'<label'+(o.wide?' class="wide"':"")+'>'+esc(lab)+'<select id="ed-'+name+'" name="'+name+'" data-sync>'+opts.map(([v,l])=>'<option value="'+esc(v)+'"'+(String(v)===String(val??"")?" selected":"")+'>'+esc(l)+'</option>').join("")+'</select></label>';
 function edTarget(){const e=S.ed;if(!e)return null;
  if(e.coll==="est"){const [k,f,i]=String(e.id).split(":"),v=(est(k)[f]||[])[+i];return v===undefined?null:{k,f,i:+i,t:v}}
  const src={items:S.items,ideas:S.ideas,recetas:S.recetas,tiempo:S.tiempo}[e.coll];return src?src.find(x=>x._id===e.id)||null:null}
-function sheetWrap(label,title,body,narrow){return '<div class="scrim" data-act="sheet-close"></div><section class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(label)+'"><div class="inner'+(narrow?" narrow":"")+'"><div class="sh-top"><span class="h2s">'+esc(title)+'</span><button class="icon" id="sh-close" data-act="sheet-close" aria-label="Cerrar">'+I.x+'</button></div>'+body+'</div></section>'}
+function sheetWrap(label,title,body,narrow){return '<div class="scrim" data-act="sheet-close"></div><section class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(label)+'"><div class="grab" aria-hidden="true"></div><div class="inner'+(narrow?" narrow":"")+'"><div class="sh-top"><span class="h2s">'+esc(title)+'</span><button class="icon" id="sh-close" data-act="sheet-close" aria-label="Cerrar">'+I.x+'</button></div>'+body+'</div></section>'}
 function editSheet(){const E=S.ed,it=edTarget();
  if(!E||!it)return sheetWrap("Editar","Editar",'<p>Esto ya no existe: puede que se borrara desde otro sitio.</p><div class="row-btns"><button type="button" class="ghost" data-act="sheet-close">Cerrar</button></div>',true);
  let title="Editar",body="";
@@ -888,18 +950,21 @@ function editSheet(){const E=S.ed,it=edTarget();
   else if(tp==="pelicula")body+=fld("Año","anio",it.anio,{type:"number",min:1890,max:2100,im:"numeric"})+(it.estado==="hecho"?fld("Vista el","visto_el",it.visto_el,{type:"date"}):"")+fld("Dónde verla o quién te la recomendó","nota",it.nota,{wide:true});
   else if(tp==="meta")body+=fld("Objetivo en €","objetivo",+it.objetivo||"",{type:"number",min:0,step:10,im:"decimal",ph:"Sin objetivo de dinero"})+fld("Ahorrado en €","ahorrado",+it.ahorrado||0,{type:"number",min:0,step:10,im:"decimal"})+fld("Avance (%) si no es de dinero","progreso",+it.progreso||0,{type:"number",min:0,max:100,step:5,im:"numeric"})+fld("Para cuándo","fecha",it.fecha,{type:"date"})}
  return sheetWrap("Editar: "+title,title,'<form class="form-grid" data-form="edit">'+body+'<div class="wide row-btns ed-btns"><button type="submit">Guardar cambios</button><button type="button" class="ghost" data-act="sheet-close">Cancelar</button><button type="button" class="ghost danger" data-act="edit-del">Borrar</button></div></form>',true)}
-const capAreas=()=>S.capT==="tarea"?Object.keys(TAREA_AREAS):AREAS;
+const capAreas=()=>S.capT==="tarea"?Object.keys(TAREA_AREAS):S.capT==="claude"?AREAS.filter(ccOk):AREAS;
 const capArea=()=>{const L=capAreas();return L.includes(S.capA)?S.capA:L[0]};
-function capPh(){const T=S.capT,ar=capArea();return T==="nota"?"Lo que se te ocurra":T==="tarea"?(ar==="leadec"?"Trabajo con un nombre genérico":ar==="pareja"?"Un plan juntos":"La siguiente tarea concreta"):T==="paso"?"El siguiente paso de "+A[ar].n:"Qué hiciste o planeas"}
+function capPh(){const T=S.capT,ar=capArea();return T==="claude"?"Qué quieres que haga Claude en "+A[ar].n:T==="nota"?"Lo que se te ocurra":T==="tarea"?(ar==="leadec"?"Trabajo con un nombre genérico":ar==="pareja"?"Un plan juntos":"La siguiente tarea concreta"):T==="paso"?"El siguiente paso de "+A[ar].n:"Qué hiciste o planeas"}
 function capHTML(){const T=S.capT,ar=capArea(),n=new Date(),nowR=hhmm(Math.floor((n.getHours()+n.getMinutes()/60)*4)/4);
  return '<div class="seg cap-seg" role="group" aria-label="Qué apuntas">'+CAPT.map(([v,l])=>'<button type="button" data-act="cap-t" data-v="'+v+'" aria-pressed="'+(T===v)+'">'+l+'</button>').join("")+'</div>'
  +'<form class="form-grid" data-form="cap"><label class="wide">'+(T==="tiempo"?"Qué hiciste o planeas":"Texto")+'<textarea id="cap-t" name="t" required placeholder="'+esc(capPh())+'">'+esc(ls.get("st-cap")||"")+'</textarea></label>'
  +(T!=="tiempo"?'<label>Sección<select id="cap-a" name="a" data-sync>'+capAreas().map(a=>'<option value="'+a+'"'+(a===ar?" selected":"")+'>'+esc(A[a].n)+(T==="tarea"&&TAREA_AREAS[a]!=="tarea"?" ("+TIPO[TAREA_AREAS[a]].toLowerCase()+")":"")+'</option>').join("")+'</select></label>':"")
  +(T==="tarea"?'<label>'+(ar==="leadec"?"Entrega":"Fecha")+'<input id="cap-f" name="f" type="date"></label>':"")
  +(T==="tiempo"?'<label>Categoría<select id="cap-c" name="c">'+CATS.filter(([c])=>c!=="Leadec").map(([c])=>'<option>'+esc(c)+'</option>').join("")+'</select></label><label>Día<input id="cap-d" name="d" type="date" value="'+today()+'"></label><label>Empieza<input id="cap-i" name="i" type="time" value="'+nowR+'"></label><label>Minutos<input id="cap-m" name="m" type="number" min="5" step="5" value="45" inputmode="numeric"></label><label>Tipo<select id="cap-p" name="p"><option>Hecho</option><option>Plan</option></select></label>':"")
- +(T==="tarea"&&ar==="leadec"?'<p class="note wide">Leadec: solo un título genérico, sin clientes ni datos de la empresa.</p>':T==="paso"?'<p class="note wide">Se añade al final de la ruta de '+esc(A[ar].n)+'.</p>':"")
+ +(T==="tarea"&&ar==="leadec"?'<p class="note wide">Leadec: solo un título genérico, sin clientes ni datos de la empresa.</p>':T==="claude"?ccCapNote(ar):T==="paso"?'<p class="note wide">Se añade al final de la ruta de '+esc(A[ar].n)+'.</p>':"")
  +'<div class="wide row-btns">'+(dict?'<button type="button" class="ghost" data-act="mic" data-for="cap-t">Dictar</button>':"")+'<button type="submit">Guardar</button></div></form>'}
 function overHTML(){if(!S.sheet)return "";if(S.sheet==="cap")return sheetWrap("Apuntar algo","Apuntar algo",capHTML(),true);if(S.sheet==="edit")return editSheet();
+ if(S.sheet==="cc-new"){const k=(S.ccNew||{}).k;return sheetWrap("Encargo a Claude","Encargo a Claude"+(A[k]?" · "+A[k].n:""),ccNewHTML(),true)}
+ if(S.sheet==="cc-chat")return sheetWrap("Conversación con Claude","Conversación con Claude",ccChatHTML(),true);
+ if(S.sheet==="cc-all")return sheetWrap("Claude Code","Claude Code",ccAllHTML(),true);
  const k=S.sheet,P=PROMPTS;let body="";
  if(k==="_metodo"){const p=P.metodo;body='<h2 class="h2s">'+esc(p.titulo)+'</h2><p>'+esc(p.es)+'</p><ol class="steps">'+p.pasos.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol>'}
  else{const s=P.slots[k]||{},a=A[k];if(!a)return "";body='<div class="sh-head">'+art(k,"sh-art")+'<div><h2 class="h2s">Imagen de «'+esc(a.n)+'»</h2><p style="margin-top:6px">'+esc(s.es||"")+'</p>'+(s.nota?'<p class="note" style="margin-top:6px">'+esc(s.nota)+'</p>':"")+'<ul class="specs"><li>Imagen vertical 3:4, 1536×2048 o más, en PNG, JPG o WebP.</li><li>El panel la muestra entera, sin recortar, en un recuadro alto.</li><li>Cada prompt está completo: cópialo y pégalo tal cual.</li><li>Animación: MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB. Al subirla, el panel saca su primer fotograma como portada.</li></ul></div></div>'+refs(s.refs)+promptBox("pr-img",s.img||"","Copiar prompt de imagen")+promptBox("pr-anim",s.anim||"","Copiar prompt de animación")+'<div class="row-btns">'+(assets?'<button data-act="upload" data-k="'+k+'">Subir imagen o vídeo</button>':'<p class="note">Para subir imágenes, abre el panel con permiso de edición.</p>')+(S.imgs[k]?'<button class="ghost" data-act="img-del" data-k="'+k+'">Quitar la actual</button>':"")+'</div>'}
@@ -939,7 +1004,7 @@ const markDirty=e=>{const el=e.target;if(el&&FIELD.test(el.tagName))el.dataset.d
 document.addEventListener("input",markDirty,true);document.addEventListener("change",markDirty,true);
 let shownView=null,queued=false;
 function render(){if(queued)return;queued=true;requestAnimationFrame(paint)}
-function paint(){queued=false;const v=view(),m=$("view"),html=ROUTES[v](),changed=shownView!==v;
+function paint(){queued=false;const v=view(),m=$("view"),html=ROUTES[v]()+ccExtra(v),changed=shownView!==v;m.classList.toggle("secv",v!=="inicio");
  if(changed)m.innerHTML=html;else patch(m,html);shownView=v;
  const ov=$("over"),oh=overHTML();if(!oh)ov.innerHTML="";else if(ov.firstChild)patch(ov,oh);else ov.innerHTML=oh;
  paintHeader();
@@ -955,7 +1020,7 @@ function paintHeader(){const d=new Date(),dia=DIA[d.getDay()];$("today").innerHT
  let h="";
  if(S.pop==="poder"){const p=powerParts();h='<p><b>Tu nivel de poder</b> sube con lo que haces esta semana.</p><ul><li>Horas de tus objetivos semanales: <b>'+p.g+' %</b> cumplido (pesa un '+(p.hasM?"60":"90")+' %).</li><li>Avance medio de tus metas: <b>'+(p.hasM?p.m+" %":"aún sin metas")+'</b>'+(p.hasM?" (pesa un 30 %)":"")+'.</li><li>Tareas hechas: <b>+'+p.h+'</b>, una por tarea, hasta 10.</li></ul>'}
  else if(S.pop==="hoy")h='<div class="pop-h"><b>Para hoy</b><small>'+(n?"Lo que vence hoy o ya venció, y lo de mañana":"Nada pendiente")+'</small></div>'+(n?'<ul class="list">'+D.map(x=>dueRow(x,true)).join("")+'</ul>':'<p class="note" style="margin-top:8px">Nada vence hoy ni mañana. Aquí salen las tareas y los planes con fecha, las entregas de Leadec, las fechas importantes y las metas con fecha.</p>');
- else h='<div class="menu"><button data-act="cap-open">'+I.plus+'<span>Apuntar algo</span><kbd>N</kbd></button>'+(dl?'<button data-act="export">'+I.down+'<span>Descargar copia de seguridad</span></button>':"")+'<button data-act="anim"'+(reduce?" disabled":"")+'>'+(animOn()?I.pause:I.play)+'<span>'+(reduce?"Animaciones apagadas por tu sistema":animOn()?"Pausar las animaciones":"Activar las animaciones")+'</span></button><button data-act="custom">'+I.grid+'<span>Personalizar el inicio</span></button></div><p class="note" style="margin-top:10px">Atajos: <b>N</b> apunta algo, <b>Esc</b> cierra o vuelve al inicio, <b>Ctrl+Z</b> deshace lo último y <b>← →</b> cambian de proyecto en el inicio.</p>';
+ else h='<div class="menu"><button data-act="cap-open">'+I.plus+'<span>Apuntar algo</span><kbd>N</kbd></button>'+(dl?'<button data-act="export">'+I.down+'<span>Descargar copia de seguridad</span></button>':"")+'<button data-act="anim"'+(reduce?" disabled":"")+'>'+(animOn()?I.pause:I.play)+'<span>'+(reduce?"Animaciones apagadas por tu sistema":animOn()?"Pausar las animaciones":"Activar las animaciones")+'</span></button><button data-act="cc-all">'+I.spark+'<span>Claude Code: encargos y sesiones</span></button><button data-act="custom">'+I.grid+'<span>Personalizar el inicio</span></button></div><p class="note" style="margin-top:10px">Atajos: <b>N</b> apunta algo, <b>Esc</b> cierra o vuelve al inicio, <b>Ctrl+Z</b> deshace lo último y <b>← →</b> cambian de proyecto en el inicio o de sección dentro de una. En el móvil, desliza: las tarjetas, las secciones, las tareas (derecha, hecha; izquierda, borrar) y las hojas hacia abajo para cerrarlas.</p>';
  patch(pop,h)}
 let toastT=0,lastUndo=null;
 function toast(msg,o={}){const t=$("toast");t.textContent="";const sp=document.createElement("span");sp.textContent=msg;t.appendChild(sp);
@@ -1030,6 +1095,7 @@ document.addEventListener("click",async e=>{
  if(S.pop&&!e.target.closest("#pop")&&!e.target.closest("[data-act=pop]")){S.pop=null;paintHeader()}
  const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,k=t.dataset.k,i=+t.dataset.i,id=t.dataset.id;
  if(LOCKA.has(a)){const key=a+"|"+(id||"")+"|"+(k||"")+"|"+(t.dataset.i||"");if(LOCK.has(key))return;LOCK.add(key);setTimeout(()=>LOCK.delete(key),1400)}
+ if(a.startsWith("cc-")){ccClick(a,t);return}
  switch(a){
  case "nav":return;
  case "popnav":S.pop=null;paintHeader();return;
@@ -1149,6 +1215,193 @@ function showTip(el,x,y){tip.textContent=el.dataset.tip;tip.hidden=false;const w
 document.addEventListener("pointermove",e=>{const el=e.target.closest&&e.target.closest("[data-tip]");if(el)showTip(el,e.clientX,e.clientY);else tip.hidden=true});
 document.addEventListener("focusin",e=>{const el=e.target.closest&&e.target.closest("[data-tip]");if(el){const r=el.getBoundingClientRect();showTip(el,r.left+r.width/2,r.top)}else tip.hidden=true});
 addEventListener("scroll",()=>{tip.hidden=true},{passive:true});
+
+/* ---------- gestos: deslizar en todo el panel ---------- */
+const SEQ=()=>[...PROJ,...order()];
+function sib(d){const L=SEQ(),i=L.indexOf(view());if(i<0)return "inicio";return L[i+d]||"inicio"}
+const secName=x=>x==="inicio"?"Inicio":A[x].n;
+const SWROW=".list > .row, .road > .node:not(.past), .tickets > li, .bubbles > .bubble, .cc-list > .cc-row";
+const SW_R=".tick,[data-act=step-done],[data-act=solo-done],[data-act=think-step]";
+const SW_L="[data-act=del],[data-act=idea-del],[data-act=step-del],[data-act=think-del],[data-act=rec-del],[data-act=blk-del],[data-act=cc-del]";
+function swBtns(row){return {r:row.querySelector(SW_R),l:row.querySelector(SW_L)}}
+function swLabel(b,side){if(!b)return "";const a=b.dataset.act;if(side==="l")return a==="step-del"||a==="think-del"||a==="cc-del"?"Quitar":"Borrar";if(a==="think-step")return "A la ruta";return b.getAttribute("aria-pressed")==="true"?"Pendiente":"Hecho"}
+function hScroller(el){for(let n=el;n&&n!==document.body;n=n.parentElement){if(n.id==="track")return n;const cs=getComputedStyle(n);if((cs.overflowX==="auto"||cs.overflowX==="scroll")&&n.scrollWidth>n.clientWidth+2)return n}return null}
+const G={on:false,supp:0};
+const peek=document.createElement("div");peek.id="peek";peek.className="peek";peek.hidden=true;peek.setAttribute("aria-hidden","true");document.body.appendChild(peek);
+const buzz=()=>{try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}};
+document.addEventListener("pointerdown",e=>{if(G.on||(e.pointerType==="mouse"&&e.button!==0))return;const t=e.target;if(!t.closest||t.closest("input,textarea,select,[contenteditable]"))return;
+ let mode=null,el=null;
+ if(S.sheet&&t.closest(".grab,.sh-top")&&!t.closest("button")){mode="sheet";el=document.querySelector(".sheet")}
+ else if(t.closest(".sheet")||t.closest("#pop"))return;
+ else if(e.pointerType==="mouse"){const tr=t.closest("#track");if(tr){mode="track";el=tr;e.preventDefault()}}
+ else{const row=t.closest(SWROW);if(row){const b=swBtns(row);if(b.r||b.l){mode="row";el=row}}
+  if(!mode&&view()!=="inicio"&&!t.closest(".fab")&&!hScroller(t)){mode="sec";el=$("view")}}
+ if(!mode||!el)return;
+ Object.assign(G,{on:true,mode,el,id:e.pointerId,x0:e.clientX,y0:e.clientY,t0:performance.now(),axis:null,dx:0,dy:0,moved:false,sl:mode==="track"?el.scrollLeft:0,armed:false,b:mode==="row"?swBtns(el):null})},{passive:false});
+document.addEventListener("pointermove",e=>{if(!G.on||e.pointerId!==G.id)return;const dx=e.clientX-G.x0,dy=e.clientY-G.y0;G.dx=dx;G.dy=dy;
+ if(!G.axis){if(Math.abs(dx)<9&&Math.abs(dy)<9)return;G.axis=Math.abs(dx)>Math.abs(dy)*1.15?"x":"y";
+  const want=G.mode==="sheet"?"y":"x";if(G.axis!==want||(G.mode==="sheet"&&dy<0)){gReset();return}
+  G.moved=true;try{G.el.setPointerCapture(e.pointerId)}catch(x){}gStart()}
+ gMove()});
+document.addEventListener("pointerup",e=>{if(G.on&&e.pointerId===G.id)gEnd(true)});
+document.addEventListener("pointercancel",e=>{if(G.on&&e.pointerId===G.id)gEnd(false)});
+document.addEventListener("click",e=>{if(G.supp&&performance.now()-G.supp<450){G.supp=0;e.stopPropagation();e.preventDefault()}},true);
+document.addEventListener("dragstart",e=>{if(e.target.closest&&e.target.closest("#track"))e.preventDefault()});
+function gStart(){const el=G.el;
+ if(G.mode==="track"){el.classList.add("dragging");el.style.scrollSnapType="none"}
+ else if(G.mode==="row"){el.classList.add("swiping");el.style.transition="none"}
+ else if(G.mode==="sec"){el.style.transition="none";peek.hidden=false}
+ else if(G.mode==="sheet"){el.style.transition="none"}}
+function gMove(){if(!G.moved)return;const el=G.el,dx=G.dx;
+ if(G.mode==="track"){el.scrollLeft=G.sl-dx;return}
+ if(G.mode==="row"){const side=dx>0?"r":"l",b=G.b[side],d=b?dx:dx*.18,th=Math.min(110,el.offsetWidth*.32),armed=!!b&&Math.abs(dx)>th;
+  el.style.transform="translateX("+d.toFixed(1)+"px)";el.dataset.sw=side;el.dataset.swl=swLabel(b,side);if(armed!==G.armed){G.armed=armed;el.classList.toggle("armed",armed);if(armed)buzz()}return}
+ if(G.mode==="sec"){const to=sib(dx<0?1:-1),armed=Math.abs(dx)>90;el.style.transform="translateX("+(dx*.35).toFixed(1)+"px)";el.style.opacity=String(1-Math.min(.35,Math.abs(dx)/900));
+  peek.className="peek "+(dx<0?"r":"l")+(armed?" armed":"");peek.textContent=dx<0?secName(to)+" ›":"‹ "+secName(to);if(armed!==G.armed){G.armed=armed;if(armed)buzz()}return}
+ if(G.mode==="sheet"){const d=Math.max(0,G.dy);el.style.transform="translateY("+d.toFixed(1)+"px)";const sc=document.querySelector(".scrim");if(sc)sc.style.opacity=String(Math.max(.2,1-d/400))}}
+function gReset(){Object.assign(G,{on:false,mode:null,el:null,axis:null,moved:false,armed:false})}
+function gEnd(commit){const el=G.el,mode=G.mode,dt=Math.max(1,performance.now()-G.t0),vx=G.dx/dt,vy=G.dy/dt,dx=G.dx,moved=G.moved;gReset();if(!el)return;
+ if(moved)G.supp=performance.now();
+ if(mode==="track"){el.classList.remove("dragging");el.style.scrollSnapType="";if(!moved)return;let i=nearest(el);if(Math.abs(vx)>.35&&i===S.sel)i=S.sel+(dx<0?1:-1);centerCard(i);return}
+ if(mode==="row"){el.classList.remove("swiping","armed");const side=dx>0?"r":"l",b=moved&&commit?swBtns(el)[side]:null,th=Math.min(110,el.offsetWidth*.32),go=b&&(Math.abs(dx)>th||(Math.abs(vx)>.6&&Math.abs(dx)>40));
+  el.style.transition="transform .2s ease,opacity .2s ease";
+  if(go){el.style.transform="translateX("+(side==="r"?"":"-")+"110%)";el.style.opacity="0";setTimeout(()=>{G.supp=0;if(b.isConnected)b.click();setTimeout(()=>{if(el.isConnected){el.style.transform="";el.style.opacity="";delete el.dataset.sw}},420)},170)}
+  else{el.style.transform="";setTimeout(()=>{delete el.dataset.sw},220)}return}
+ if(mode==="sec"){peek.hidden=true;el.style.transition="transform .22s ease,opacity .22s ease";el.style.transform="";el.style.opacity="";setTimeout(()=>{el.style.transition=""},240);
+  if(moved&&commit&&(Math.abs(dx)>90||(Math.abs(vx)>.5&&Math.abs(dx)>50)))location.hash=sib(dx<0?1:-1);return}
+ if(mode==="sheet"){const sc=document.querySelector(".scrim");el.style.transition="transform .22s ease";if(moved&&commit&&(G.dy>110||vy>.6)){el.style.transform="translateY(100%)";setTimeout(closeSheet,180)}else{el.style.transform="";if(sc)sc.style.opacity=""}}}
+let wAcc=0,wT=0,wBlock=0;
+addEventListener("wheel",e=>{if(view()==="inicio"||S.sheet||Math.abs(e.deltaX)<Math.abs(e.deltaY)*1.5)return;const n=performance.now();if(n<wBlock)return;if(e.target.closest&&(e.target.closest("#pop")||hScroller(e.target)))return;if(n-wT>350)wAcc=0;wT=n;wAcc+=e.deltaX;
+ if(Math.abs(wAcc)>170){const to=sib(wAcc>0?1:-1);wAcc=0;wBlock=n+900;location.hash=to}},{passive:true});
+addEventListener("keydown",e=>{const key=String(e.key||"");if(e.altKey||e.ctrlKey||e.metaKey||S.sheet||S.pop||view()==="inicio")return;if(e.target.closest&&e.target.closest("input,select,textarea,[contenteditable],#wkscroll"))return;
+ if(key==="ArrowRight"||key==="ArrowLeft"){e.preventDefault();location.hash=sib(key==="ArrowRight"?1:-1)}});
+
+/* ---------- Claude Code: encargos por repositorio ---------- */
+const CC="Claude Code Remote",PANEL_URL="https://claude.ai/artifact/DwdWnBRwBDwiZFUbAzyEh3";
+const CC_REPO={mag:"AntiSysteMa/mag-industries",lovemoon:"AntiSysteMa/Love-moon",contenido:"AntiSysteMa/AntiAdminRed",deporte:"AntiSysteMa/AntiAdminRed",musica:"AntiSysteMa/AntiAdminRed",pareja:"AntiSysteMa/AntiAdminRed",metas:"AntiSysteMa/AntiAdminRed",tiempo:"AntiSysteMa/AntiAdminRed"};
+const CC_REPOS0=["AntiSysteMa/AntiAdminRed","AntiSysteMa/mag-industries","AntiSysteMa/Mag-DocumentsAPP","AntiSysteMa/Love-moon"];
+const ccOk=k=>!!k&&k!=="leadec"&&!!CC_REPO[k];
+const CCS={tools:null,bad:new Set(),sess:{},envs:null,repos:null,chat:{},perm:"prompt",down:"",sending:false,list:null};
+let mcp=null,perm=null;
+S.enc=[];S.ccCfg={};S.ccNew=null;S.ccChat=null;
+const ccRepo=k=>(S.ccCfg.repos&&S.ccCfg.repos[k])||CC_REPO[k]||"AntiSysteMa/AntiAdminRed";
+const ccHas=t=>!!CCS.tools&&CCS.tools.has(t)&&!CCS.bad.has(t);
+function ccMode(){if(!mcp||CCS.down||CCS.perm==="denied"||CCS.perm==="unavailable"||!CCS.tools)return "cola";if(ccHas("create_session"))return "directo";if(ccHas("send_message")&&S.ccCfg.central)return "central";return "cola"}
+function ccModeTxt(){const m=ccMode();return m==="directo"?(CCS.perm==="granted"?"conectado":"listo para conectar"):m==="central"?"a través de tu sesión central":"en cola"}
+function ccModeLong(){const m=ccMode();
+ if(m==="directo")return "Se abre una sesión de Claude Code en la nube con el repositorio elegido y este mensaje. La sigues aquí o en claude.ai/code."+(CCS.perm!=="granted"?" La primera vez, claude.ai te pedirá permiso para que el panel use Claude Code.":"");
+ if(m==="central")return "Desde aquí no se pueden abrir sesiones nuevas: el encargo va a tu sesión central de Claude, que lo lanza.";
+ return !mcp?"Esta vista no puede hablar con Claude Code (pasa en algunas apps). El encargo queda en la cola del panel: ábrelo luego en claude.ai y pulsa «Enviar ahora», o dile a Claude «revisa los encargos del panel».":CCS.down?"Claude Code no está disponible ahora mismo ("+esc(CCS.down)+"). El encargo queda en la cola del panel.":"El encargo queda en la cola del panel hasta que se pueda enviar."}
+async function ccCall(tool,input){if(!mcp)throw {code:"not_granted"};try{const r=await mcp.callTool(CC,tool,input,{cache:false});if(CCS.perm!=="granted"){CCS.perm="granted"}return r&&r.payload!==undefined?r.payload:r}
+ catch(x){const c=x&&x.code;if(c==="blocked_by_policy"||c==="not_in_manifest")CCS.bad.add(tool);if(["needs_reauth","server_not_connected","selection_required","held_export","not_granted","capability_disabled","capability_removed"].includes(c))CCS.down=c;throw x}}
+function ccErr(x,write){const c=x&&x.code;
+ return c==="needs_reauth"?"Vuelve a conectar «Claude Code Remote» en claude.ai: Ajustes, Conectores.":c==="server_not_connected"||c==="selection_required"?"El conector de Claude Code no está conectado en esta vista. Revísalo en claude.ai: Ajustes, Conectores.":c==="not_in_manifest"?"No diste permiso al panel para usar Claude Code. Puedes darlo con «Conectar».":c==="blocked_by_policy"?"Esa función de Claude Code no está disponible desde el panel: el encargo queda en la cola.":c==="approval_required"?"Hace falta tu aprobación: vuelve a pulsar y acepta.":c==="held_export"?(String(x.message||"")||"Esta vista no puede usar conectores."):c==="tool_error"?"Claude Code respondió con un error: "+String(x.message||"").slice(0,160):["not_granted","capability_disabled","capability_removed"].includes(c)?"Esta vista no puede usar conectores. Abre el panel en claude.ai.":c==="response_too_large"?"La respuesta era demasiado grande para el panel.":write?"Claude Code no respondió. Puede que se haya hecho igualmente: mira tus sesiones antes de repetir.":"Claude Code no respondió. Prueba en un momento."}
+const sidOf=p=>{const m=JSON.stringify(p==null?"":p).match(/session_[A-Za-z0-9]{6,}/);return m?m[0]:""};
+const bucketOf=s=>{s=String(s||"").toLowerCase();return /working|running/.test(s)?"working":/blocked|requires_action|waiting/.test(s)?"blocked":/review/.test(s)?"review":/fail|error/.test(s)?"failed":/complet|archiv/.test(s)?"done":/idle/.test(s)?"review":""};
+const BK={working:["Trabajando","bk-w"],blocked:["Te espera","bk-b"],review:["Para revisar","bk-r"],done:["Terminado","bk-d"],failed:["Falló","bk-f"]};
+async function ccStatus(sid,force){if(!sid||!ccHas("get_session"))return;const c=CCS.sess[sid];if(c&&c.loading)return;if(!force&&c&&performance.now()-c.at<45000)return;CCS.sess[sid]={...(c||{}),loading:true,at:performance.now()};
+ try{const p=await ccCall("get_session",{session_id:sid}),o=(p&&p.ccr)||p||{},pt=o.post_turn_summary||{};CCS.sess[sid]={at:performance.now(),title:String(o.title||""),bucket:bucketOf(o.status_bucket||o.session_status),needs:String(pt.needs_action||""),recent:String(pt.recent_action||"")}}
+ catch(x){CCS.sess[sid]={...(c||{}),loading:false,at:performance.now(),err:ccErr(x)}}render()}
+function ccAuto(v){if(CCS.perm!=="granted"||ccMode()==="cola"||document.hidden)return;const L=S.enc.filter(e=>e.sesion&&e.estado!=="hecho"&&(v==="all"||e.area===v)).slice(0,6);for(const e of L){const s=CCS.sess[e.sesion];if(!s||!["done","failed"].includes(s.bucket))ccStatus(e.sesion)}}
+const ccList=k=>S.enc.filter(e=>!k||e.area===k).sort((a,b)=>String(b.creado||"").localeCompare(String(a.creado||"")));
+function ccRow(e){const s=(e.sesion&&CCS.sess[e.sesion])||{},bk=e.estado==="hecho"?"done":s.bucket||"",lab=BK[bk]||(e.sesion?["Enviado","bk-w"]:e.estado==="en central"?["En tu sesión central","bk-w"]:e.estado==="error"?["No se envió","bk-f"]:["En cola","bk-q"]);
+ const sub=e.resumen||s.needs||s.recent||e.error||s.err||"",short=String(e.repo||"").split("/")[1]||e.repo;
+ return '<li class="cc-row" style="--c:'+KC(e.area)+'"><div class="cc-main"><span class="bk '+lab[1]+'">'+esc(lab[0])+'</span><b>'+esc(e.texto)+'</b>'+(sub?'<small class="cc-sub">'+esc(sub)+'</small>':"")+'<small class="cc-meta">'+esc(A[e.area]?A[e.area].n:"")+' · '+esc(short)+' · '+esc(fmtIso(e.creado))+(e.rama?' · rama '+esc(e.rama):"")+'</small></div><div class="cc-acts">'
+ +(e.sesion?'<button class="mini" data-act="cc-chat" data-id="'+esc(e._id)+'">Conversación</button><a class="mini lk" href="https://claude.ai/code/'+encodeURIComponent(e.sesion)+'" target="_blank" rel="noopener">Abrir en Claude</a>':'<button class="mini" data-act="cc-send" data-id="'+esc(e._id)+'">Enviar ahora</button><button class="mini" data-act="cc-copy" data-id="'+esc(e._id)+'">Copiar</button>')
+ +'<button class="del" data-act="cc-del" data-id="'+esc(e._id)+'" aria-label="Quitar de la lista" data-tip="Quitar de la lista">'+I.x+'</button></div></li>'}
+const ccConnect=()=>mcp&&ccMode()!=="cola"&&CCS.perm!=="granted"?'<button class="ghost" data-act="cc-connect">Conectar</button>':"";
+function ccCard(k,cls){if(!ccOk(k))return "";const L=ccList(k).slice(0,5),repo=ccRepo(k);
+ return '<article class="card cc '+(cls||"c12")+'" id="cc-'+k+'"><header><h3>Con Claude Code</h3><small>'+esc(repo)+' · '+esc(ccModeTxt())+'</small></header>'
+ +(L.length?'<ul class="cc-list">'+L.map(ccRow).join("")+'</ul>':'<p class="note">Encarga a Claude una tarea de '+esc(A[k].n)+': abre una sesión de Claude Code en <b>'+esc(repo)+'</b> con el contexto de esta sección. Cuando termine, deja aquí lo que hizo. También puedes deslizar una tarea o tocar su chispa.</p>')
+ +'<div class="row-btns"><button data-act="cc-new" data-k="'+k+'">'+I.spark+'<span>Nuevo encargo</span></button>'+ccConnect()+(L.length>4?'<button class="ghost" data-act="cc-all">Ver todos</button>':"")+'</div></article>'}
+const ccExtra=v=>v!=="inicio"&&!PROJ.includes(v)&&ccOk(v)?'<div class="grid cc-wrap">'+ccCard(v,"c12")+'</div>':"";
+const ccBtn=(k,coll,id)=>ccOk(k)?'<button class="edb ccb" data-act="cc-new" data-k="'+k+'" data-coll="'+coll+'" data-id="'+esc(id)+'" aria-label="Encargar a Claude" data-tip="Encargar a Claude">'+I.spark+'</button>':"";
+const ccStepBtn=(k,i)=>ccOk(k)?'<button class="mini" data-act="cc-new" data-k="'+k+'" data-step="'+i+'">Con Claude</button>':"";
+function ccCapNote(ar){return '<p class="note wide">Abre una sesión de Claude Code en '+esc(ccRepo(ar))+' con este texto. Para elegir repositorio o seguir una sesión abierta, usa «Nuevo encargo» dentro de la sección.</p>'}
+function ccPrompt({k,texto,x,repo,u,id,origen}){const e=est(k),sig=(e.siguiente||[])[0],ti=(e.de_ti||[]).slice(0,3);
+ const ctx=(e.resumen?"\n- Cómo va: "+e.resumen:"")+(sig?"\n- Siguiente paso apuntado: "+sig:"")+(ti.length?"\n- Lo que solo puede hacer Alex: "+ti.map(t=>String(t).replace(/[.;\s]+$/,"")).join("; "):"");
+ return ["Encargo desde la Sala del Tiempo, el panel de Alex.","Sección: "+A[k].n+". Repositorio: "+repo+".","","Qué hay que hacer:",texto,x?"\nDetalles de Alex:\n"+x:"",ctx?"\nContexto del panel:"+ctx:"",
+  "\nCómo trabajar: sigue el CLAUDE.md del repositorio. Trabaja en una rama nueva y súbela; no abras pull request ni publiques nada sin que Alex lo pida. Si te falta un dato, pregúntalo en esta conversación en vez de inventarlo.",
+  u?"\nAl terminar, deja el resultado en el panel ("+PANEL_URL+") con ArtifactData: actualiza el documento encargos/"+id+" con estado \"hecho\", resumen (dos o tres frases en español) y rama. Si no puedes escribir en el panel, dilo en esta conversación y deja el resumen aquí."+(origen&&origen.coll==="items"?" Si la tarea items/"+origen.id+" quedó terminada del todo, ponle estado \"hecho\".":""):""].filter(s=>s!=="").join("\n")}
+function ccNewHTML(){const N=S.ccNew||{},k=N.k,repo=N.repo||ccRepo(k),repos=[...new Set([repo,ccRepo(k),...(S.ccCfg.repos?Object.values(S.ccCfg.repos):[]),...(CCS.repos||CC_REPOS0)])];
+ const open=S.enc.filter(e=>e.sesion&&e.repo===repo&&e.estado!=="hecho"&&!["done","failed"].includes((CCS.sess[e.sesion]||{}).bucket)),m=ccMode();
+ return '<p class="note cc-mode m-'+m+'">'+ccModeLong()+'</p><form class="form-grid" data-form="cc-new"><label class="wide">Qué tiene que hacer Claude<textarea id="cc-t" name="t" required>'+esc(N.texto||"")+'</textarea></label>'
+ +'<label>Repositorio<select id="cc-r" name="r">'+repos.map(r=>'<option'+(r===repo?" selected":"")+'>'+esc(r)+'</option>').join("")+'</select></label>'
+ +'<label>Dónde<select id="cc-s" name="s" data-sync><option value="">Sesión nueva</option>'+(m==="directo"?open.map(e=>'<option value="'+esc(e.sesion)+'">Seguir en: '+esc(cut(e.texto))+'</option>').join(""):"")+'</select></label>'
+ +'<label class="wide">Detalles o contexto (opcional)<textarea id="cc-x" name="x" placeholder="Archivos, enlaces, cómo lo quieres…"></textarea></label>'
+ +(dict?'<div class="wide"><button type="button" class="ghost" data-act="mic" data-for="cc-x">Dictar</button></div>':"")
+ +'<label class="chk wide"><input type="checkbox" id="cc-u" name="u" checked> Que deje el resultado en este panel al terminar</label>'
+ +'<details class="wide"><summary>Ver el mensaje que recibirá Claude</summary><pre class="cc-pre">'+esc(ccPrompt({k,texto:N.texto||"(lo que escribas arriba)",x:"",repo,u:true,id:"(se crea al enviar)",origen:N.origen}))+'</pre></details>'
+ +'<div class="row-btns wide"><button type="submit" value="send">'+I.spark+'<span>'+(m==="cola"?"Guardar en la cola":"Enviar a Claude")+'</span></button>'+(m!=="cola"?'<button type="submit" class="ghost" value="queue">Solo guardar</button>':"")+'</div></form>'}
+function ccMsgs(sid){const c=CCS.chat[sid];if(!c)return '<p class="note">Cargando la conversación…</p>';if(c.err&&!c.msgs)return '<p class="note">'+esc(c.err)+'</p>';const L=(c.msgs||[]).slice(-40);
+ return (L.length?'<div class="cc-msgs" id="cc-msgs">'+L.map(m=>'<div class="msg '+m.who+'"><span class="who">'+(m.who==="user"?"Tú o el panel":m.who==="res"?"Fin del turno":"Claude")+'</span><p>'+esc(m.t.length>2400?m.t.slice(0,2400)+"…":m.t)+'</p></div>').join("")+'</div>':'<p class="note">Aún no hay mensajes de texto en esta sesión.</p>')+(c.err?'<p class="note">'+esc(c.err)+'</p>':"")}
+function ccChatHTML(){const e=S.enc.find(x=>x._id===S.ccChat);if(!e)return '<p class="note">Este encargo ya no está.</p>';const s=CCS.sess[e.sesion]||{},lab=BK[s.bucket]||["Enviado","bk-w"];
+ return '<div class="cc-head"><span class="bk '+lab[1]+'">'+esc(lab[0])+'</span><b>'+esc(e.texto)+'</b><small>'+esc(e.repo)+'</small>'+(s.needs?'<p class="note"><b>Te pregunta:</b> '+esc(s.needs)+'</p>':"")+'</div>'+ccMsgs(e.sesion)
+ +(ccHas("send_message")?'<form class="form-grid" data-form="cc-reply"><label class="wide">Responder a Claude<textarea id="cc-m" name="m" required placeholder="Contesta, corrige o dale el siguiente paso"></textarea></label>'+(dict?'<div><button type="button" class="ghost" data-act="mic" data-for="cc-m">Dictar</button></div>':"")+'<div class="row-btns wide"><button type="submit">Enviar</button><button type="button" class="ghost" data-act="cc-refresh">Actualizar</button><a class="mini lk" href="https://claude.ai/code/'+encodeURIComponent(e.sesion)+'" target="_blank" rel="noopener">Abrir en Claude</a></div></form>':'<p class="note">Para responder, abre la sesión en <a href="https://claude.ai/code/'+encodeURIComponent(e.sesion)+'" target="_blank" rel="noopener">claude.ai/code</a>.</p>')}
+function ccAllHTML(){const L=ccList(null),tl=CCS.tools?[...CCS.tools]:[],need=["create_session","send_message","get_session","list_events","list_environments","list_sessions"];
+ const diag='<ul class="cc-diag">'+need.map(t=>'<li class="'+(ccHas(t)?"ok":CCS.bad.has(t)?"no":"q")+'">'+esc(t)+' · '+(ccHas(t)?(CCS.perm==="granted"?"disponible":"declarada, falta permiso"):CCS.bad.has(t)?"no disponible desde el panel":tl.length?"no aparece":"sin conexión")+'</li>').join("")+'</ul>';
+ const sl=CCS.list;
+ return '<p class="note cc-mode m-'+ccMode()+'">'+ccModeLong()+'</p><div class="row-btns">'+ccConnect()+(ccHas("list_sessions")?'<button class="ghost" data-act="cc-sessions">Ver mis sesiones recientes</button>':"")+'</div>'
+ +(sl?(sl.err?'<p class="note">'+esc(sl.err)+'</p>':'<ul class="cc-list">'+sl.items.map(x=>'<li class="cc-row"><div class="cc-main"><span class="bk '+(BK[x.bucket]||["","bk-q"])[1]+'">'+esc((BK[x.bucket]||["Sesión"])[0])+'</span><b>'+esc(x.title||x.id)+'</b>'+(x.sum?'<small class="cc-sub">'+esc(x.sum)+'</small>':"")+'</div><div class="cc-acts"><a class="mini lk" href="https://claude.ai/code/'+encodeURIComponent(x.id)+'" target="_blank" rel="noopener">Abrir</a></div></li>').join("")+'</ul>'):"")
+ +'<h3 class="h3s">Encargos del panel</h3>'+(L.length?'<ul class="cc-list">'+L.map(ccRow).join("")+'</ul>':'<p class="note">Aún no hay encargos. Crea uno desde una sección, con la chispa de una tarea o con «+ Apuntar» y «Para Claude».</p>')
+ +'<details><summary>Estado de la conexión</summary>'+diag+'<p class="note">Leadec no se conecta: sus datos no salen a servicios en la nube sin permiso por escrito de la empresa.</p></details>'}
+function evText(ev){const kind=["assistant","user","result"].find(k=>ev&&ev[k]);if(!kind)return null;let o=ev[kind];if(o&&o.internal_anthropic_catchall)o=o.internal_anthropic_catchall;if(!o)return null;
+ if(kind==="result"){const t=typeof o.result==="string"?o.result:"";return t.trim()?{who:"res",t:t.trim()}:null}
+ const m=o.message||o,c=m&&m.content;if(typeof c==="string")return c.trim()?{who:kind,t:c.trim()}:null;if(!Array.isArray(c))return null;
+ const t=c.filter(b=>b&&b.type==="text"&&typeof b.text==="string").map(b=>b.text).join("\n").trim();return t?{who:kind,t}:null}
+async function ccLoadChat(sid,lim=100){if(!sid||!ccHas("list_events"))return;const c=CCS.chat[sid]||{};if(c.loading)return;CCS.chat[sid]={...c,loading:true};
+ try{const p=await ccCall("list_events",{session_id:sid,kinds:["user","assistant","result"],limit:lim}),o=(p&&p.ccr)||p||{},D=Array.isArray(o.data)?o.data:[];CCS.chat[sid]={msgs:D.map(evText).filter(Boolean),at:performance.now()}}
+ catch(x){if(x&&x.code==="response_too_large"&&lim>25){CCS.chat[sid]={...c,loading:false};return ccLoadChat(sid,lim>50?40:25)}CCS.chat[sid]={...c,loading:false,err:ccErr(x)}}
+ render();requestAnimationFrame(()=>{const b=$("cc-msgs");if(b)b.scrollTop=b.scrollHeight})}
+async function ccEnv(repo){const c=S.ccCfg||{};if(c.envs&&c.envs[repo])return c.envs[repo];if(c.env_default)return c.env_default;
+ if(!CCS.envs&&ccHas("list_environments")){try{const p=await ccCall("list_environments",{limit:50}),o=(p&&p.ccr)||p||{};CCS.envs=o.environments||[]}catch(x){CCS.envs=[]}}
+ const L=(CCS.envs||[]).filter(e=>e.kind==="anthropic_cloud"),sh=String(repo.split("/")[1]||"").toLowerCase(),m=L.find(e=>String(e.name).toLowerCase()===sh)||L.find(e=>/^default$/i.test(String(e.name)))||L[0];return m?m.environment_id:""}
+async function ccCreate({k,texto,x,repo,u,origen,sid,queue}){if(!db){toast("Sin conexión con los datos: no se ha guardado.");return false}if(CCS.sending)return false;CCS.sending=true;
+ try{const ref=db.collection("encargos").doc(),id=ref.id,prompt=ccPrompt({k,texto,x,repo,u,id,origen}),doc={area:k,texto,detalles:x||"",repo,prompt,origen:origen||null,estado:"pendiente",sesion:"",via:"cola",creado:nowIso()};
+  await ref.set(doc);const enc={...doc,_id:id};
+  if(queue||ccMode()==="cola"){toast(queue?"Guardado en la cola de encargos.":"Guardado en la cola: se enviará cuando el panel pueda hablar con Claude Code.");return true}
+  await ccSend(enc,sid);return true}
+ catch(x){toast("No se pudo guardar el encargo.");return false}finally{CCS.sending=false}}
+async function ccSend(enc,toSid){const m=ccMode();if(m==="cola"){toast("Desde esta vista no se puede enviar. El encargo sigue en la cola.");return}
+ try{if(m==="directo"){let sid=toSid||"";
+   if(sid)await ccCall("send_message",{session_id:sid,message:enc.prompt});
+   else{const env=await ccEnv(enc.repo),inp={prompt:enc.prompt,title:("Panel · "+(A[enc.area]?A[enc.area].n:"")+" · "+enc.texto).slice(0,90),source_url:"https://github.com/"+enc.repo};if(env)inp.environment_id=env;const p=await ccCall("create_session",inp);sid=sidOf(p);if(!sid)throw {code:"tool_error",message:"no llegó el identificador de la sesión"}}
+   await db.doc("encargos/"+enc._id).update({sesion:sid,estado:"enviado",via:toSid?"seguir":"directo",enviado:nowIso(),error:""});toast(toSid?"Enviado a la sesión abierta.":"Claude Code ya está trabajando en "+enc.repo.split("/")[1]+".");ccStatus(sid,true)}
+  else{await ccCall("send_message",{session_id:S.ccCfg.central,message:"Encargo nuevo en el panel: encargos/"+enc._id+". Ábrelo con ArtifactData y lánzalo como sesión nueva en "+enc.repo+". Cuando tenga sesión, guarda su id en el campo sesion.\n\n"+enc.prompt});
+   await db.doc("encargos/"+enc._id).update({estado:"en central",via:"central",enviado:nowIso(),error:""});toast("Enviado a tu sesión central de Claude.")}}
+ catch(x){const msg=ccErr(x,true);db.doc("encargos/"+enc._id).update({estado:"error",error:msg}).catch(()=>{});toast(msg)}}
+async function ccDel(id){const e=S.enc.find(x=>x._id===id);if(!e||!db)return;const copy={...e};delete copy._id;const ok=await W(()=>db.doc("encargos/"+id).delete());if(ok)undo("Quitado de la lista. La sesión de Claude sigue existiendo.",()=>db.doc("encargos/"+id).set(copy))}
+async function ccCopy(b,txt){try{await navigator.clipboard.writeText(txt);toast("Encargo copiado: pégalo en Claude Code.")}catch(e){toast("No se pudo copiar. Ábrelo y cópialo desde «Ver el mensaje».")}}
+async function ccClick(a,t){const id=t.dataset.id,k=t.dataset.k;
+ if(a==="cc-new"){const kk=ccOk(k)?k:(ccOk(view())?view():"contenido");let texto="",origen=null;
+  if(id&&t.dataset.coll==="items"){const it=S.items.find(x=>x._id===id);if(it){texto=it.titulo+(it.nota?"\n"+it.nota:"");origen={coll:"items",id}}}
+  else if(t.dataset.step!=null){texto=(est(kk).siguiente||[])[+t.dataset.step]||""}
+  S.ccNew={k:kk,texto,origen};S.sheet="cc-new";S.pop=null;lastOpener=t;S.focus=texto?"cc-x":"cc-t";render();return}
+ if(a==="cc-all"){S.sheet="cc-all";S.pop=null;lastOpener=t;paintHeader();render();ccAuto("all");return}
+ if(a==="cc-chat"){const e=S.enc.find(x=>x._id===id);if(!e)return;S.ccChat=id;S.sheet="cc-chat";lastOpener=t;render();ccLoadChat(e.sesion);ccStatus(e.sesion,true);return}
+ if(a==="cc-refresh"){const e=S.enc.find(x=>x._id===S.ccChat);if(e){ccLoadChat(e.sesion);ccStatus(e.sesion,true)}return}
+ if(a==="cc-send"){const e=S.enc.find(x=>x._id===id);if(e&&!CCS.sending){CCS.sending=true;try{await ccSend(e)}finally{CCS.sending=false}}return}
+ if(a==="cc-copy"){const e=S.enc.find(x=>x._id===id);if(e)ccCopy(t,e.prompt||e.texto);return}
+ if(a==="cc-del"){ccDel(id);return}
+ if(a==="cc-connect"){if(perm){const r=await perm.request(["mcp:"+CC]).catch(()=>({}));CCS.perm=r["mcp:"+CC]||CCS.perm}else{try{await ccCall("list_sessions",{limit:1,mine:true});CCS.perm="granted"}catch(x){toast(ccErr(x))}}
+  await ccProbe();if(CCS.perm==="granted"){toast("Claude Code conectado.");ccAuto("all")}else if(CCS.perm==="denied")toast("Sin permiso: los encargos irán a la cola.");return}
+ if(a==="cc-sessions"){try{const p=await ccCall("list_sessions",{mine:true,limit:12}),o=(p&&p.ccr)||p||{};CCS.list={items:(o.data||[]).map(x=>({id:String(x.id||""),title:String(x.title||""),bucket:bucketOf(x.status_bucket||x.session_status),sum:String((x.post_turn_summary||{}).needs_action||(x.post_turn_summary||{}).recent_action||"")})).filter(x=>x.id)}}catch(x){CCS.list={err:ccErr(x)}}render();return}}
+document.addEventListener("submit",async e=>{const f=e.target.closest&&e.target.closest("form[data-form]");if(!f)return;const F=f.dataset.form;
+ if(F!=="cc-new"&&F!=="cc-reply"&&!(F==="cap"&&S.capT==="claude"))return;e.preventDefault();e.stopImmediatePropagation();
+ const v=n=>{const el=f.elements.namedItem(n);return el?String(el.value).trim():""};
+ if(F==="cc-new"){const N=S.ccNew||{},txt=v("t");if(!txt)return;const ok=await ccCreate({k:N.k,texto:txt,x:v("x"),repo:v("r")||ccRepo(N.k),u:!!(f.elements.namedItem("u")||{}).checked,origen:N.origen,sid:v("s"),queue:e.submitter&&e.submitter.value==="queue"});if(ok){S.ccNew=null;closeSheet()}return}
+ if(F==="cap"){const txt=v("t");let ar=v("a");if(!ccOk(ar))ar=capArea();if(!txt||!ccOk(ar))return;const ok=await ccCreate({k:ar,texto:txt,x:"",repo:ccRepo(ar),u:true,origen:null});if(ok){ls.set("st-cap","");closeSheet()}return}
+ if(F==="cc-reply"){const en=S.enc.find(x=>x._id===S.ccChat),m=v("m");if(!en||!m||CCS.sending)return;CCS.sending=true;
+  try{await ccCall("send_message",{session_id:en.sesion,message:m});f.reset();const c=CCS.chat[en.sesion]||{msgs:[]};CCS.chat[en.sesion]={...c,msgs:[...(c.msgs||[]),{who:"user",t:m}]};toast("Enviado a Claude.");render();setTimeout(()=>{ccLoadChat(en.sesion);ccStatus(en.sesion,true)},5000)}
+  catch(x){toast(ccErr(x,true))}finally{CCS.sending=false}}},true);
+setInterval(()=>{if(document.hidden)return;if(S.sheet==="cc-chat"){const e=S.enc.find(x=>x._id===S.ccChat);if(e&&CCS.perm==="granted"){const s=CCS.sess[e.sesion]||{};if(s.bucket==="working"||!s.bucket){ccLoadChat(e.sesion);ccStatus(e.sesion,true)}}}else ccAuto(view()==="inicio"?"all":view())},20000);
+async function ccProbe(){if(!mcp)return;try{const r=await mcp.listTools(CC),s=(r.servers||[]).find(x=>x.server===CC);CCS.tools=new Set(s?(s.tools||[]).map(t=>t.name):[]);if(s&&s.authStatus==="needs_reauth")CCS.down="needs_reauth"}catch(x){CCS.tools=new Set();CCS.down=(x&&x.code)||"error"}
+ if(perm){try{CCS.perm=await perm.state("mcp:"+CC)}catch(x){CCS.perm="prompt"}}render()}
+(async()=>{try{mcp=await window.claude.use("mcp")}catch(e){mcp=null}if(!mcp){render();return}try{perm=await window.claude.use("permissions")}catch(e){perm=null}await ccProbe();ccAuto(view()==="inicio"?"all":view())})();
+(async()=>{let d=null;try{d=await window.claude.use("db")}catch(e){d=null}if(!d)return;
+ d.collection("encargos").onSnapshot(s=>{S.enc=s.docs.map(x=>({...x.data(),_id:x.id}));render()},()=>{});
+ d.doc("config/claude").onSnapshot(s=>{S.ccCfg=s.exists?{...s.data()}:{};render()},()=>{})})();
+document.addEventListener("change",e=>{const el=e.target;if(el&&el.id==="cc-r"&&S.ccNew){S.ccNew.repo=el.value;render()}});
 
 /* ---------- datos ---------- */
 paint();

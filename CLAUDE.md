@@ -68,6 +68,14 @@ choca con aquella, gana la de `mag-industries`.
   - Preferencias guardadas en el navegador: `st-cap` (borrador), `st-anim` (pausa) y
     `st-sel` (proyecto elegido).
   - Para regenerar una animación: `panel/animaciones/LEEME.md`.
+  **Versión 18 (14-dic-2026), estudio en `panel/estudio-claude-code.md`:**
+  - Todo se desliza: el carrusel con dedo o ratón, las secciones a izquierda y derecha (también
+    trackpad y ← →), las filas a la derecha para «hecho» y a la izquierda para borrar, y las hojas
+    hacia abajo para cerrarlas. Los botones siguen.
+  - Encargos a Claude Code: cada sección (menos Leadec, nunca) abre sesiones en su repositorio
+    y se sigue la conversación desde el panel. Si la página no puede usar el conector, el
+    encargo queda en la cola (`encargos/*`, estado `pendiente`): al ver uno así, lánzalo con
+    create_session y guarda su id en `sesion`. Repos y entornos en `config/claude`.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
   Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras
@@ -89,7 +97,7 @@ choca con aquella, gana la de `mag-industries`.
   `inspiracion/*` (lo que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
   minutos, cat, act, momento, tipo Hecho/Plan), `ideas/*` (texto, area o frente, estado,
-  origen, creado) y `config/general` (jornada, `dormir` —si falta, el panel supone las
+  origen, creado) `encargos/*` (area, texto, detalles, repo, prompt, origen, estado pendiente/enviado/en central/error/hecho, sesion, via, resumen, rama), `config/claude` (repos por sección, envs, env_default, central) y `config/general` (jornada, `dormir` —si falta, el panel supone las
   23:00—, sueno_obj, objetivos semanales; `kcal_obj` solo si Alex lo pone). Cuando Alex
   dicte tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
   (sus bases siguen existiendo pero no se actualizan).
@@ -131,6 +139,7 @@ choca con aquella, gana la de `mag-industries`.
 | Ideas, tareas, tiempo y vídeos | Panel «Sala del Tiempo» (artifact) |
 | Prompts de imagen y animación del panel | `panel/prompts-imagenes.md` |
 | Análisis de calidad del panel (v17) | `panel/analisis-calidad.md` |
+| Estudio de gestos y encargos a Claude Code (v18) | `panel/estudio-claude-code.md` |
 | Código de las animaciones del panel | `panel/animaciones/` (guía en `LEEME.md`) |
 | Estado de cada proyecto (copia) | `ESTADO-PROYECTOS.md` |
 | Vídeos, figuras y plantilla 3D de MAG | repo `mag-industries`: `video/`, `figuras/`, `sim/` |
