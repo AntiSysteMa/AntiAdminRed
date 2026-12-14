@@ -183,3 +183,8 @@ en el panel con ArtifactData.
   {ultima, resumen, proxima}, que el panel muestra. Nunca Leadec, nunca PR ni publicar. Envía
   un aviso al móvil cuando hay algo que contar. Se pausa o borra en claude.ai/code → Rutinas.
   Gasta uso del plan en cada pasada (poco si no hay nada que hacer).
+- **Límite comprobado en la primera pasada:** las sesiones de tareas programadas no tienen
+  `create_session` ni `get_session`. Por eso el director trabaja en «modo propio»: hace él mismo
+  el encargo pendiente más antiguo (uno por pasada) con `add_repo`, en una rama y sin PR, y lo
+  cierra en el panel. Las sesiones que abre el panel directamente siguen siendo en paralelo, y
+  cada una escribe su propio resultado.
