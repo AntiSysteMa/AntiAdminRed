@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-14T18:15:14Z",
+ "hoy": 0,
+ "enc": 0,
+ "filas": [
+  {
+   "t": "Decidir si fusionar la rama de espacios",
+   "s": "MAG",
+   "w": "Ahora"
+  },
+  {
+   "t": "Terminar privacidad y acceso con Google",
+   "s": "Love Moon",
+   "w": "Ahora"
+  },
+  {
+   "t": "Contestar los huecos de los guiones",
+   "s": "Contenido",
+   "w": "Ahora"
+  },
+  {
+   "t": "Ejecutar el SQL de presupuestos",
+   "s": "MAG",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Pegar los secretos en Streamlit",
+   "s": "MAG",
+   "w": "Solo tú"
+  },
+  {
+   "t": "SEO en Search Console y Bing",
+   "s": "MAG",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Nombrar al responsable de los datos",
+   "s": "Love Moon",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Crear el cliente OAuth de Google",
+   "s": "Love Moon",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Proteger contra contraseñas filtradas",
+   "s": "Love Moon",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Elegir rama del electrodo o guion nuevo",
+   "s": "Contenido",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Revisar la rama del analizador",
+   "s": "Contenido",
+   "w": "Solo tú"
+  },
+  {
+   "t": "Revisar el contrato: exclusividad",
+   "s": "Leadec",
+   "w": "Solo tú"
+  }
+ ]
+}

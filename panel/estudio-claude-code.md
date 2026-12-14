@@ -157,4 +157,4 @@ Primera prueba real pendiente: abrir el panel, «Conectar», y mandar un encargo
   (Apuntar, Para hoy, Encargos, Abrir) y el atajo global **Alt+Shift+N** para apuntar desde
   cualquier programa. Sin esos permisos la app funciona igual que en el navegador. Los avisos
   de encargos solo saltan con la app abierta (el panel comprueba los encargos cada 20 s).
-- **Widget de Android:** ver `panel/widget-android/` cuando esté hecho.
+- **Widget de Android:** https://claude.ai/artifact/GEjbXevJakriTf3CVQdwqZ (código en `panel/widget-android/`). Muestra lo vencido y lo de hoy, los encargos abiertos, el siguiente paso de MAG, Love Moon y Contenido y lo que solo puede hacer Alex. Lo rellena cada día a las 6:52 (hora de Madrid) la tarea programada «Widget: Sala del Tiempo», que solo lee el panel.

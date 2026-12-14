@@ -1,0 +1,98 @@
+{
+ "small": {
+  "code": "EDZ",
+  "sees": "Big 'Todo al día', '12 en marcha' and four coloured blocks of different widths",
+  "worst": "blocks carry no words, a stranger cannot tell which project each colour is",
+  "fault": "none"
+ },
+ "wide": {
+  "code": "PFS",
+  "sees": "Label, hero 'Todo al día' on two lines, '12 cosas en marcha', colour strip, two tinted rows MAG and Love Moon",
+  "worst": "hero breaks 'Todo al / día' over two lines",
+  "fault": "none"
+ },
+ "tall": {
+  "code": "NHK",
+  "sees": "Label, hero, meta, two tall tinted rows with titles and 'Sección · Ahora'",
+  "worst": "rows have large empty space below the text",
+  "fault": "none"
+ },
+ "large": {
+  "code": "AXB",
+  "sees": "Label, hero, meta, colour strip, three rows MAG, Love Moon, Contenido",
+  "worst": "only three of twelve items before scrolling",
+  "fault": "none"
+ },
+ "small-later": {
+  "code": "JCK",
+  "sees": "'Todo al día', 'Hace 2 d' and the four colour blocks",
+  "worst": "the count disappears when the age is shown",
+  "fault": "none"
+ },
+ "wide-later": {
+  "code": "MAY",
+  "sees": "Same as wide with 'Hace 2 d · 12 cosas en marcha' in the meta",
+  "worst": "meta wraps to two lines",
+  "fault": "none"
+ },
+ "tall-later": {
+  "code": "JTZ",
+  "sees": "Same as tall, meta 'Hace 2 d · 12 cosas en marcha' wraps to two lines",
+  "worst": "rows uneven in height",
+  "fault": "none"
+ },
+ "large-later": {
+  "code": "AHN",
+  "sees": "Same as large with age in the meta line, three rows",
+  "worst": "age is in small grey text, easy to miss",
+  "fault": "none"
+ },
+ "small-least": {
+  "code": "VTF",
+  "sees": "Short hero 'Al día', '12 en marcha', four colour blocks",
+  "worst": "blocks are abstract without labels",
+  "fault": "none"
+ },
+ "wide-least": {
+  "code": "DCD",
+  "sees": "Hero on two lines, meta, small dots strip, one MAG row",
+  "worst": "only one item visible",
+  "fault": "none"
+ },
+ "wide-flat": {
+  "code": "WWC",
+  "sees": "Only 'Todo al día' and '12 cosas en marcha' centred left",
+  "worst": "large empty right half",
+  "fault": "none"
+ },
+ "tall-least": {
+  "code": "EFU",
+  "sees": "'Al día', meta, one MAG row with title only",
+  "worst": "row title wraps to four lines",
+  "fault": "none"
+ },
+ "large-least": {
+  "code": "SZL",
+  "sees": "Label 'Sala del Tiempo', hero 'Todo al día', meta '12 cosas en marcha', a four-colour strip and one MAG row",
+  "worst": "only one item visible",
+  "fault": "none"
+ },
+ "large-high": {
+  "code": "BHT",
+  "sees": "Label, hero, meta, strip, five rows incl. Ejecutar el SQL and Pegar los secretos",
+  "worst": "rows differ slightly in height",
+  "fault": "none"
+ },
+ "small-dark": {
+  "code": "ZQU",
+  "sees": "Dark ground, light hero and meta, four light colour blocks",
+  "worst": "blocks unlabeled",
+  "fault": "none"
+ },
+ "large-dark": {
+  "code": "ASA",
+  "sees": "Dark ground, light label, hero, strip, three dark tinted rows readable",
+  "worst": "Contenido row tint is murky olive",
+  "fault": "none"
+ }
+}

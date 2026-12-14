@@ -1,0 +1,4 @@
+{"harness": "2.0", "platform": "android", "name": "Sala del Tiempo", "prompt": "Un widget de Android de mi panel Sala del Tiempo: lo que vence hoy, lo vencido y lo de mañana, los encargos a Claude Code abiertos, el siguiente paso de cada proyecto y lo que solo puedo hacer yo, con los colores del panel. Actualizado una vez al día por la mañana, hora de Madrid.",
+ "look": {"level": 3, "style": "Hoja del día", "move": "colors", "idea": "Qué me toca hoy en todos mis frentes", "hero": "Cuenta de lo que vence hoy, o Todo al día", "archetype": "color-coded list", "palette": "crema e índigo del panel, punto de color por sección, rojo para lo vencido", "type": "default; etiqueta 15, cifra 28 (20 en small), filas 15 sobre 13"},
+ "hosts": [], "connector": null, "feed": true,
+ "updates": [{"kind": "routine", "origin": "asked", "words": "una vez al día por la mañana, hora de Madrid", "cron": "CRON_TZ=Europe/Madrid 52 6 * * *", "reads": []}]}

@@ -76,6 +76,10 @@ choca con aquella, gana la de `mag-industries`.
     y se sigue la conversación desde el panel. Si la página no puede usar el conector, el
     encargo queda en la cola (`encargos/*`, estado `pendiente`): al ver uno así, lánzalo con
     create_session y guarda su id en `sesion`. Repos y entornos en `config/claude`.
+  - Móvil y escritorio (v18.1): panel fijado en la barra de claude.ai; se instala como app de
+    escritorio (bandeja, avisos, atajo Alt+Shift+N); widget de Android
+    https://claude.ai/artifact/GEjbXevJakriTf3CVQdwqZ (código en `panel/widget-android/`),
+    rellenado cada día a las 6:52 por la tarea programada «Widget: Sala del Tiempo».
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
   Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras

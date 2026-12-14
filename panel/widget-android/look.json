@@ -1,0 +1,10 @@
+{"level": 3, "use": "personal",
+ "core": "tareas que vencen hoy, vencidas y de mañana, con su sección; encargos a Claude Code abiertos con su estado (trabajando, te espera, para revisar); enlace al panel",
+ "asked": "los colores del panel: crema, índigo de la chaqueta, dorado y rojo de detalle",
+ "theme": null, "manner": null, "build": "digest",
+ "ideas": [
+  {"name": "Hoja del día", "body": "list: cabecera con la cifra de pendientes de hoy y las filas de tareas, luego encargos", "move": "colors", "holds": "un punto del color de su sección en cada fila; rojo en lo vencido", "own": true, "ground": "#F6EBDD #4B46A0 #E9DCC9 #B8322A #12111F", "rows": "punto de color, título en 2 líneas, fecha corta a la derecha", "fit": 5, "calm": false},
+  {"name": "Tres franjas", "body": "split: vencido, hoy y mañana como tres bandas con su cuenta", "move": "split", "holds": "cada banda la cuenta de su grupo", "own": true, "ground": "#F6EBDD #4B46A0 #E9DCC9 #B8322A #12111F", "rows": "título y sección", "fit": 3, "calm": false},
+  {"name": "Etiquetas de encargo", "body": "next: el encargo que te espera arriba, luego las tareas", "move": "tag", "holds": "la etiqueta dice el estado del encargo", "own": true, "ground": "#F6EBDD #4B46A0 #E9DCC9 #C99412 #12111F", "rows": "etiqueta de estado y título", "fit": 3, "calm": false},
+  {"name": "Solo texto", "body": "count: la cifra grande y la lista sobria", "move": "digits", "holds": "la cifra son las tareas de hoy", "own": true, "ground": "#F6EBDD #4B46A0 #E9DCC9 #1E1C2B #12111F", "rows": "título y fecha", "fit": 4, "calm": true}
+ ]}
