@@ -1,378 +1,310 @@
-# Imágenes y animaciones del panel «Sala del Tiempo»
+# Imágenes del panel «Sala del Tiempo»: tu sistema y los prompts
 
-Prompts para las nueve imágenes del panel: las tres tarjetas de proyectos del carrusel y los seis mosaicos de secciones. Cada prompt está completo: se copia y se pega entero, sin añadir nada delante ni detrás. Todas salen de tus dos referencias, el boceto **Aero CNC** y el **guerrero de tinta**, usadas solo como estilo. Los colores del panel salen de esas dos imágenes (crema, índigo de la chaqueta, dorado del pelo, rojo de la hebilla y el azul acuarela del motor). En MAG y en Deporte y cuidado ya están puestas tus dos imágenes tal cual; estos prompts sirven para las demás secciones o para cambiarlas.
+Este documento sale de las nueve imágenes que elegiste. Antes los prompts eran míos y no te gustaron; ahora cada uno describe **tu** imagen final, para poder sacar variantes o rehacerla, y los dos que faltan (**Mi tiempo** y **Contenido**) están escritos con tus reglas. Cada prompt está completo: se copia entero y se pega tal cual.
 
-Los prompts están en inglés porque los generadores responden mejor así; las explicaciones van en español. Funcionan solos; si quieres afinarlos, abajo hay variantes. Si alguna imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
+Si una imagen se publica fuera del panel (Instagram, la web), hay que decir que está hecha con IA.
 
-## Cómo hacer las imágenes
+## Estado
 
-Cada prompt está completo: se copia entero y se pega tal cual, sin añadir nada delante ni detrás. Todas siguen el sistema de tus dos imágenes: dibujo vertical sobre papel claro, tinta y acuarela, con el motivo entero y margen de papel alrededor.
-
-1. Abre el generador de imágenes y adjunta tus dos referencias (el boceto Aero CNC y el guerrero de tinta). Son solo de estilo; si no las adjuntas, el prompt funciona igual.
-2. Pulsa «Copiar prompt de imagen», pégalo entero y pide formato vertical 3:4. Saca tres o cuatro variantes y quédate con la que mejor respire sobre el papel crema.
-3. Para movimiento, lleva la imagen elegida al generador de vídeo y pega entero el «prompt de animación»: 5 segundos en bucle, vertical y sin sonido.
-4. Súbela con «Subir imagen o vídeo». El panel la muestra entera, sin recortarla, en un recuadro alto.
-5. En MAG y en Deporte y cuidado ya están tus dos imágenes tal cual. Sus prompts sirven solo si un día quieres cambiarlas.
-
-## Medidas
-
-- **Imagen:** vertical 3:4, 1536×2048 o más, en PNG, JPG o WebP, con fondo crema o blanco, como tus dos referencias.
-- **Encuadre:** el panel la muestra entera, sin recortar, en un recuadro alto. Por eso cada prompt pide el motivo completo con margen de papel alrededor.
-- **Vídeo:** vertical como la imagen, MP4 o WebM de 4 a 6 segundos en bucle, sin sonido, hasta 32 MB. Si no subes nada, el mosaico conserva su boceto animado.
-
-## La paleta del panel
-
-| Uso | Color |
+| Sección | Imagen |
 |---|---|
-| Fondo | crema `#F6EBDD` · tarjetas `#FFFBF5` · noche `#12111F` |
-| Texto | casi negro `#1E1C2B` |
-| Acento | índigo de la chaqueta `#4B46A0` → violeta `#6E5BBF` |
-| Detalle | dorado del pelo `#D8B56A` · rojo de la hebilla `#B8322A` |
+| Mi tiempo | Falta |
+| Contenido | Falta |
+| MAG Industries | Puesta (tu imagen) |
+| Deporte y cuidado | Puesta (tu imagen) |
+| Leadec | Puesta (tu imagen) |
+| Love Moon | Puesta (tu imagen) |
+| Música y entretenimiento | Puesta (tu imagen) |
+| Con mi novia | Puesta (tus fotos) |
+| Metas | Puesta (tu imagen) |
 
-Cada sección tiene su color:
+## Tu sistema de imágenes
 
-| Sección | Claro | Intenso |
+Sacado de las nueve imágenes que elegiste. Cada prompt de abajo ya lo sigue: se copia entero y se pega tal cual.
+
+1. Formato: vertical 3:4 sobre papel crema de acuarela. Nunca fondos de color plano: el papel siempre se ve.
+2. Técnica: tinta a mano más acuarela que se sale de la línea, con salpicaduras. Y anotaciones de plano (cotas, ejes, círculos de construcción, globos vacíos con línea guía) incluso en temas que no son técnicos, como Metas o Love Moon.
+3. El mundo del tema detrás del motivo: la planta de coches en Leadec, la montaña y el dragón en Metas, el avión en MAG. Un objeto suelto en el vacío se queda corto; la excepción es Love Moon, que es íntima y limpia.
+4. Personajes y cultura pop que te importan (anime de acción, rock). Si un personaje concreto tiene derechos, el prompt describe la escena y tú adjuntas tu imagen como referencia para conseguir el tuyo.
+5. Texto cuando identifica: el logo de Leadec con su subtítulo, nombres de grupos en Música. En las animaciones, todo texto queda quieto para que no se deforme.
+6. Densidad: imágenes ricas, con muchas capas que contar; cada una en el color de su sección (sepia y ocre, verde y naranja, naranja, magenta y violeta, rosa y melocotón).
+7. Lo personal va con tus fotos reales: Con mi novia es un álbum de vuestras fotos sobre papel acuarelado, no objetos simbólicos.
+8. Animación: movimiento pequeño y continuo de lo que ya está dibujado (agua, polvo, chispas, cables, pétalos), cámara quieta y bucle perfecto. Las caras de las fotos reales no se animan.
+
+## Qué cambió entre mis prompts y tus imágenes
+
+| Mis prompts pedían | Tú hiciste | Regla que queda |
 |---|---|---|
-| MAG Industries | azul cielo `#BCD6EE` | azul acuarela `#4A86C5` |
-| Deporte y cuidado | lavanda `#CFC8F0` | índigo `#5B4FB0` |
-| Leadec | arena `#EBC6A8` | cuero `#A9592C` |
-| Contenido | paja `#F3DFA2` | ocre `#C99412` |
-| Love Moon | rosa pálido `#F3C4DE` | magenta `#C2408F` |
-| Música y entretenimiento | melocotón `#F8D2AA` | ámbar `#E07A1A` |
-| Con mi novia | rosa viejo `#F2C0B8` | rojo hebilla `#B8322A` |
-| Metas | verde pálido `#CDE8BF` | verde savia `#4FA03A` |
-| Mi tiempo | lila `#DCD6F0` | violeta `#6E5BBF` |
+| Formato 16:9 con el motivo en una zona segura | Todo vertical 3:4 | Vertical 3:4 siempre |
+| Un objeto suelto sobre mucho papel vacío | El objeto dentro de su mundo (planta de coches, montaña, avión) | El tema en su contexto |
+| Personajes «originales» genéricos | Los personajes que te gustan | Adjuntar tu imagen cuando el personaje tiene derechos |
+| Nada de texto ni logos | Logo de Leadec, nombres de grupos | Texto cuando identifica |
+| Pareja solo con objetos | Álbum con vuestras fotos | Lo personal, con fotos reales |
+| Paleta común para todas | Un color fuerte por sección | Cada imagen en el color de su sección |
 
-## Las nueve imágenes: cada prompt completo, se copia entero
+Lo que sí sobrevivió de mis ideas: el despiece de Leadec, la luna con los dos zorros, las siete esferas con camino y bandera, la guitarra con cascos y bobina, y el corazón de vapor con el atardecer. **Las ideas de escena valían; la ejecución tenía que ser más rica y más tuya.**
 
-### 1. MAG Industries
+## Los prompts, sección por sección
 
-**Qué muestra:** Boceto técnico vertical de un motor a reacción en corte, con un blisk (disco de álabes de una pieza) en detalle y su trayectoria de cinco ejes. Todo diseño y programación: sin máquinas ni taller.
+### 1. Mi tiempo
 
-**Dónde va:** tarjeta del carrusel. Colores: de azul cielo `#BCD6EE` a azul acuarela `#4A86C5`.
+**Qué es:** Propuesta en tu sistema: un viajero del tiempo original junto a su cápsula, dibujada como despiece técnico, con tu jornada de 24 horas como anillo en el cielo, un reloj de arena detenido y tus tareas ordenándose en globos.
 
-**Adjunta, en este orden:**
+**Nota:** Mezcla tu viajero a todo color con tus reglas (papel crema, anotaciones de plano, el mundo detrás). Si quieres al personaje de tu referencia, adjunta esa imagen: el prompt no lo nombra.
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo y en tema
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+**Adjunta:**
 
-**Prompt de imagen:**
-
-```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
-
-Subject: a technical ink study of a turbofan jet engine in a three-quarter cutaway, filling the upper two thirds of the sheet, its fan blades and compressor stages drawn with precise, layered lines. In the lower third, a detail callout circle linked to the engine by a leader line opens into a close-up of a single blisk, a disc with integral curved blades, with a thin dashed toolpath in rust red spiralling over one blade. A small airliner silhouette in light pencil floats near the top. It reads as engineering design on paper: no machine tool, no workshop, no factory, no person.
-
-Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: watercolour sky blue and ultramarine splashes behind the engine, soft lavender in the shadows, warm golden amber touches on the blade edges and one small rust-red accent on the toolpath, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
-```
-
-**Prompt de animación** (adjunta la imagen elegida):
-
-```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
-
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
-
-Only these subtle, continuous movements: the dashed toolpath slowly draws itself along the blade and starts again, the fan blades turn a few degrees, one or two watercolour blooms spread a little and settle, tiny ink flecks shimmer.
-```
-
-### 2. Deporte y cuidado
-
-**Qué muestra:** Un luchador original en tinta de manga, de cuerpo entero y en plena acción, con salpicaduras de acuarela lavanda y añil. No eres tú ni ningún personaje conocido: solo el mismo estilo de tu referencia.
-
-**Dónde va:** mosaico de la pantalla de inicio. Colores: de lavanda `#CFC8F0` a índigo `#5B4FB0`.
-
-**Adjunta, en este orden:**
-
-1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo, color y energía
-2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
+1. Tu imagen del viajero del tiempo: manda en personaje y energía
+2. Tu imagen de Leadec: para el despiece y los globos
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: an original martial-arts athlete, shown full body from head to feet, standing in a strong ready stance with one fist raised close to the chest and the other arm drawn back, seen from a slightly low three-quarter angle. Original design, not based on any existing character: short tousled dark brown hair lifted by the wind, focused eyes, a cropped indigo training jacket with rolled sleeves over a dark tank top, a leather-brown belt with a small red buckle, dark training trousers, wrapped hands and light shoes. A faint construction circle and a balance line under the feet, as in a figure study.
-
-Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: jacket indigo and soft lavender, warm golden amber in the light, leather brown, one small accent of buckle red, and lavender and indigo watercolour splatter around the figure, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+A dramatic ink and watercolour anime illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture, in the style of a manga cover sketched over an engineering drawing. In the lower left foreground, an original young time traveller from the waist up, in a dynamic three-quarter pose: windswept short black hair, a long deep-violet coat, a leather strap with a small red buckle, one hand raised with the palm open as if he had just stopped time, the other gripping a brass pocket chronometer on a chain. On the right, his time-travel capsule drawn as an exploded technical study: a teardrop-shaped brass and teal pod with a hinged porthole hatch lifted open, standing on a single curved support arm, with dashed explosion axes, dimension arrows and empty balloon callouts pointing to its parts. Across the sky behind them, a huge 24-hour dial of thin ink circles and tick marks, its ring washed in coloured bands (brown for work, soft lavender for lunch, fresh green for free time, deep indigo for night) with a single red hand frozen mid-sweep. Floating in front of his chest, a neat column of small task cards with tick boxes, the top ones checked in green, linked by a dashed arrow that reorders them. The sand of a cracked hourglass hangs in the air like golden dust, brass gears spin out of the dial, and behind everything a canyon landscape fades into the paper under a sky that runs from sunrise on the left to a starry violet night on the right. Indigo, violet, golden amber and teal washes with ink splatter and speed lines. No readable text, no logos.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
-Only these subtle, continuous movements: the hair and the jacket hem flutter in a light wind, the speed lines pulse softly, the watercolour splatter drifts a little outward and settles back; the face and the hands stay still.
+Only these subtle, continuous movements: the dial turns a few degrees and back while the red hand stays frozen, the task cards slide into their new order and the next one pulses, the suspended sand drifts and sparkles, the gears turn, the hair and the jacket ripple, the pod's hatch swings by a few millimetres.
 ```
 
-### 3. Leadec
+### 2. Contenido
 
-**Qué muestra:** Vista explosionada vertical de un conjunto industrial genérico: carcasa, eje, rodamientos, engranaje y tapa. Nada de la empresa ni de tu puesto.
+**Qué es:** Propuesta en tu sistema: el cigüeñal en despiece técnico mientras un móvil en trípode lo graba, con los seis vídeos del stock como fotogramas en una tira de película.
 
-**Dónde va:** mosaico de la pantalla de inicio. Colores: de arena `#EBC6A8` a cuero `#A9592C`.
+**Nota:** Aún no tienes imagen aquí. Está escrita con tus reglas: papel crema, anotaciones de plano, el mundo del tema detrás y globos vacíos.
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Tu imagen Aero CNC: manda en estilo
+2. Tu imagen de Leadec: para el despiece y las anotaciones
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: an exploded-view ink drawing of a generic industrial assembly stacked along a dashed vertical explosion axis that runs from top to bottom of the sheet: a cover plate at the top, then a spur gear, two bearings on a shaft, and a rectangular housing at the bottom, each part floating apart from the next on a faint isometric grid. Empty balloon circles with leader lines point to the parts. No company logos, no real product, no people.
-
-Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: leather brown and warm sand watercolour washes pooling under the parts, golden amber touches on the gear teeth and a little indigo in the shadows, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+An ink and watercolour engineering illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture. In the centre, a crankshaft standing diagonally, drawn as a precise technical study with its main journals, crank pins, webs and counterweights, a dash-dot centre line and a dashed rotation arrow, with warm ochre and brass washes. In the lower right, a smartphone on a small tripod films it, a tiny red recording dot glowing, a soft ring light beside it. Curling from the top left across the sheet, a strip of film with six frames: the first frame holds a tiny sketch of an impeller washed in colour, the other five show only faint pencil outlines of the next pieces (an electrode, a crankshaft, a mould, a medical implant and a bladed disc). Around everything, technical-drawing annotations woven through the picture: dashed centre lines, dimension arrows, thin construction circles and empty balloon callouts with leader lines. Behind, lightly sketched, a creator's desk with a notebook and a coffee cup fading into the paper. Golden ochre and warm yellow watercolour stains with indigo in the shadows. No logos, no software screens, no readable text.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
-Only these subtle, continuous movements: the parts drift a few millimetres apart along the dashed axis and back together, the gear turns slowly, the brown wash breathes.
+Only these subtle, continuous movements: the crankshaft turns slowly a quarter turn and back, the red dot on the phone blinks, the film strip curls a little, the first frame glows warmly, the ochre stains breathe.
 ```
 
-### 4. Contenido
+### 3. MAG Industries
 
-**Qué muestra:** Un móvil en trípode grabando un cigüeñal dibujado como estudio técnico, y arriba seis fotogramas en arco: uno lleno (el vídeo hecho) y cinco por hacer.
+**Qué es:** Tu imagen: boceto técnico de un turbofán en corte con su avión, salpicaduras de acuarela azul y notas de especificación.
 
-**Dónde va:** tarjeta del carrusel. Colores: de paja `#F3DFA2` a ocre `#C99412`.
+**Nota:** Es tu referencia Aero CNC, puesta tal cual. Funcionó porque mezcla plano técnico con mancha de acuarela y deja ver el avión: el contexto del motor.
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Tu imagen Aero CNC (para variantes, adjúntala como referencia de estilo y tema)
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: at the top of the sheet, six small empty film frames run in a gentle arc, the first one washed in warm ochre and the other five only outlined. In the middle, a crankshaft drawn as a technical study, standing diagonally, with its main journals, crank pins, webs and counterweights clearly drawn, a dash-dot centre line and a dashed rotation arrow. At the bottom, a vertical smartphone on a small tripod films it, with one small red recording dot.
-
-Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: ochre and warm golden yellow washes, a little indigo in the shadows and one small accent of buckle red on the recording dot, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+A technical concept sketch on warm cream watercolour paper (#F6EBDD) with a soft deckled texture: a turbofan jet engine in a three-quarter cutaway fills the upper half, its fan blades and compressor stages drawn with precise layered navy ink lines, and below it, in the same drawing, a front view of a twin-engine airliner whose engine lines up with the cutaway. Around both, technical-drawing annotations woven through the picture: dashed centre lines, dimension arrows, thin construction circles and empty balloon callouts with leader lines, plus short columns of hand-lettered specification notes in small technical capitals. Expressive ultramarine and cerulean watercolour splashes and dry-brush streaks burst behind the engine and trail behind the aircraft like airflow, with a few warm amber touches on the blades. A small hand-lettered motto in technical capitals near the bottom. Lots of bare cream paper around the drawing. Design and engineering on paper only: no machine tools, no workshop, no software screens, no logos.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Every letter, logo and label stays perfectly still and sharp, never redrawn. Add no new objects.
 
-Only these subtle, continuous movements: the crankshaft turns slowly a quarter turn and back, the small red dot on the phone blinks, the ochre wash in the first frame shimmers.
+Only these subtle, continuous movements: the fan blades turn slowly, the blue watercolour streaks flow backwards like airflow and settle, tiny ink flecks drift, the construction circles shimmer faintly.
 ```
 
-### 5. Love Moon
+### 4. Deporte y cuidado
 
-**Qué muestra:** Una luna creciente en tinta y acuarela magenta y violeta, con dos zorros sentados en su curva.
+**Qué es:** Tu imagen: guerrero de anime a todo color, entintado como portada de manga, pelo dorado al viento, chaqueta índigo, salpicaduras.
 
-**Dónde va:** tarjeta del carrusel. Colores: de rosa pálido `#F3C4DE` a magenta `#C2408F`.
+**Nota:** Es tu referencia del guerrero, puesta tal cual. El personaje tiene derechos, así que el prompt describe un guerrero original del mismo estilo; para el tuyo, adjunta tu imagen.
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo
-2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
+1. Tu imagen del guerrero: manda en personaje, estilo y color
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: a large crescent moon standing tall in the sheet, drawn in ink and wet watercolour, with two small fox silhouettes in solid ink sitting side by side on its lower curve, facing each other. A faint pencil construction circle completes the moon's full outline, with centre lines through it. A few hand-drawn four-pointed stars float above and below.
-
-Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: magenta and violet washes bleeding into each other, soft lavender in the halo and a touch of golden amber on the stars, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+A full-colour anime warrior illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture, inked like a dramatic manga cover: an original young fighter, from the waist up, in a three-quarter pose with one fist pulled back and the other arm guarding, intense eyes under a wild mane of spiky dark hair with violet highlights blown upward. Original design: a sleeveless indigo training vest, wrapped forearms, a wooden staff slung across his back, a leather belt with a small red knot. Bold brush-pen outlines, cel shading in two or three tones, cross-hatching in the shadows, torn fabric edges, and indigo and lavender ink splatter bursting outward like energy, with flying debris. The figure fills most of the sheet, the splatter fading into bare cream paper at the edges. No text, no logos, no watermark.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
-Only these subtle, continuous movements: the stars twinkle, the foxes' tails sway gently, the magenta wash ripples softly.
+Only these subtle, continuous movements: the hair and the jacket ripple in a strong wind, the ink splatter and the debris drift slowly outward and fade back, a faint golden glow pulses around him; the face and the hands stay still.
 ```
 
-### 6. Música y entretenimiento
+### 5. Leadec
 
-**Qué muestra:** Bodegón vertical en tinta: guitarra eléctrica de pie, cascos y una bobina de película con la tira suelta. Música, series y cine en una sola imagen.
+**Qué es:** Tu imagen: despiece en vertical (tapa, engranaje, rodamientos, eje y carcasa) dibujado sobre una planta de montaje de coches con robots, con el logo de Leadec arriba.
 
-**Dónde va:** mosaico de la pantalla de inicio. Colores: de melocotón `#F8D2AA` a ámbar `#E07A1A`.
+**Nota:** Diferencia con mi prompt: añadiste el mundo de Leadec detrás (línea de carrocerías, robots, puente grúa), el logo y un subtítulo, y pasaste a sepia y ocre. Es la regla «el tema en su contexto».
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo
-2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
+1. Tu imagen de Leadec (para variantes)
+2. El logo de Leadec en PNG, para que lo copie exacto
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: an ink still life arranged vertically: an electric guitar standing upright through the centre of the sheet, a pair of over-ear headphones hanging from its headstock, and a film reel at its foot with a loose strip of film curling up around the guitar body, plus two small musical notes drawn as ink flourishes.
-
-Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: burnt orange and amber watercolour washes, warm golden highlights, a little indigo in the shadows and a few ink splatters, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+An exploded-view engineering illustration in ink and watercolour on warm cream watercolour paper (#F6EBDD) with a soft deckled texture. Down the centre, along a dashed vertical explosion axis, five parts float apart from top to bottom: a ribbed circular cover plate with bolt holes, a bronze spur gear, a ball bearing on a stepped shaft, a second bearing, and a heavy ribbed housing with a square bolted base at the bottom, all drawn with precise ink lines and metallic sepia and brass washes. Empty balloon callouts with leader lines point to each part, and dimension arrows run along the base. Behind the parts, sketched lighter in perspective, an automotive assembly plant: car bodies in white on conveyor lines at both sides, orange robot arms welding, an overhead crane and steel roof trusses fading into the paper. Warm sepia, ochre and brass watercolour stains pool under the base, with soft blue-grey in the background. In the top-left corner, the company wordmark from the attached logo image in its own colours, and under it, in small technical capitals, the line "AUTOMOTIVE INDUSTRIAL EQUIPMENT STUDY". No other text.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Every letter, logo and label stays perfectly still and sharp, never redrawn. Add no new objects.
 
-Only these subtle, continuous movements: the film strip curls and uncurls slightly, the reel turns, the notes float up and fade, one guitar string vibrates.
+Only these subtle, continuous movements: the five parts drift a few millimetres apart along the dashed axis and back together, the gear turns slowly, the robot arms in the background move a little, the car bodies slide a few centimetres along the conveyors and return, the watercolour stains breathe.
 ```
 
-### 7. Con mi novia
+### 6. Love Moon
 
-**Qué muestra:** Solo objetos, sin personas: dos tazas en una mesa de café, dos entradas de cine cruzadas y un atardecer en acuarela.
+**Qué es:** Tu imagen: luna creciente en tinta y acuarela magenta y violeta, con dos zorros sentados en su curva, círculo de construcción y estrellas doradas.
 
-**Dónde va:** mosaico de la pantalla de inicio. Colores: de rosa viejo `#F2C0B8` a rojo hebilla `#B8322A`.
+**Nota:** Casi idéntica a mi prompt: aquí funcionó lo íntimo y limpio, con mucho papel en blanco. Es la única imagen minimalista del sistema.
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil): manda en estilo
-2. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro)
+1. Tu imagen de Love Moon (para variantes)
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject, objects only and no people: in the upper half, a loose sunset over a horizon line with a pencil construction circle around the sun; in the lower half, two coffee cups side by side on a small café table drawn in ink, two cinema tickets crossed in front of them, and a little heart taking shape in the rising steam. Warm and quiet.
-
-Drawing style: bold manga ink illustration, like a hand-inked cover sketch: confident brush-pen outlines, cross-hatching in the shadows, flat cel-shaded colour areas, speed lines, and loose watercolour splashes and ink splatter bursting around the subject like energy. Palette: buckle red and soft rose washes in the sunset, warm golden amber light, a little lavender in the shadows, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+A delicate ink and watercolour illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture, centred with wide margins of bare paper: a large crescent moon drawn with a fine black ink outline and cross-hatching, filled with wet magenta, plum and violet watercolour that blooms and splatters past the line. A thin pencil construction circle completes the moon's full outline, with a centre cross and faint guide lines. Sitting together on the lower inner curve of the moon, two small fox silhouettes in solid black ink, facing each other, their tails curled. Around them, a few hand-drawn four-pointed stars outlined in ink with soft golden watercolour centres. Quiet, tender, lots of empty paper. No text.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
 
-Only these subtle, continuous movements: the steam rises and curls, the heart in the steam forms and fades, the sunset wash glows a little.
+Only these subtle, continuous movements: the stars twinkle one after another, the foxes' tails sway gently, the magenta and violet watercolour slowly blooms and settles, a few tiny splatter dots shimmer.
 ```
 
-### 8. Metas
+### 7. Música y entretenimiento
 
-**Qué muestra:** Plano técnico vertical de una montaña con siete esferas escalonadas en su ladera y un camino discontinuo hasta la bandera.
+**Qué es:** Tu imagen: guitarra eléctrica de pie con cascos colgados y una bobina de película a sus pies, un cantante de rock gritando al micro y, alrededor, nombres y logos de grupos que te gustan.
 
-**Dónde va:** mosaico de la pantalla de inicio. Colores: de verde pálido `#CDE8BF` a verde savia `#4FA03A`.
+**Nota:** Diferencia con mi prompt: lo llenaste de identidad (tus grupos y un cantante), con rayos y mucha densidad. Los logos y las personas reales no se pueden pedir por nombre a un generador: el prompt deja el espacio para rótulos de grupos y tú adjuntas tu imagen para mantener los tuyos.
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Referencia 1: el boceto Aero CNC (trazo técnico, acuarela azul, papel claro): manda en estilo
-2. Referencia 2: el guerrero de tinta (trazo de manga, salpicaduras, lavanda y añil)
+1. Tu imagen de Música: manda en todo (logos, cantante y composición)
 
 **Prompt de imagen:**
 
 ```text
-A vertical hand-drawn illustration in 3:4 portrait format, 1536 × 2048 pixels or larger, on warm cream paper (#F6EBDD).
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: a tall mountain profile rising from the bottom to near the top of the sheet, with a dashed path zigzagging up to a small red flag on the summit. Seven spheres sit along the path at rising heights, each drawn with a construction circle, a centre cross and a leader line to an empty label box. Three spheres are filled with green and amber watercolour, four are only outlined.
-
-Drawing style: a technical sketchbook study, like an engineer's concept page: precise dark navy ink lines of varying weight, loose construction lines left visible (guide circles, centre lines, faint perspective and dimension arrows), a few ink splatters and dry-brush flecks, and transparent watercolour washes that bleed softly past the ink. Palette: sap green and fresh green washes, golden amber touches, a little indigo in the far ridges and one small accent of buckle red on the flag, with large areas of untouched cream paper.
-
-Composition: the whole subject fits inside the sheet, centred, with a generous margin of bare paper on every side, so nothing touches or is cut by the edges. The ink and the washes fade out into the paper: no frame, no border, no filled background. Even, flat light, like a scanned sketchbook page.
-
-If two reference images are attached, use them only for the drawing style (ink line, watercolour, splatter and paper), never for their subjects, characters or composition. Original design: no existing characters, no logos, no brand names, no software screens, no readable letters, words or numbers (tiny illegible pencil marks are fine), no watermark.
+A dense, energetic ink and watercolour music poster on warm cream watercolour paper (#F6EBDD) with a soft deckled texture. In the centre, a sunburst electric guitar stands upright, drawn in detail, with a pair of over-ear headphones hanging from its neck, and at its foot a silver film reel whose loose strip curls up around the guitar body. Behind it on the right, a tattooed rock singer in a white tank top screams into a microphone, eyes shut, drawn with expressive ink lines. All around fills with hand-lettered band-style wordmarks in many different typographic styles (punk ransom letters, heavy metal blackletter, sixties pop, circular target logos, stencil type), plus lightning bolts, music notes, star bursts and doodles. Burnt orange, amber and red watercolour splashes behind the guitar, black ink everywhere else.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The cream paper, its grain, the drawing and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. Every letter, logo and label stays perfectly still and sharp, never redrawn. Add no new objects.
 
-Only these subtle, continuous movements: the spheres glow softly one after another, the dashed path draws itself upward, the flag ripples.
+Only these subtle, continuous movements: one guitar string vibrates, the film reel turns and its strip curls and uncurls, the lightning bolts flicker, the music notes float up and fade, the orange watercolour splashes pulse softly; the singer stays almost still.
 ```
 
-### 9. Mi tiempo
+### 8. Con mi novia
 
-**Qué muestra:** Ilustración anime a todo color, como tu referencia: un estratega original que detiene el tiempo, con un anillo de reloj de 24 horas en el cielo, sus tareas ordenándose en el aire y el paisaje pasando del amanecer a la noche.
+**Qué es:** Tu imagen: álbum de vuestras fotos con cinta y bordes rasgados sobre papel acuarelado, con atardecer, flores secas, corazones dorados y un corazón de vapor.
 
-**Dónde va:** mosaico de la pantalla de inicio. Colores: de lila `#DCD6F0` a violeta `#6E5BBF`.
+**Nota:** Cambio de enfoque: yo propuse solo objetos; tú hiciste un álbum con vuestras fotos reales. Mejor así: es personal. El panel es privado; mantenlo sin compartir porque salen fotos de ella.
 
-**Adjunta, en este orden:**
+**Adjunta:**
 
-1. Tu imagen de referencia del guerrero a todo color: manda en estilo, color y energía
+1. Vuestras fotos, de 5 a 7 (la principal, primera)
+2. Tu imagen de Con mi novia (para la maqueta)
 
 **Prompt de imagen:**
 
 ```text
-A vertical 3:4 full-colour anime illustration, 1536 × 2048 pixels or larger, drawn like a dramatic hand-inked manga cover: confident black brush-pen outlines, cel shading with two or three tones per colour, crisp highlights, speed lines, flying sparks and dust, and a richly painted landscape with real depth behind the figure.
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
 
-Subject: an original young engineer and strategist who has taken control of his own time. He stands in the lower left foreground, shown from the thighs up in a dynamic three-quarter pose, one arm raised with the open hand pushing forward as if he had just stopped time, the other hand gripping a glowing brass pocket chronometer on a chain. Original design, not based on any existing character: short black hair swept back by the wind, calm and determined eyes, a deep violet work jacket with rolled sleeves over a dark shirt, a leather tool belt with a small red buckle, and a pencil tucked behind one ear.
-
-Time under control, all around him: a huge translucent 24-hour clock ring of golden light arcs across the sky behind him, marked only with tick marks, its hours split into coloured bands (warm brown for work, soft lavender for lunch, fresh green for free time, deep indigo for the night), with one red hand frozen mid-sweep. In front of his chest, a fan of small glowing task cards floats in the air and slides into a neat, optimised order, the finished ones marked with green ticks, the next one glowing brighter. Grains of sand from a broken hourglass hang motionless in the air like golden dust, and polished brass gears turn out of the edge of the clock ring.
-
-Background: a vast landscape of layered mesas, green plateaus and a winding river, under a sky that runs as one continuous day from a golden sunrise on the left, through bright midday clouds, to a violet night with stars and a crescent moon on the right. A distant observatory tower with a large brass orrery stands on the far cliff.
-
-Light and colour: warm golden rim light from the clock ring on his hair and shoulders, violet and indigo shadows, cream highlights. Palette led by deep violet #6E5BBF and indigo #4B46A0, golden amber #D8B56A and cream #F6EBDD, with one sharp accent of red #B8322A on the clock hand and the buckle, plus earthy browns and greens in the landscape.
-
-Composition: the figure and the clock ring dominate the frame, his whole head, both hands and the chronometer fully inside the picture, with nothing important cut by the edges.
-
-Original artwork: no existing characters, no logos, no brand names, no readable letters, words or numbers anywhere (the clock and the task cards use only marks and symbols), no watermark.
+A romantic scrapbook collage on warm cream watercolour paper (#F6EBDD) with a soft deckled texture, using the attached photos exactly as they are, without changing any face. Arrange the photos as printed pictures with white torn-paper borders and strips of washi tape at the corners, slightly rotated: the first photo larger in the centre, the rest around it in two columns. Between and behind them, soft watercolour washes in peach, blush pink and apricot; a watercolour sunset over gentle hills at the top; pressed flowers and dried red petals scattered across the page; thin golden line-drawn hearts and botanical sprigs in the margins; and a small heart drawn in white rising steam at the bottom. Warm, tender, with cream paper visible between the pieces. No text.
 ```
 
-**Prompt de animación** (adjunta la imagen elegida):
+**Prompt de animación** (adjunta la imagen final):
 
 ```text
-Animate the attached image into a seamless 5-second loop, vertical 3:4 like the image, silent.
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
 
-The camera is locked: no zoom, no pan, no cuts. The character, the landscape and the composition stay exactly as in the image, and the last frame matches the first so the loop is invisible. Add no new objects and no text.
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible. The photos and every face in them stay completely still and unchanged. Add no new objects.
 
-Only these continuous movements: the golden clock ring turns slowly by a few degrees and back, the floating task cards glide gently into their order and the next one pulses brighter, the suspended sand grains drift and sparkle, the brass gears rotate, the hair and the jacket ripple in the wind, and the clouds in the sky move slightly. The red clock hand stays frozen.
+Only these subtle, continuous movements: a few dried petals drift down and rest, the steam heart rises and reforms, the watercolour sun glows a little, the washi tape edges lift and settle slightly.
 ```
 
-## Para llevarlos más lejos
+### 9. Metas
 
-- **Más técnico:** añade al final *"orthographic side view with a section cut, hatched cut faces, centre marks on every hole"*.
-- **Más manga:** añade al final *"dramatic brush-pen strokes, heavy black spotting in the shadows, dry-brush streaks following the motion"*.
-- **Menos color:** cambia la frase de la paleta por *"monochrome ink with a single wash colour"*. Queda muy limpio en los mosaicos pequeños.
+**Qué es:** Tu imagen: un dragón verde enroscado a una montaña con un niño guerrero a lomos, y siete esferas naranjas con estrellas en un camino discontinuo hasta la bandera, con etiquetas vacías.
 
-## Qué no debe salir
+**Nota:** De mi prompt quedaron las siete esferas, el camino y la bandera; tú le pusiste el dragón y el guerrero, que dan la energía. El personaje tiene derechos: el prompt describe una escena original del mismo estilo y, para la tuya, adjuntas tu imagen.
 
-- Personajes con nombre de series o películas, ni en el prompt ni en la imagen. El guerrero de Deporte es original y solo comparte el estilo.
-- Logos, marcas o nombres de software CAD/CAM.
-- Máquinas o talleres como si fueran de MAG: MAG diseña y programa, no fabrica.
-- Nada de Leadec: ni su logo ni tu puesto real.
-- Tu novia, en ninguna lámina: la de pareja son solo objetos.
+**Adjunta:**
+
+1. Tu imagen de Metas: manda en personajes y composición
+
+**Prompt de imagen:**
+
+```text
+Vertical 3:4 portrait, 1536 × 2048 pixels or larger (the panel shows it whole, uncropped).
+
+A lively ink and watercolour anime illustration on warm cream watercolour paper (#F6EBDD) with a soft deckled texture. A towering rocky mountain rises on the right, with a dashed path zigzagging up to a small red flag on its summit. Seven glowing amber glass orbs sit along the path at rising heights, the lowest marked with one small engraved dot and each orb above with one more, up to seven at the top; each orb has a thin leader line to an empty label box. A long jade-green eastern dragon with a golden mane coils around the mountain and across the sky, and on its head rides an original cheerful kid adventurer with a red headband, a small backpack and a wooden staff, pointing up the path. Light pencil construction lines, small dimension marks and motion arrows around the dragon. Soft clouds, warm beige rock washes, green and orange as the main colours.
+```
+
+**Prompt de animación** (adjunta la imagen final):
+
+```text
+Animate the attached image into a seamless 5-second loop, vertical 3:4 exactly like the image, silent.
+
+Locked camera: no zoom, no pan, no cuts. The paper, its grain, the drawing, the colours and the composition stay identical to the image, and the last frame matches the first so the loop is invisible.  Add no new objects.
+
+Only these subtle, continuous movements: the dragon's body undulates slowly through the clouds, its whiskers sway, the orbs glow one after another from the bottom to the top, the dashed path draws itself upward and the flag ripples.
+```
+
+## Cuidado con
+
+- **Personajes con derechos** (el guerrero, el niño y el dragón de Metas): los prompts no los nombran ni los copian. Si los quieres, adjunta tu imagen como referencia.
+- **Personas reales y logos de grupos** en Música: igual, se consiguen adjuntando tu imagen; no se piden por nombre.
+- **Fotos de tu novia:** el panel no está compartido; mantenlo así mientras salgan sus fotos.
+- **MAG** diseña y programa, no fabrica: nada de talleres ni máquinas como si fueran suyos.

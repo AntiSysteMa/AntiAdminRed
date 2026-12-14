@@ -48,10 +48,19 @@ choca con aquella, gana la de `mag-industries`.
   (elegido por Alex en lugar del azul), dorado del pelo y rojo de la hebilla de detalle.
   Colores de sección validados: leadec `#A9592C`, mag `#4A86C5`, musica `#E07A1A`, lovemoon
   `#C2408F`, contenido `#C99412`, pareja `#B8322A`, metas `#4FA03A`, deporte `#5B4FB0`.
-  **Sus imágenes van tal cual:** Aero CNC en MAG y el guerrero en Deporte y cuidado
-  (`config/imagenes`). No hay avatar ni se copia Love Moon. Se muestran
-  enteras (sin recorte) en recuadros altos. Prompts en `panel/prompts-imagenes.md` y en el
-  «Taller de imagen»: cada uno completo, vertical 3:4, listo para pegar; sin personaje.
+  **Imágenes (14-dic-2026):** las de Alex van tal cual en `config/imagenes` (MAG, Deporte,
+  Leadec, Love Moon, Música, Con mi novia, Metas); faltan Mi tiempo y Contenido. Se
+  muestran enteras en recuadros altos. Prompts en `panel/prompts-imagenes.md` y en el
+  «Taller de imagen»: cada uno completo, listo para pegar, y con su animación.
+- **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
+  gustaron):** vertical 3:4 sobre papel crema de acuarela; tinta + acuarela con salpicaduras
+  y anotaciones de plano (cotas, ejes, globos vacíos) incluso en temas no técnicos; el motivo
+  dentro de su mundo (planta de coches, montaña, avión), no suelto en el vacío; imágenes
+  densas y ricas, cada una en el color de su sección; anime de acción y rock como referencias
+  personales; texto y logos cuando identifican; lo personal con fotos reales. Love Moon es la
+  excepción minimalista. En los prompts nunca nombrar ni describir personajes con derechos:
+  Alex adjunta su imagen como referencia. En animaciones, cámara quieta, bucle de 5 s, texto
+  y caras de fotos reales quietos.
   Base de datos: `items/*` (area: leadec, mag, lovemoon, contenido, deporte, musica, pareja,
   metas; titulo, fecha, estado, creado y, según tipo: tarea; trabajo `entrega`, `entregado`,
   `h_est`, `h_real`; rutina `dia` 0-6; proyecto `fase` 0-4, `clase`, `con`; serie `clase`,
