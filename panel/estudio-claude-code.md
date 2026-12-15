@@ -199,7 +199,7 @@ este documento ya no existen. Tareas vigentes:
   (integra respuestas, peldaños, misión), pasada del director y widget, todo en uno.
 - «Sala del Tiempo · director» (13:47 y 20:47).
 - «Sala del Tiempo · autoanálisis mensual MAG» (día 1, 7:41).
-- «MAG · Lote semanal de contenido» (domingos 8:00): sin cambios, pendiente de decisión.
+- «MAG · Lote semanal de contenido» (domingos 8:00): pausada por decisión de Alex (15-dic-2026).
 
 Ya no hace falta adjuntar repositorios ni conectores a mano en las rutinas.
 
@@ -208,13 +208,12 @@ Ya no hace falta adjuntar repositorios ni conectores a mano en las rutinas.
 
 El detalle para Alex está en `contenido/LIMITES-Y-PROCESO.md`. Tareas programadas relacionadas:
 
-- «Contenido: paso del día» (`trig_0129PMhpg45aovSgCCgf64Vf`): cada día a las 6:23, antes del
-  widget de las 6:52.
-- «Director: Sala del Tiempo»: 8:47, 13:47 y 20:47.
-- «MAG · Lote semanal de contenido» (domingos a las 8:00) y «MAG · Autoanálisis mensual»:
-  anteriores al cambio de diciembre. El lote semanal produce piezas para publicar cada semana,
-  lo que choca con «no se publica nada hasta tener los seis». Pendiente de que Alex decida si
-  se reconvierte.
+- El paso del día va dentro de «Sala del Tiempo · ronda de mañana» (6:23). Las tareas sueltas
+  «Contenido: paso del día» y «Director: Sala del Tiempo» se sustituyeron el 15-dic.
+- Rama de trabajo de los guiones: `claude/guiones-stock-2-6`. Se fusionó en main (PR #40) y se
+  recreó el 15-dic en el commit de `claude/noche-15-dic`, porque la instrucción de la ronda solo
+  se puede cambiar desde la conversación central.
+- «MAG · Lote semanal de contenido»: pausada por decisión de Alex el 15-dic-2026 (no se borra).
 
 Los conectores de una tarea no se pueden adjuntar desde una sesión en esta organización. Para
 que el director abra sesiones en paralelo, Alex tiene que añadir el conector «Claude Code

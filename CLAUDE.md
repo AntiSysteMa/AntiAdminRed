@@ -16,7 +16,7 @@ choca con aquella, gana la de `mag-industries`.
   entender lo contrario.
 - **Tres frentes, por orden de tiempo disponible:** 1) Leadec (horario laboral),
   2) contenido de ingeniería para monetizar (stock de 6 vídeos antes de publicar:
-  1 rodete hecho; 2 electrodo, 3 cigüeñal, 4 molde, 5 implante, 6 blisk),
+  1 rodete hecho; 2 matriz de extrusión, 3 cigüeñal, 4 molde, 5 implante, 6 blisk),
   3) MAG como consultora (propuesta comercial cerrada, sin clientes activos).
 - **App de documentación:** repo `AntiSysteMa/Mag-DocumentsAPP` (Streamlit + Node
   `docx`, Supabase). Idea en estudio: espacios de trabajo conmutables
@@ -92,7 +92,8 @@ choca con aquella, gana la de `mag-industries`.
   de los guiones (por voz o texto, a `guiones/vN.respuestas[{p,t,f,integrada}]`) y «Lo que
   vamos aprendiendo» (`estado/contenido.aprendido[{f,t}]`). La tarea «Contenido: paso del
   día» (6:23 de Madrid, cada día) integra las respuestas en los guiones (rama
-  `claude/guiones-stock-2-6`), sube peldaños, deja la misión y los domingos hace la revisión
+  `claude/guiones-stock-2-6`, recreada el 15-dic con el trabajo de esa noche tras fusionarse
+  la primera versión en main), sube peldaños, deja la misión y los domingos hace la revisión
   semanal. Límites y proceso para Alex: `contenido/LIMITES-Y-PROCESO.md`.
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
@@ -124,9 +125,16 @@ choca con aquella, gana la de `mag-industries`.
   quiere reevaluar más adelante y buscar alternativas gratuitas u open source
   (bangermap-mcp, Creator Research MCP, TubeLab, Viral Outliers). Notas de evaluación
   solo con datos de una herramienta, nunca estimadas a ojo.
-- **Guiones del stock:** vídeos 2-6 redactados (peldaños 0 y 1) en
-  `mag-industries`, rama `claude/guiones-stock-2-6`, carpeta `docs/guiones/stock/`.
-  Pendientes de los huecos de Alex y de elegir gancho.
+- **Guiones del stock (15-dic-2026):** vídeos 2-6 en peldaño 1 de `mag-industries`, carpeta
+  `docs/guiones/stock/`, fusionados en main (PR #40) y con gancho elegido por Alex. Trabajo
+  de la noche del 15-dic en `claude/noche-15-dic` (sin fusionar; `claude/guiones-stock-2-6`
+  apunta al mismo commit y es la que sigue la rutina): figuras de los
+  vídeos 3-6 (`figuras/ciguenal`, `molde-termoformado`, `implante`, `blisk`, kit común en
+  `figuras/comun/iso.mjs`), borrador animado del vídeo 2 en `video/matriz-extrusion/`
+  (70 s, `hacer.sh`, el MP4 no se versiona) e investigación de máquinas de cigüeñales.
+  Quedan las preguntas de una letra de los guiones.
+- **Lote semanal de contenido:** pausado por decisión de Alex el 15-dic-2026. No se borra
+  ni se reactiva sin que él lo pida.
 - **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP con los espacios
   MAG / Leadec / Contenido / Mi tiempo. Falta el token de Notion en sus secretos.
 - **Collage `contenido/collage-ia-cadcam`:** prueba técnica del flujo de collage.

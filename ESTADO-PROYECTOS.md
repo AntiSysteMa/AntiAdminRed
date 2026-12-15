@@ -36,11 +36,15 @@
 
 ## Contenido · vídeos de ingeniería
 
-- **Cómo va:** stock 1 de 6 (rodete terminado, 109 s). Vídeos 2-6 con guion en borrador.
-- **Lo último (13-dic):** guiones 2-6 en `mag-industries`, rama `claude/guiones-stock-2-6`.
-- **Lo siguiente:** contestar los huecos, elegir ganchos, bocetos por lotes, render final.
-- **Solo tú:** comparar la rama del 6-dic `claude/electrodo-cobre-peldano-0` con el guion nuevo
-  del vídeo 2; revisar `claude/analizador-cortes-y-fase3`.
+- **Cómo va:** stock 1 de 6 (rodete terminado, 109 s). Vídeos 2-6 en peldaño 1 con gancho
+  elegido; el 2 (matriz de extrusión) tiene ya un borrador animado de 70 s.
+- **Lo último (15-dic):** guiones fusionados en main (PR #40). Noche del 15-dic en la rama
+  `claude/noche-15-dic`: figuras de los vídeos 3-6, borrador del vídeo 2 con el electrodo en la
+  cámara de soldadura (tu respuesta B) e investigación de máquinas de cigüeñales.
+- **Lo siguiente:** responder las preguntas de una letra, foto o referencia real para el
+  plano 3 del vídeo 2, voz del vídeo 2, bocetos de los demás.
+- **Solo tú:** decidir si se fusiona `claude/noche-15-dic`; revisar
+  `claude/analizador-cortes-y-fase3`. Lote semanal pausado por tu decisión.
 - **Para pensar:** un vídeo cada uno o dos fines de semana; herramienta de análisis en pausa.
 
 ## Vida (deporte y cuidado, música y entretenimiento, pareja, metas)

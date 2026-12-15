@@ -60,7 +60,7 @@ regla «la IA entrevista, no escribe» del método de historias.
 8. **Uso del plan.** Cada pasada gasta uso:
    - rutina diaria: poco;
    - director: poco si no hay nada pendiente;
-   - lote semanal: mucho, porque renderiza.
+   - lote semanal: pausado desde el 15-dic por tu decisión (gastaba mucho porque renderiza).
 
    El 14-dic tu límite semanal ya estaba en aviso. Si se agota, las tareas esperan a que se
    renueve.
