@@ -189,6 +189,21 @@ en el panel con ArtifactData.
   cierra en el panel. Las sesiones que abre el panel directamente siguen siendo en paralelo, y
   cada una escribe su propio resultado.
 
+### Reorganización del 15-dic-2026
+
+Las tareas programadas se rehicieron el 15-dic (11:04) y ahora se ejecutan dentro de una sesión
+fija (la «central»), que sí tiene repositorios y herramientas de sesiones. Los ids antiguos de
+este documento ya no existen. Tareas vigentes:
+
+- «Sala del Tiempo · ronda de mañana» (6:23): revisión de repos, paso del día de contenido
+  (integra respuestas, peldaños, misión), pasada del director y widget, todo en uno.
+- «Sala del Tiempo · director» (13:47 y 20:47).
+- «Sala del Tiempo · autoanálisis mensual MAG» (día 1, 7:41).
+- «MAG · Lote semanal de contenido» (domingos 8:00): sin cambios, pendiente de decisión.
+
+Ya no hace falta adjuntar repositorios ni conectores a mano en las rutinas.
+
+
 ## 11. Contenido diario (v20, 14-dic-2026)
 
 El detalle para Alex está en `contenido/LIMITES-Y-PROCESO.md`. Tareas programadas relacionadas:

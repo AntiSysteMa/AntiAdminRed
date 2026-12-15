@@ -79,11 +79,11 @@ choca con aquella, gana la de `mag-industries`.
   - Móvil y escritorio (v18.1): panel fijado en la barra de claude.ai; se instala como app de
     escritorio (bandeja, avisos, atajo Alt+Shift+N); widget de Android
     https://claude.ai/artifact/GEjbXevJakriTf3CVQdwqZ (código en `panel/widget-android/`),
-    rellenado cada día a las 6:52 por la tarea programada «Widget: Sala del Tiempo».
+    rellenado cada mañana por la tarea programada «Sala del Tiempo · ronda de mañana».
   **Versión 19 (14-dic-2026), gestión directa:** botón de voz (dictado en vivo; en Android, el
   micrófono del teclado), atajos de dos toques por sección, encargos `propuesto` con
-  Aprobar/Descartar y el **director** (tarea «Director: Sala del Tiempo», 8:47, 13:47 y
-  20:47 de Madrid): lanza los pendientes, cierra los terminados, convierte `siguiente` en
+  Aprobar/Descartar y el **director** (dentro de la ronda de las 6:23 y en la tarea «Sala del
+  Tiempo · director», 13:47 y 20:47 de Madrid): lanza los pendientes, cierra los terminados, convierte `siguiente` en
   propuestas y escribe `config/claude.director`. Ramas sí, PR nunca sin Alex. Detalle en
   `panel/estudio-claude-code.md` §10.
   **Versión 20 (14-dic-2026), contenido diario:** en Contenido, tarjeta «Hoy, para el
