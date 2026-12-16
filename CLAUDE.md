@@ -125,14 +125,17 @@ choca con aquella, gana la de `mag-industries`.
   quiere reevaluar más adelante y buscar alternativas gratuitas u open source
   (bangermap-mcp, Creator Research MCP, TubeLab, Viral Outliers). Notas de evaluación
   solo con datos de una herramienta, nunca estimadas a ojo.
-- **Guiones del stock (15-dic-2026):** vídeos 2-6 en peldaño 1 de `mag-industries`, carpeta
-  `docs/guiones/stock/`, fusionados en main (PR #40) y con gancho elegido por Alex. Trabajo
-  de la noche del 15-dic en `claude/noche-15-dic` (sin fusionar; `claude/guiones-stock-2-6`
-  apunta al mismo commit y es la que sigue la rutina): figuras de los
-  vídeos 3-6 (`figuras/ciguenal`, `molde-termoformado`, `implante`, `blisk`, kit común en
-  `figuras/comun/iso.mjs`), borrador animado del vídeo 2 en `video/matriz-extrusion/`
-  (70 s, `hacer.sh`, el MP4 no se versiona) e investigación de máquinas de cigüeñales.
-  Quedan las preguntas de una letra de los guiones.
+- **Guiones del stock (16-dic-2026):** todo en main de `mag-industries` (PR #40, #41 y #42).
+  Vídeo 2 vuelve al peldaño 0: investigación de realismo en `docs/referencias/matriz-extrusion-
+  realismo*.md`, pendiente de Alex. Vídeos 3-6 en peldaño 1. Figuras de los vídeos 2-6 y el
+  borrador animado `video/matriz-extrusion/` son borradores sin aprobar. Ramas vivas: `main` y
+  `claude/guiones-stock-2-6` (la de la rutina, igualada a main el 16-dic). Nada más.
+- **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
+  la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
+  `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
+  la carpeta van a `docs/carpeta-local/`; las imágenes de referencia a Drive, carpeta «MAG ·
+  referencias de vídeo» (https://drive.google.com/drive/folders/1qaFC_JoeaItBPbXm0MV0ghpLt6I0aI09).
+  Prompt para abrir sesión en la carpeta: `contenido/PROMPT-SESION-CARPETA-VIDEO.md`.
 - **Lote semanal de contenido:** pausado por decisión de Alex el 15-dic-2026. No se borra
   ni se reactiva sin que él lo pida.
 - **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP con los espacios
