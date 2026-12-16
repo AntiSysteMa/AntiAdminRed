@@ -94,3 +94,21 @@ regla «la IA entrevista, no escribe» del método de historias.
 Cuando falten dos vídeos para el render, la rutina empieza a preparar el siguiente lote: una
 idea por semana, sacada de tus ideas de Contenido, propuesta como encargo para que la apruebes.
 El orden de publicación y el calendario se deciden contigo cuando los seis estén listos.
+
+## 7. Revisión y paso a producción (16-dic-2026)
+
+- **Una sola mesa de revisión:** el documento «Mesa de revisión de contenido»
+  (https://claude.ai/artifact/Y32Sxv4K7dq8A22FgRrssu). Ahí va, en formato legible, lo que
+  toca revisar (investigación, historia, guion, paquete de producción). Alex marca casillas o
+  comenta; al aprobar o descartar, su contenido se sustituye por lo siguiente. La versión
+  completa con fuentes vive en el repositorio; no se crean documentos nuevos por cada revisión.
+- **Paquete de producción:** cuando Alex diga que un vídeo está listo para producción, Claude
+  entrega en la mesa:
+  1. el **guion de locución** (texto limpio para leer, con pausas y tiempo estimado por plano);
+  2. el **prompt completo para la sesión del PC**: contexto, reglas, plano a plano, plantilla
+     y reglas de realismo, pasos del render, comprobaciones y entregables, con el nivel del
+     vídeo 1 como referencia.
+- **Orden: la voz antes del render final.** Previa barata sin voz → Alex graba la locución →
+  Claude ajusta la duración de cada plano a la voz → un solo render final en la GPU. Si la voz
+  llega después del render, o se fuerza a encajar o se renderiza dos veces. Con varios vídeos a
+  la vez, las locuciones se graban en una misma sesión.
