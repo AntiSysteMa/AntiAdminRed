@@ -187,6 +187,15 @@ choca con aquella, gana la de `mag-industries`.
 
 ## Reglas de trabajo
 
+- **⛔ Escalera de vídeo obligatoria (16-dic-2026, tras un error real).** Ningún peldaño
+  (investigación de realismo → historia y guion → referencia real → fotos clave → previa →
+  render) sin el visto bueno explícito de Alex al anterior. Si falta contexto (su carpeta
+  local, referencias, cómo se hace la pieza en la realidad), se para y se le pregunta. Nada
+  de figuras ni renders por adelantado, ni siquiera con «trabaja libremente». Texto completo:
+  regla ⛔ al principio del `CLAUDE.md` de `mag-industries`.
+- **Carpeta local de vídeo:** `Desktop\Claude COWORK\VIDEOS REDES SOCIALES\` en el PC de
+  Alex (Windows). Las sesiones en la nube no pueden abrirla. Si una tarea la necesita, se le
+  dice a Alex al empezar y se avanza en lo que no dependa de ella.
 - **Nada se publica solo.** Claude prepara; Alex revisa y publica.
 - **Nada inventado.** Cifras, casos y fechas, verificables y con fuente.
 - **Ningún software CAD/CAM nombrado ni reconocible.** Los controles de máquina sí.

@@ -2,6 +2,10 @@
 
 Escrito el 14-dic-2026 para Alex. Se actualiza cuando cambie el sistema.
 
+
+> ⛔ **Regla obligatoria (16-dic-2026):** la rutina nunca sube un vídeo de peldaño ni hace
+> figuras o renders. Solo Alex aprueba cada peldaño. Detalle en el `CLAUDE.md` de mag-industries.
+
 ## 1. El objetivo
 
 Terminar el stock de seis vídeos sin dejar de avanzar ni un día. Después, publicar y seguir
