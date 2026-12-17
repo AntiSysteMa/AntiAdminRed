@@ -134,6 +134,11 @@ choca con aquella, gana la de `mag-industries`.
   resultados y llamada a la acción en el 3) antes del peldaño 2. Revisión en la «Mesa de revisión
   de contenido» (https://claude.ai/artifact/Y32Sxv4K7dq8A22FgRrssu). Figuras y el borrador
   `video/matriz-extrusion/` siguen sin aprobar.
+  **Fotogramas (17-dic-2026):** todo el lote en un solo documento, «Lote de vídeos 2-6 · Guiones, investigación
+  y fotogramas» (Drive, https://docs.google.com/document/d/1EzEW8nCS9etAzg_NpZ6aitq5K8lFk6fwOisbGD_2QuU), con copia
+  generada en `docs/referencias-visuales/lote-2-6.md` de mag-industries: un prompt de inicio y otro de final por
+  momento para Nano Banana (168 en total). Nada de documentos sueltos por vídeo. Los planos donde salía Alex
+  grabado son simulaciones: los modelos y programas de las empresas son confidenciales.
 - **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
   la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
   `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
