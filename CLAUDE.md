@@ -210,6 +210,12 @@ choca con aquella, gana la de `mag-industries`.
 
 ## Reglas de trabajo
 
+- **⛔ Máxima prioridad (17-dic-2026): el diseño 3D, el modelado de máquinas y piezas, los renders (también las
+  hojas de prueba) y la creación de vídeo se hacen SOLO en el PC de Alex.** Se trabaja en la carpeta `VIDEOS REDES
+  SOCIALES`, desde la sesión «MAG Industries GPU rendering setup», con su GPU. La nube, las rutinas y los subagentes
+  no diseñan ni renderizan: investigan, escriben y le dejan el encargo a esa sesión (por send_message y con un archivo
+  en el repo; el del stock está en `docs/carpeta-local/ENCARGO-STOCK-MAQUINAS-PC.md` de mag-industries). Si el PC está
+  apagado, se espera.
 - **⛔ Escalera de vídeo obligatoria (16-dic-2026, tras un error real).** Ningún peldaño
   (investigación de realismo → historia y guion → referencia real → fotos clave → previa →
   render) sin el visto bueno explícito de Alex al anterior. Si falta contexto (su carpeta
