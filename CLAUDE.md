@@ -146,6 +146,10 @@ choca con aquella, gana la de `mag-industries`.
   Stock de máquinas (hechas y por hacer, nada construido) en `video/escena3d/STOCK-MAQUINAS.md`. Pedido a la
   sesión del PC: fotogramas de referencia del vídeo 1 en `civic-turbo\referencia-estilo\` e informe en la
   rama local `claude/referencia-estilo-v1` (push pendiente de Alex).
+  **Decisiones de Alex (17-dic):** simulaciones sí (2.6 y 3.11), molde hembra, fotos reales de época las adjunta él;
+  «primero creamos y mejoramos la infraestructura». Hecho: banco de pruebas por máquina (`--stock` en
+  `boceto.sh`/`renderizar.mjs`, funciona sin GPU en la nube) y **torno suizo v0** (`lib/suizo.js`, `stock/suizo/`) en la
+  rama `claude/stock-maquinas` de mag-industries. Siguen la célula del cigüeñal y la prensa con matriz.
 - **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
   la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
   `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
