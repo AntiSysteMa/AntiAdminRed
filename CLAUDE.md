@@ -125,11 +125,15 @@ choca con aquella, gana la de `mag-industries`.
   quiere reevaluar más adelante y buscar alternativas gratuitas u open source
   (bangermap-mcp, Creator Research MCP, TubeLab, Viral Outliers). Notas de evaluación
   solo con datos de una herramienta, nunca estimadas a ojo.
-- **Guiones del stock (16-dic-2026):** todo en main de `mag-industries` (PR #40, #41 y #42).
-  Vídeo 2 vuelve al peldaño 0: investigación de realismo en `docs/referencias/matriz-extrusion-
-  realismo*.md`, pendiente de Alex. Vídeos 3-6 en peldaño 1. Figuras de los vídeos 2-6 y el
-  borrador animado `video/matriz-extrusion/` son borradores sin aprobar. Ramas vivas: `main` y
-  `claude/guiones-stock-2-6` (la de la rutina, igualada a main el 16-dic). Nada más.
+- **Guiones del stock (17-dic-2026):** vídeos 2-6 con investigación aprobada e **historia
+  preaprobada** (peldaño 1), en la rama `claude/guiones-stock-2-6` de `mag-industries`, sin fusionar
+  en main. Enfoques: 2 rascacielos → perfilería → matriz; 3 transición avión → coche del cigüeñal;
+  4 molde de fibra del jacuzzi y series; 5 histórico, del reloj suizo al implante (torbellino
+  protagonista); 6 histórico, del álabe encajado al blisk, con ensayos. Investigaciones en
+  `docs/referencias/*-realismo*.md`. Falta pulir guiones (mejoras de Alex en el 2; datos de
+  resultados y llamada a la acción en el 3) antes del peldaño 2. Revisión en la «Mesa de revisión
+  de contenido» (https://claude.ai/artifact/Y32Sxv4K7dq8A22FgRrssu). Figuras y el borrador
+  `video/matriz-extrusion/` siguen sin aprobar.
 - **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
   la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
   `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
