@@ -156,6 +156,14 @@ choca con aquella, gana la de `mag-industries`.
   la carpeta van a `docs/carpeta-local/`; las imágenes de referencia a Drive, carpeta «MAG ·
   referencias de vídeo» (https://drive.google.com/drive/folders/1qaFC_JoeaItBPbXm0MV0ghpLt6I0aI09).
   Prompt para abrir sesión en la carpeta: `contenido/PROMPT-SESION-CARPETA-VIDEO.md`.
+- **Mejora del puesto en Leadec (desde el 18-dic-2026):** sesión aparte de asistente para
+  SolidWorks y oficina técnica, solo con método genérico (atajos, plantillas, bibliotecas,
+  revisión), sin datos de la empresa. El seguimiento vive en la sección Leadec del panel:
+  la ruta en `estado/leadec.siguiente`, lo que solo puede hacer Alex en `de_ti` y las
+  chuletas en `ideas/l-*` (area leadec, «Mi método»). Aplicar: atajos del Naga y teclas
+  sueltas (en prueba). Siguiente: plantilla de chapa, luego pieza soldada (estructuras y
+  tuberías), plano, biblioteca y lista de revisión. **El panel es público por enlace:**
+  en Leadec, nada que no pueda leer cualquiera.
 - **Lote semanal de contenido:** pausado por decisión de Alex el 15-dic-2026. No se borra
   ni se reactiva sin que él lo pida.
 - **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP con los espacios
