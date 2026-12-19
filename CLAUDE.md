@@ -160,7 +160,7 @@ choca con aquella, gana la de `mag-industries`.
   SolidWorks y oficina técnica, solo con método genérico (atajos, plantillas, bibliotecas,
   revisión), sin datos de la empresa. El seguimiento vive en la sección Leadec del panel:
   la ruta en `estado/leadec.siguiente`, lo que solo puede hacer Alex en `de_ti` y las
-  chuletas en `ideas/l-*` (area leadec, «Mi método»). Aplicar: atajos del Naga y teclas
+  chuletas en `ideas/l-*` (area leadec, «Mi método»). Hecho: atajos del Naga y teclas
   sueltas (en prueba). Siguiente: plantilla de chapa, luego pieza soldada (estructuras y
   tuberías), plano, biblioteca y lista de revisión. **El panel es público por enlace:**
   en Leadec, nada que no pueda leer cualquiera.
