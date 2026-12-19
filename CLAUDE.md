@@ -95,6 +95,12 @@ choca con aquella, gana la de `mag-industries`.
   `claude/guiones-stock-2-6`, recreada el 15-dic con el trabajo de esa noche tras fusionarse
   la primera versión en main), sube peldaños, deja la misión y los domingos hace la revisión
   semanal. Límites y proceso para Alex: `contenido/LIMITES-Y-PROCESO.md`.
+  **Versión 21 (19-dic-2026), horas de trabajo:** en Mi tiempo, tarjeta «Horas de trabajo»
+  (colección `horas/*`: fecha, inicio, fin, tipo Trabajo/Formación/Horas extra/Sin jornada,
+  nota, origen, creado). Totales de la semana mostrada y del mes, botón «Jornada normal» en
+  los días laborables vacíos y resumen del mes para copiar. El día con horas apuntadas, la
+  semana dibujada usa esas horas en lugar de la jornada fija. Cuando Alex dicte sus horas en
+  el chat, se escriben ahí. Solo horas y tipo: nada de proyectos ni clientes (panel público).
 - **Gustos de diseño de Alex (aprendidos de sus imágenes finales; mis primeros prompts no le
   gustaron):** vertical 3:4 en dos familias: lámina sobre papel crema de acuarela (MAG, Leadec, Metas, Música,
   Love Moon, Contenido) y anime a todo color con paisaje épico (Deporte, Mi tiempo); tinta + acuarela con salpicaduras
@@ -115,7 +121,7 @@ choca con aquella, gana la de `mag-industries`.
   mosaicos), `config/imagenes` ({sección: id del archivo, o {id, tipo:"video", poster}}) e
   `inspiracion/*` (lo que sube Alex), `guiones/v1..v6` (peldaño 0-6, gancho, huecos, `eval`
   {nicho, gancho, retencion, fuente, notas}, `metricas`), `tiempo/*` (fecha, inicio,
-  minutos, cat, act, momento, tipo Hecho/Plan), `ideas/*` (texto, area o frente, estado,
+  minutos, cat, act, momento, tipo Hecho/Plan), `horas/*` (horas de trabajo, ver v21), `ideas/*` (texto, area o frente, estado,
   origen, creado) `encargos/*` (area, texto, detalles, repo, prompt, origen, estado propuesto/pendiente/enviado/en central/esperando/error/hecho, sesion, via, resumen, rama, siguiente, propuesta_creada), `config/claude` (repos por sección, envs, env_default, central) y `config/general` (jornada, `dormir` —si falta, el panel supone las
   23:00—, sueno_obj, objetivos semanales; `kcal_obj` solo si Alex lo pone). Cuando Alex
   dicte tiempo o ideas en el chat, se escriben ahí con ArtifactData. Notion ya no se usa
