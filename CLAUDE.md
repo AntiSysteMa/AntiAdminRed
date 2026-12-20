@@ -154,6 +154,13 @@ choca con aquella, gana la de `mag-industries`.
   push), le gustaron y pidió iterar. Revisión fotograma a fotograma, con fallos globales, mejoras por vídeo y decisiones
   pendientes, en `docs/carpeta-local/REVISION-V1-LOTE-2-6.md` (`claude/stock-maquinas`), enviada a la sesión del PC. Lo
   más grave: la matriz del 2 tiene que ser de puente (hueca), y el final debe centrarse en el perfil, no en el acero.
+  **Decisiones de Alex (20-dic):** final del 2 «…Su cara, aluminio extruido. Y la forma de ese aluminio la decide una pieza
+  que casi nadie conoce»; frase de la matriz hueca aprobada; **ningún vídeo termina en «ese es mi trabajo»**; **cada paso
+  explica su porqué, qué mejora o un dato histórico**; las máquinas de todos los vídeos al detalle; vídeo 4 solo con cifras
+  de moldes y jacuzzi premium (rectangular, 5-6 plazas, tumbona, hidromasaje, LED); escenas de época al final, con sus
+  fotos. Fichas de máquinas y porqués en `docs/carpeta-local/ESPECIFICACION-V2-LOTE-2-6.md`. Push de
+  `claude/videos-stock-2-6` autorizado (sin PR). **Bitácora compartida entre sesiones:** `docs/carpeta-local/BITACORA.md`
+  (`claude/stock-maquinas`): léela al empezar y añade una línea por avance.
 - **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
   la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
   `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
