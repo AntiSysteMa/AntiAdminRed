@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chuleta de atajos SolidWorks</title>
+<meta name="claude:search" content="Chuleta imprimible en A4 apaisado con los atajos de SolidWorks para chapa: los 12 botones laterales de un ratón de juego con su comando, combinación de teclas y un símbolo dibujado, y las teclas sueltas para croquis y planos. Hojas blancas con filas de colores por fase del trabajo y líneas para apuntar correcciones a mano.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171a);--ink:light-dark(#16181c,#eceae6);--ink2:light-dark(#555a62,#a9adb3);--line:light-dark(#d5d8dc,#3a3e44);--card:light-dark(#fff,#1e2125);
+--c1:#2f6fd6;--c2:#d98b0b;--c3:#c4362b;--c4:#2e9a5a;--c5:#7a5bc4;--c6:#5b6470}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:light-dark(#e9e6e1,#0d0e10);color:var(--ink);font:13px/1.35 Barlow,system-ui,sans-serif}
+.sheet{width:297mm;min-height:210mm;margin:16px auto;background:var(--bg);padding:11mm 12mm 9mm;display:flex;flex-direction:column;gap:5mm;box-shadow:0 2px 14px rgba(0,0,0,.12)}
+h1{font:700 26px/1.05 "Barlow Semi Condensed",sans-serif;margin:0}
+h2{font:700 17px/1.1 "Barlow Semi Condensed",sans-serif;margin:0 0 2mm}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:2.5mm}
+.top p{margin:0;color:var(--ink2);font-size:12px;text-align:right}
+.p1{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:7mm;flex:1}
+.pad{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:2.4mm}
+.rl{writing-mode:vertical-rl;transform:rotate(180deg);font:700 12px "Barlow Semi Condensed",sans-serif;color:#fff;background:var(--c);border-radius:6px;padding:6px 3px;text-align:center}
+.btn{border:2px solid var(--c);border-radius:10px;padding:2mm 2.4mm;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:2.4mm;align-items:center;background:var(--card);break-inside:avoid}
+.btn svg{grid-row:span 2;width:12.5mm;height:12.5mm;color:var(--c)}
+.btn b{font:700 14.5px/1.1 "Barlow Semi Condensed",sans-serif}
+.btn .n{display:inline-grid;place-items:center;width:6mm;height:6mm;border-radius:50%;background:var(--c);color:#fff;font-size:11.5px;margin-right:1.5mm;vertical-align:1px}
+kbd{font:600 11px/1 Barlow,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:2px 4px;background:light-dark(#f6f6f4,#26292e);white-space:nowrap}
+.k{display:flex;flex-wrap:nowrap;gap:2px;font-size:11px;align-items:center;margin-top:1mm}
+.side{display:flex;flex-direction:column;gap:4mm}
+.box{border:1.5px solid var(--line);border-radius:10px;padding:3mm}
+.wheel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4mm}
+.wheel .btn{--c:var(--c6)}
+.rules{margin:0;padding-left:4.5mm}.rules li{margin:.6mm 0}
+.write{flex:1;display:flex;flex-direction:column}
+.lines{flex:1;min-height:24mm;background:repeating-linear-gradient(to bottom,transparent 0 7.4mm,var(--line) 7.4mm 7.6mm)}
+.p2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7mm;flex:1}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2mm}
+.key{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:2.4mm;align-items:center;border:1.5px solid var(--line);border-left:5px solid var(--c);border-radius:8px;padding:1.6mm 2.2mm;break-inside:avoid}
+.cap{width:10mm;height:10mm;border:1.5px solid var(--ink);border-bottom-width:3.5px;border-radius:6px;display:grid;place-items:center;font:700 19px "Barlow Semi Condensed",sans-serif}
+.key svg{width:10mm;height:10mm;color:var(--c)}
+.key b{font:700 14px/1.1 "Barlow Semi Condensed",sans-serif;display:block}
+.key small{color:var(--ink2);font-size:11px}
+.grp{--c:var(--c1)}.grp.pl{--c:var(--c5)}
+.fab{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:12px}
+.fab span{display:inline-flex;gap:1.5mm;align-items:center}
+.foot{display:flex;justify-content:space-between;color:var(--ink2);font-size:11px;border-top:1px solid var(--line);padding-top:2mm}
+.tip{color:var(--ink2);font-size:12px;margin:2mm 0 0}
+.tools{max-width:297mm;margin:16px auto 0;display:flex;gap:10px;align-items:center;padding:0 4px;color:var(--ink2);font-size:14px}
+@page{size:A4 landscape;margin:0}
+@media print{:root{color-scheme:light}body{background:#fff}.sheet{margin:0;box-shadow:none;break-after:page;height:210mm}.sheet:last-child{break-after:auto}.tools{display:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media screen and (max-width:1150px){.sheet{width:auto;min-height:0;margin:10px}.p1,.p2{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:640px){.pad{grid-template-columns:auto repeat(1,minmax(0,1fr))}.keys{grid-template-columns:minmax(0,1fr)}.pad .rl{display:none}.pad{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<p class="tools">Para imprimir: menú del navegador › Imprimir, A4 horizontal, sin márgenes. Dos páginas.</p>
+
+<section class="sheet">
+  <div class="top"><h1>Atajos de SolidWorks · ratón Naga, 12 botones laterales</h1><p>Versión 1 · 22-dic-2026 · en prueba<br>Cada botón manda la combinación de teclas de la derecha</p></div>
+  <div class="p1">
+    <div class="pad" id="pad"></div>
+    <div class="side">
+      <div class="box"><h2>Rueda del ratón</h2><div class="wheel" id="wheel"></div></div>
+      <div class="box"><h2>Cómo leerlo</h2>
+        <ol class="rules">
+          <li><b>Fila 1, croquis:</b> entrar, acotar y limpiar.</li>
+          <li><b>Fila 2, crear chapa:</b> en el orden en que nace la pieza.</li>
+          <li><b>Fila 3, modificar:</b> el 9 comprueba el desplegado tras cada corte.</li>
+          <li><b>Fila 4, revisar:</b> de frente, reconstruir y medir antes del plano.</li>
+        </ol>
+        <p class="tip">Asignados en Herramientas › Personalizar › Teclado. Copia de seguridad: Asistente para copiar opciones (.sldreg).</p>
+      </div>
+      <div class="box write"><h2>Lo que cambiaría</h2><div class="lines"></div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Página 1 de 2 · ratón</span><span>Símbolos dibujados para esta chuleta, no son los iconos del programa</span></div>
+</section>
+
+<section class="sheet">
+  <div class="top"><h1>Teclas sueltas · croquis y plano</h1><p>Con el cursor en la zona gráfica. En un cuadro de texto, la letra se escribe.<br>Las de croquis, con una pieza abierta; las de plano, con un plano abierto</p></div>
+  <div class="p2">
+    <div class="grp"><h2>Croquis</h2><div class="keys" id="kc"></div>
+      <div class="box write" style="margin-top:4mm;min-height:60mm"><h2>Teclas que faltan o sobran</h2><div class="lines"></div></div></div>
+    <div class="grp pl"><h2>Plano</h2><div class="keys" id="kp"></div>
+      <div class="box" style="margin-top:4mm"><h2>Se quedan como vienen de fábrica</h2><div class="fab" id="fab"></div></div>
+      <div class="box write" style="margin-top:4mm;min-height:34mm"><h2>Lo que cambiaría</h2><div class="lines"></div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Página 2 de 2 · teclado</span><span>Vista desplegada de chapa: tecla I y elige «Chapa metálica plana»</span></div>
+</section>
+
+<script>
+{
+const S='fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"';
+const ic={
+croquis:'<path d="M3 21h18M3 21V3" opacity=".35"/><path d="M6 18l2-5 9-9 3 3-9 9z"/><path d="M15 6l3 3"/>',
+cota:'<path d="M4 8v12M20 8v12"/><path d="M4 16h16"/><path d="M7 13.5L4 16l3 2.5M17 13.5l3 2.5-3 2.5"/><path d="M9.5 10.5h5" stroke-width="2.4"/>',
+recortar:'<path d="M3 12h7M14 12h7"/><path d="M10 12h4" stroke-dasharray="1.5 1.8"/><circle cx="8" cy="19" r="2.2"/><circle cx="16" cy="19" r="2.2"/><path d="M9.5 17.3L15 6M14.5 17.3L9 6"/>',
+brida:'<path d="M3 15l9-5 9 5-9 5z"/><path d="M3 15v2l9 5 9-5v-2"/>',
+arista:'<path d="M3 16l8-4.5 8 4.5-8 4.5z"/><path d="M11 11.5V3.5l8 4.5v8"/><path d="M3 16v1.6l8 4.5 8-4.5V16"/>',
+pliegue:'<path d="M2 15l10-5.5 10 5.5-10 5.5z"/><path d="M7 12.3l10 5.4" stroke-dasharray="2 2"/><path d="M15 6a5 5 0 0 1 5 4"/><path d="M20 7v3h-3"/>',
+corte:'<path d="M3 14l9-5 9 5-9 5z"/><path d="M9 14l3-1.7 3 1.7-3 1.7z"/><path d="M3 14v2l9 5 9-5v-2"/><path d="M12 3v6"/><path d="M10 7l2 2 2-2"/>',
+esquina:'<path d="M4 20V9l6-5v11z"/><path d="M10 15l10 0V4H10"/><path d="M10 4l-6 5"/><path d="M10 15l-6 5"/>',
+aplanar:'<path d="M2 11V5l5-2v6"/><path d="M2 11l5-2 6 2.5"/><path d="M14 12h3"/><path d="M16 10.3L17.8 12 16 13.7"/><path d="M2 19l10-3 10 3-10 3z" transform="translate(0 -2)"/>',
+normal:'<path d="M4 15l8-4 8 4-8 4z"/><path d="M12 15V3"/><path d="M9.5 5.5L12 3l2.5 2.5"/><circle cx="12" cy="15" r="1.2" fill="currentColor"/>',
+reconstruir:'<path d="M19 12a7 7 0 1 1-2.1-5"/><path d="M19 3.5V7h-3.5"/><path d="M9 12.5l2 2 4-4.5"/>',
+medir:'<path d="M3 16L16 3l5 5L8 21z"/><path d="M7 12l2 2M10 9l1.5 1.5M13 6l2 2M16 9.5"/>',
+deshacer:'<path d="M9 7H4V2"/><path d="M4 7a8 8 0 1 1 1 9"/>',
+rehacer:'<path d="M15 7h5V2"/><path d="M20 7a8 8 0 1 0-1 9"/>',
+linea:'<path d="M4 19L20 5"/><circle cx="4" cy="19" r="1.6" fill="currentColor"/><circle cx="20" cy="5" r="1.6" fill="currentColor"/>',
+rect:'<rect x="3.5" y="6" width="17" height="12" rx=".5"/><circle cx="3.5" cy="18" r="1.4" fill="currentColor"/><circle cx="20.5" cy="6" r="1.4" fill="currentColor"/>',
+circulo:'<circle cx="12" cy="12" r="8"/><path d="M12 12h8"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/>',
+arco:'<path d="M3 18h9"/><path d="M12 18a6 6 0 0 0 6-6V5"/><circle cx="12" cy="18" r="1.4" fill="currentColor"/>',
+desplazar:'<path d="M4 18c2-8 6-12 14-13"/><path d="M8 20c2-6 5-9 12-10" stroke-dasharray="2.2 2"/><path d="M13 9l2 3"/>',
+convertir:'<path d="M5 4l7 4 7-4"/><path d="M12 8v4"/><path d="M10 10.5l2 2 2-2"/><path d="M3 20l9-5 9 5" stroke-width="2.4"/>',
+extender:'<path d="M3 17h10"/><path d="M13 17h4" stroke-dasharray="1.5 1.8"/><path d="M20 4v17" stroke-width="2.4"/><path d="M15 15l2 2-2 2"/>',
+simetria:'<path d="M12 2v20" stroke-dasharray="5 2 1 2"/><path d="M9 6L4 9v7l5 2z"/><path d="M15 6l5 3v7l-5 2z" opacity=".55"/>',
+constructiva:'<path d="M3 20L21 4" stroke-dasharray="3 3"/><circle cx="6" cy="7" r="2.5" opacity=".5"/><circle cx="18" cy="17" r="2.5" opacity=".5"/>',
+relacion:'<path d="M4 20V6"/><path d="M4 20h15"/><path d="M4 15h5v5"/><path d="M13 9h6M13 12h6"/>',
+vmodelo:'<rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M12 8l4 2v4.5l-4 2-4-2V10z"/><path d="M8 10l4 2 4-2M12 12v4.5"/>',
+vproy:'<rect x="3" y="11" width="7" height="8"/><rect x="14" y="11" width="7" height="8"/><path d="M10 15h4"/><path d="M12.4 13.4L14 15l-1.6 1.6"/><rect x="3" y="3" width="7" height="5" opacity=".5"/>',
+vseccion:'<rect x="5" y="5" width="14" height="14"/><path d="M2 12h20" stroke-dasharray="4 2 1 2"/><path d="M2 12V8M22 12V8"/><path d="M2 8l1.5 1.5M22 8l-1.5 1.5"/><path d="M5 12l7 7M9 12l7 7M13 12l6 6" opacity=".6"/>',
+vdetalle:'<rect x="2.5" y="8" width="11" height="12"/><circle cx="9" cy="14" r="2.6"/><circle cx="17.5" cy="7" r="4.5"/><path d="M11.3 12.5l2.7-2.4"/>',
+nota:'<path d="M5 20L10 4h1l5 16"/><path d="M7 14h7.5"/><path d="M17 8h4M17 11.5h4"/>',
+globo:'<circle cx="15" cy="9" r="5.5"/><path d="M13.5 7.5l1.5-1.2v5.4"/><path d="M11 13L4 20"/><circle cx="4" cy="20" r="1.3" fill="currentColor"/>',
+centro:'<path d="M2 12h4M8 12h2M12 12h4M18 12h4"/><rect x="5" y="7" width="14" height="10" opacity=".45"/>',
+marca:'<circle cx="12" cy="12" r="7"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M10.5 12h3M12 10.5v3"/>',
+tabla:'<rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9.5h18M3 14h18M9 5v14"/>'
+};
+const svg=k=>'<svg viewBox="0 0 24 24" '+S+' aria-hidden="true">'+ic[k]+'</svg>';
+const keys=s=>s.split('+').map(x=>'<kbd>'+x+'</kbd>').join('+');
+const rows=[
+ ['Croquis','var(--c1)',[[1,'Croquis','croquis','Ctrl+Mayús+F1'],[2,'Cota inteligente','cota','Ctrl+Mayús+F2'],[3,'Recortar entidades','recortar','Ctrl+Mayús+F3']]],
+ ['Crear chapa','var(--c2)',[[4,'Brida base / Pestaña','brida','Ctrl+Mayús+F4'],[5,'Brida de arista','arista','Ctrl+Mayús+F5'],[6,'Pliegue dibujado','pliegue','Ctrl+Mayús+F6']]],
+ ['Modificar','var(--c3)',[[7,'Cortar-Extruir','corte','Ctrl+Mayús+F7'],[8,'Esquina cerrada','esquina','Ctrl+Mayús+F8'],[9,'Aplanar','aplanar','Ctrl+Mayús+F9']]],
+ ['Revisar','var(--c4)',[[10,'Normal a','normal','Ctrl+8'],[11,'Reconstruir','reconstruir','Ctrl+B'],[12,'Medir','medir','Ctrl+Mayús+F12']]]
+];
+const btn=(n,t,i,k)=>'<div class="btn">'+svg(i)+'<b>'+(n?'<span class="n">'+n+'</span>':'')+t+'</b><span class="k">'+keys(k)+'</span></div>';
+document.getElementById('pad').innerHTML=rows.map(([l,c,B])=>'<div class="rl" style="--c:'+c+'">'+l+'</div>'+B.map(b=>'<div style="display:contents;--c:'+c+'">'+btn(...b).replace('class="btn"','class="btn" style="--c:'+c+'"')+'</div>').join('')).join('');
+document.getElementById('wheel').innerHTML=btn('','Deshacer','deshacer','Ctrl+Z').replace('<b>','<b>Inclinar izq. · ')+btn('','Rehacer','rehacer','Ctrl+Y').replace('<b>','<b>Inclinar dcha. · ');
+const key=([l,t,i,s])=>'<div class="key"><span class="cap">'+l+'</span>'+svg(i)+'<span><b>'+t+'</b>'+(s?'<small>'+s+'</small>':'')+'</span></div>';
+document.getElementById('kc').innerHTML=[['L','Línea','linea',''],['R','Rectángulo de esquina','rect','sustituye a «recientes»'],['C','Círculo','circulo',''],['T','Arco tangente','arco','Tangente'],['O','Desplazar entidades','desplazar','Offset'],['V','Convertir entidades','convertir','conVertir'],['E','Extender entidades','extender','Extender'],['M','Simetría de entidades','simetria','Mirror'],['X','Geometría constructiva','constructiva','alterna real / auxiliar'],['K','Agregar relación','relacion','']].map(key).join('');
+document.getElementById('kp').innerHTML=[['I','Vista de modelo','vmodelo','Insertar la pieza'],['P','Vista proyectada','vproy',''],['B','Vista de sección','vseccion',''],['H','Vista de detalle','vdetalle',''],['N','Nota','nota',''],['Q','Globo','globo',''],['J','Línea constructiva / de centro','centro',''],['U','Marca de centro','marca',''],['W','Tabla de pliegues','tabla','']].map(key).join('');
+document.getElementById('fab').innerHTML=[['S','barra de atajos'],['D','confirmación al cursor'],['F','ajustar zoom'],['G','lupa'],['Z','zoom'],['A','línea ↔ arco'],['Enter','repetir comando'],['Espacio','orientación'],['Tab','ocultar']].map(([k,t])=>'<span><kbd>'+k+'</kbd>'+t+'</span>').join('');
+}
+</script>
+</body>
+</html>
