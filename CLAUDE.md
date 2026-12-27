@@ -163,7 +163,7 @@ choca con aquella, gana la de `mag-industries`.
   (`claude/stock-maquinas`): léela al empezar y añade una línea por avance.
 - **Estado del stock (27-dic-2026, noche):** vídeos 2-6 **definitivos aprobados** (peldaño 5); el 1, rehecho, espera visto
   bueno y tiene dos cifras sin confirmar. Textos de los seis aprobados; frases de portada elegidas, imágenes sin aprobar.
-  «Jacuzzi» (marca) por decidir en voz, portada y texto del 4. Nada publicado. Todo en el **PR #44** de mag-industries
+  «Jacuzzi» se queda en voz, portada y texto del 4 (Alex, 27-dic). Nada publicado. Todo en el **PR #44** de mag-industries
   (rama `claude/videos-stock-2-6`, sin fusionar: hasta entonces se lee esa rama, no main). Documentos que mandan:
   `docs/MANTENIMIENTO.md` (reparto propuesto por el PC, sin decidir por Alex: esta sesión, como «Instagram agent skill»,
   lleva `docs/INSTAGRAM.md`, la skill `mag-linkedin`, los textos de publicación y el futuro registro de lo publicado),

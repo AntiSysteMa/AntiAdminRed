@@ -30,7 +30,8 @@ Lee esto antes de usar cualquier skill `ig-*` con MAG. En `AntiSysteMa/mag-indus
 - **Publicado:** nada. No se publica hasta que estén los seis y Alex lo confirme. Nada se publica solo.
 - **Reglas que ya se aplican:** como máximo 5 hashtags, «Animación 3D ilustrativa. Voz generada con IA.» y etiqueta de IA
   de la red, una sola llamada distinta por vídeo, la duración la marca la historia (tope 3 min), y ningún software CAD/CAM.
-- **Abierto (decide Alex):** «jacuzzi» (marca) en la voz, la portada y el texto del vídeo 4; si los seis van a las dos
+- **Decidido (27-dic):** «jacuzzi» se queda en la voz, la portada y el texto del vídeo 4.
+- **Abierto (decide Alex):** si los seis van a las dos
   cuentas, y con qué orden y ritmo; volver a subir la skill `mag-linkedin` a claude.ai.
 - **Automatizar:** nada sin que Alex apruebe antes qué se hace, cuándo y qué gasta. El lote semanal sigue pausado y
   vidIQ se usa solo si él lo pide.
