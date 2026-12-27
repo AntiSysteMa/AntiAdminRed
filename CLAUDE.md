@@ -167,6 +167,13 @@ choca con aquella, gana la de `mag-industries`.
   la carpeta van a `docs/carpeta-local/`; las imágenes de referencia a Drive, carpeta «MAG ·
   referencias de vídeo» (https://drive.google.com/drive/folders/1qaFC_JoeaItBPbXm0MV0ghpLt6I0aI09).
   Prompt para abrir sesión en la carpeta: `contenido/PROMPT-SESION-CARPETA-VIDEO.md`.
+- **Fuente de verdad de Contenido (27-dic-2026, tras la queja de Alex):** la sesión del PC va por delante de GitHub
+  (no sube nada desde el 20-dic) y el panel se quedaba en la v3 y en los peldaños 0-1. Desde ahora la sesión del PC escribe
+  `estado/contenido` con `fuente "pc"` y `pc_actualizado` al cerrar cada avance, y cambia `guiones/vN.peldano` solo con la
+  aprobación de Alex en su chat; si no puede escribir en el panel, deja `docs/carpeta-local/ESTADO-PC.md`. Antes de tocar
+  `estado/contenido` o los guiones desde la nube o una rutina, se lee esa sesión (get_session y sus últimos mensajes propios,
+  sin los de subagentes) y lo que escribió; nunca se pisa un resumen, `siguiente` u `hoy` de `fuente "pc"` con datos de
+  GitHub más viejos, y la misión del día sale de las preguntas del PC, no de huecos antiguos de los guiones.
 - **Lote semanal de contenido:** pausado por decisión de Alex el 15-dic-2026. No se borra
   ni se reactiva sin que él lo pida.
 - **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP con los espacios
