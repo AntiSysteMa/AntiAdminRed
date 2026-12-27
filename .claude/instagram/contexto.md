@@ -12,6 +12,29 @@ desconocido: se pregunta, no se supone.
 
 Los reels se publicarán en las dos cuentas.
 
+## Estado y documentos que mandan (27-dic-2026)
+
+Lee esto antes de usar cualquier skill `ig-*` con MAG. En `AntiSysteMa/mag-industries`, rama `claude/videos-stock-2-6`
+(PR #44, sin fusionar; cuando se fusione, `main`):
+
+| Qué | Documento |
+|---|---|
+| Quién mantiene cada documento y cuándo | `docs/MANTENIMIENTO.md` (propuesta de la sesión del PC, sin decidir por Alex) |
+| Método de Instagram, perfil, especificaciones, temas abiertos | `docs/INSTAGRAM.md` (lo mantiene esta skill) |
+| Cómo se hacen los vídeos (historia, estilo, recursos de retención) | `docs/METODO-VIDEOS.md` |
+| Textos y frases de portada de los seis vídeos | `docs/guiones/stock/TEXTOS-PUBLICACION.md` (**aprobados por Alex el 27-dic**: no se reescriben sin preguntarle) |
+| Voz, reglas y método de historias | `docs/skills/mag-linkedin/SKILL.md` (la copia de claude.ai está desfasada) |
+
+- **Stock:** seis vídeos de divulgación. Del 2 al 6, aprobados tras las correcciones; el 1, sin visto bueno y con dos cifras
+  por confirmar. Portadas: frases elegidas, imágenes sin aprobar.
+- **Publicado:** nada. No se publica hasta que estén los seis y Alex lo confirme. Nada se publica solo.
+- **Reglas que ya se aplican:** como máximo 5 hashtags, «Animación 3D ilustrativa. Voz generada con IA.» y etiqueta de IA
+  de la red, una sola llamada distinta por vídeo, la duración la marca la historia (tope 3 min), y ningún software CAD/CAM.
+- **Abierto (decide Alex):** «jacuzzi» (marca) en la voz, la portada y el texto del vídeo 4; si los seis van a las dos
+  cuentas, y con qué orden y ritmo; volver a subir la skill `mag-linkedin` a claude.ai.
+- **Automatizar:** nada sin que Alex apruebe antes qué se hace, cuándo y qué gasta. El lote semanal sigue pausado y
+  vidIQ se usa solo si él lo pide.
+
 ## Formato
 
 Creador de contenido de **divulgación**: ingeniería y creatividad, influido por
