@@ -161,10 +161,15 @@ choca con aquella, gana la de `mag-industries`.
   fotos. Fichas de máquinas y porqués en `docs/carpeta-local/ESPECIFICACION-V2-LOTE-2-6.md`. Push de
   `claude/videos-stock-2-6` autorizado (sin PR). **Bitácora compartida entre sesiones:** `docs/carpeta-local/BITACORA.md`
   (`claude/stock-maquinas`): léela al empezar y añade una línea por avance.
-- **Estado del stock (27-dic-2026, según Alex):** vídeos 2-6 con la previa aprobada (peldaño 4) y render final en el PC;
-  solo falta corregir y verificar las fuentes, previsto terminar el 27-28 dic. Después Alex, con prompts que prepara en
-  otro chat, pondrá al día las referencias, la web y todo lo asociado de MAG a lo último del proyecto. Lo anterior sobre
-  v1/v3 y peldaño 1 es histórico.
+- **Estado del stock (27-dic-2026, noche):** vídeos 2-6 **definitivos aprobados** (peldaño 5); el 1, rehecho, espera visto
+  bueno y tiene dos cifras sin confirmar. Textos de los seis aprobados; frases de portada elegidas, imágenes sin aprobar.
+  «Jacuzzi» (marca) por decidir en voz, portada y texto del 4. Nada publicado. Todo en el **PR #44** de mag-industries
+  (rama `claude/videos-stock-2-6`, sin fusionar: hasta entonces se lee esa rama, no main). Documentos que mandan:
+  `docs/MANTENIMIENTO.md` (reparto propuesto por el PC, sin decidir por Alex: esta sesión, como «Instagram agent skill»,
+  lleva `docs/INSTAGRAM.md`, la skill `mag-linkedin`, los textos de publicación y el futuro registro de lo publicado),
+  `docs/METODO-VIDEOS.md` y `docs/guiones/stock/TEXTOS-PUBLICACION.md`. Alineado el 27-dic en la rama
+  `claude/instagram-docs-27dic` y en `.claude/instagram/contexto.md`. Después, Alex pondrá al día las referencias y la web
+  con prompts que prepara en otro chat.
 - **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
   la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
   `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
