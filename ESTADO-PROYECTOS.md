@@ -21,8 +21,8 @@
 - **Lo siguiente:** poner al día las referencias, la web y todo lo asociado con los prompts que Alex prepara en otro
   chat; decidir la rama `claude/espacios-de-trabajo` de la app; quitar de la app los espacios Contenido y Mi tiempo;
   panel de lectura de leads de la web.
-- **Solo tú:** SQL de estado de presupuestos en Supabase; secretos en Streamlit Cloud; pasos de SEO; fusionar
-  `claude/limpieza-28dic` de mag-industries.
+- **Solo tú:** SQL de estado de presupuestos en Supabase; secretos en Streamlit Cloud; pasos de SEO (la limpieza de la
+  documentación ya está en main, PR #46).
 - **Para pensar:** ¿MAG en mantenimiento o abierta con límite? La app como producto propio.
 
 ## Love Moon · app de pareja
