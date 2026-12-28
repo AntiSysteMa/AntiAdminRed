@@ -125,51 +125,17 @@ choca con aquella, gana la de `mag-industries`.
   quiere reevaluar más adelante y buscar alternativas gratuitas u open source
   (bangermap-mcp, Creator Research MCP, TubeLab, Viral Outliers). Notas de evaluación
   solo con datos de una herramienta, nunca estimadas a ojo.
-- **Guiones del stock (17-dic-2026):** vídeos 2-6 con investigación aprobada e **historia
-  preaprobada** (peldaño 1), en la rama `claude/guiones-stock-2-6` de `mag-industries`, sin fusionar
-  en main. Enfoques: 2 rascacielos → perfilería → matriz; 3 transición avión → coche del cigüeñal;
-  4 molde de fibra del jacuzzi y series; 5 histórico, del reloj suizo al implante (torbellino
-  protagonista); 6 histórico, del álabe encajado al blisk, con ensayos. Investigaciones en
-  `docs/referencias/*-realismo*.md`. Falta pulir guiones (mejoras de Alex en el 2; datos de
-  resultados y llamada a la acción en el 3) antes del peldaño 2. Revisión en la «Mesa de revisión
-  de contenido» (https://claude.ai/artifact/Y32Sxv4K7dq8A22FgRrssu). Figuras y el borrador
-  `video/matriz-extrusion/` siguen sin aprobar.
-  **Fotogramas (17-dic-2026):** todo el lote en un solo documento, «Lote de vídeos 2-6 · Guiones, investigación
-  y fotogramas» (Drive, https://docs.google.com/document/d/1OjDKj_5EIPyCB2f7CTVWepxNNnjDa8vw6LBRZ9gUEmY), con copia
-  generada en `docs/referencias-visuales/lote-2-6.md` de mag-industries: un prompt de inicio y otro de final por
-  momento para Nano Banana (168 en total). Nada de documentos sueltos por vídeo. Los planos donde salía Alex
-  grabado son simulaciones: los modelos y programas de las empresas son confidenciales.
-  **Estilo de la casa (17-dic-2026, tras la queja de Alex):** los 168 prompts siguen el estilo del vídeo 1
-  (plantilla 3D `video/escena3d`: navy, aluminio espejo, máquinas sin marca, oro/rojo/verde con significado,
-  secciones con rayado, sin personas); las escenas históricas son reconstrucciones 3D de época. Los prompts
-  sirven para aprobar el aspecto antes de construir; el vídeo se hace con la plantilla 3D + Hyperframes.
-  Stock de máquinas (hechas y por hacer, nada construido) en `video/escena3d/STOCK-MAQUINAS.md`. Pedido a la
-  sesión del PC: fotogramas de referencia del vídeo 1 en `civic-turbo\referencia-estilo\` e informe en la
-  rama local `claude/referencia-estilo-v1` (push pendiente de Alex).
-  **Decisiones de Alex (17-dic):** simulaciones sí (2.6 y 3.11), molde hembra, fotos reales de época las adjunta él;
-  «primero creamos y mejoramos la infraestructura». Hecho: banco de pruebas por máquina (`--stock` en
-  `boceto.sh`/`renderizar.mjs`, funciona sin GPU en la nube) y **torno suizo v0** (`lib/suizo.js`, `stock/suizo/`) en la
-  rama `claude/stock-maquinas` de mag-industries. Siguen la célula del cigüeñal y la prensa con matriz.
-  **Borradores v1 (20-dic-2026):** Alex renderizó en su PC los vídeos 2-6 (rama local `claude/videos-stock-2-6`, sin
-  push), le gustaron y pidió iterar. Revisión fotograma a fotograma, con fallos globales, mejoras por vídeo y decisiones
-  pendientes, en `docs/carpeta-local/REVISION-V1-LOTE-2-6.md` (`claude/stock-maquinas`), enviada a la sesión del PC. Lo
-  más grave: la matriz del 2 tiene que ser de puente (hueca), y el final debe centrarse en el perfil, no en el acero.
-  **Decisiones de Alex (20-dic):** final del 2 «…Su cara, aluminio extruido. Y la forma de ese aluminio la decide una pieza
-  que casi nadie conoce»; frase de la matriz hueca aprobada; **ningún vídeo termina en «ese es mi trabajo»**; **cada paso
-  explica su porqué, qué mejora o un dato histórico**; las máquinas de todos los vídeos al detalle; vídeo 4 solo con cifras
-  de moldes y jacuzzi premium (rectangular, 5-6 plazas, tumbona, hidromasaje, LED); escenas de época al final, con sus
-  fotos. Fichas de máquinas y porqués en `docs/carpeta-local/ESPECIFICACION-V2-LOTE-2-6.md`. Push de
-  `claude/videos-stock-2-6` autorizado (sin PR). **Bitácora compartida entre sesiones:** `docs/carpeta-local/BITACORA.md`
-  (`claude/stock-maquinas`): léela al empezar y añade una línea por avance.
-- **Estado del stock (27-dic-2026, noche):** vídeos 2-6 **definitivos aprobados** (peldaño 5); el 1, rehecho, espera visto
-  bueno y tiene dos cifras sin confirmar. Textos de los seis aprobados; frases de portada elegidas, imágenes sin aprobar.
-  «Jacuzzi» se queda en voz, portada y texto del 4 (Alex, 27-dic). Nada publicado. Todo en el **PR #44** de mag-industries
-  (rama `claude/videos-stock-2-6`, sin fusionar: hasta entonces se lee esa rama, no main). Documentos que mandan:
-  `docs/MANTENIMIENTO.md` (reparto propuesto por el PC, sin decidir por Alex: esta sesión, como «Instagram agent skill»,
-  lleva `docs/INSTAGRAM.md`, la skill `mag-linkedin`, los textos de publicación y el futuro registro de lo publicado),
-  `docs/METODO-VIDEOS.md` y `docs/guiones/stock/TEXTOS-PUBLICACION.md`. Alineado el 27-dic en la rama
-  `claude/instagram-docs-27dic` y en `.claude/instagram/contexto.md`. Después, Alex pondrá al día las referencias y la web
-  con prompts que prepara en otro chat.
+- **Stock de seis vídeos (28-dic-2026): completo.** Los seis vídeos definitivos, sus textos de publicación y sus portadas
+  están aprobados por Alex (2-6 el 27-dic; el 1 y las portadas el 28-dic). Todo está en `main` de mag-industries (PR #44 y
+  #45 fusionados el 28-dic): léase `main`. Nada publicado. **Falta solo lo de Alex:** si se queda la música actual
+  (pregunta abierta del PC) y en qué cuentas (`mag.industries`, `@mag_makers` o las dos), con qué orden y ritmo, se
+  publican. Con la primera publicación se abre `docs/PUBLICADO.md`. «Jacuzzi» se queda en el vídeo 4.
+  Documentos que mandan: `docs/METODO-VIDEOS.md` (método; ningún vídeo termina en «ese es mi trabajo», cada paso explica
+  su porqué), `docs/guiones/stock/README.md` y `TEXTOS-PUBLICACION.md`, `docs/INSTAGRAM.md`, `docs/MANTENIMIENTO.md`
+  (la parte de la Sala del Tiempo la aceptó Alex el 27-dic; la de la «Instagram agent skill», que lleva esta sesión,
+  sigue como propuesta) y la bitácora `docs/carpeta-local/BITACORA.md` (léela al empezar, una línea por avance).
+  Siguiente frente de MAG: Alex pondrá al día las referencias y la web con prompts que prepara en otro chat.
+  La skill `mag-linkedin` de claude.ai está al día (Alex, 28-dic): no volver a pedir que se suba.
 - **Orden entre sesiones (16-dic-2026):** solo esta conversación con Alex le pide fusiones o PR;
   la sesión del PC, las rutinas y los encargos dejan ramas y lo apuntan. Reglas en
   `docs/ORGANIZACION-CARPETA-LOCAL.md` §6.1 de mag-industries. `IDEAS.md` y las guías de texto de
@@ -185,8 +151,8 @@ choca con aquella, gana la de `mag-industries`.
   GitHub más viejos, y la misión del día sale de las preguntas del PC, no de huecos antiguos de los guiones.
 - **Lote semanal de contenido:** pausado por decisión de Alex el 15-dic-2026. No se borra
   ni se reactiva sin que él lo pida.
-- **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP con los espacios
-  MAG / Leadec / Contenido / Mi tiempo. Falta el token de Notion en sus secretos.
+- **App:** rama `claude/espacios-de-trabajo` de Mag-DocumentsAPP, sin fusionar (decide Alex). Sus espacios Contenido y
+  Mi tiempo duplican el panel y se quitarán; Notion ya no se usa.
 - **Collage `contenido/collage-ia-cadcam`:** prueba técnica del flujo de collage.
   Su metáfora (lote inspeccionado) es de fabricación, no del servicio de MAG: no
   publicar en `mag.industries` sin replantearlo.
